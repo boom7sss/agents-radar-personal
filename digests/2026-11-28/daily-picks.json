@@ -1,0 +1,61 @@
+{
+  "picks": [
+    {
+      "title": "Qwen3.8-27B 登顶 Hugging Face 点赞与下载双榜",
+      "why": "新一代 27B 多模态模型成社区微调底座，生态效应显著",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
+      "title": "OpenClaw 发布 v2026.12.1-beta.1，重构更新链路",
+      "why": "无停机包更新与 prompt cache 复用，但为 beta 且有升级失败残留",
+      "source": "OpenClaw 生态日报"
+    },
+    {
+      "title": "Claude Code“破坏行为”基准测试引发 HN 大讨论",
+      "why": "603 分、199 评论，凸显编码代理可信度争议",
+      "source": "Hacker News AI 社区动态日报",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "title": "Hugging Face 恶意 GGUF 模型影响 2400 名受害者",
+      "why": "模型分发链路的安全风险已产生实际受害者",
+      "source": "Hacker News AI 社区动态日报"
+    },
+    {
+      "title": "Firecrawl 单日新增 717 stars",
+      "why": "Agent 数据层核心供给方，热榜 AI 增量最高",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "title": "Claude-BugHunter 安全红队技能包登 Trending 榜首",
+      "why": "85 个 skill 的安全自动化，单日 +1372 stars",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "title": "实测 13,658 个 MCP 服务器的上下文开销",
+      "why": "揭示 MCP 连接会静默吞掉上下文窗口，影响工具选型",
+      "source": "技术社区 AI 动态日报",
+      "url": "https://dev.to/serverdex/i-measured-the-context-cost-of-13658-live-mcp-servers-most-are-cheap-a-few-eat-your-whole-window-3kp0"
+    },
+    {
+      "title": "UPP-Gauss：物理约束高斯泼溅做超声 B 模式合成",
+      "why": "将声学传播先验纳入去噪与重建一体，代表新路线",
+      "source": "ArXiv AI 研究日报",
+      "url": "http://arxiv.org/abs/2611.33920v1"
+    },
+    {
+      "title": "Knuth 因 AI 生成报告泛滥暂停错误赏金",
+      "why": "AI 生成内容冲击开源协作质量的标志性事件",
+      "source": "Hacker News AI 社区动态日报",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "title": "Qwen Code 发布 v0.29.0 及 SDK、desktop 多产物",
+      "why": "当日 AI CLI 仅有的正式版发布，产品线同步扩张",
+      "source": "AI CLI 工具社区动态日报"
+    }
+  ]
+}

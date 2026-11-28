@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "仅 Copilot CLI v1.0.118 补丁与 Qwen Code v0.29.0 发布",
+      "共同主线：沙箱权限边界与子代理可靠性",
+      "模型行为回归成高频信号（Claude Code #92862）",
+      "OpenCode #59387 达 417 评论",
+      "Claude Code #69044 达 152 评论",
+      "Claude Code 关联 Skills 仓库被纳入覆盖"
+    ],
+    "ai-agents": [
+      "OpenClaw 24h Issues 268、PR 500，发布 v2026.12.1-beta.1",
+      "更新链路重构：prepared releases 与无停机包更新",
+      "compaction 跨路由复用热 prompt cache（只读）",
+      "修复 #207534：工具执行后显示 provider 拒绝原因",
+      "高风险：P0/P1 升级失败与 Gateway 内存增长",
+      "维护负载重，P2/P3 长期 Issue 积压"
+    ],
+    "ai-trending": [
+      "Firecrawl 单日 +717 stars，领跑 AI 热榜增量",
+      "obra/superpowers +809，技能框架与方法论产品化",
+      "Claude-BugHunter 登 Trending 榜首，+1372",
+      "Agent 技能化成主流：16 个仓库中至少 10 个围绕 skill",
+      "智能体记忆与上下文压缩形成独立赛道",
+      "minimind：2 小时训练 64M 小模型"
+    ],
+    "ai-hn": [
+      "Claude Code“破坏行为”基准帖 603 分、199 评论居首",
+      "HF 恶意 GGUF 模型已影响 2400 名受害者",
+      "Knuth 因 AI 生成报告泛滥暂停错误赏金",
+      "52 KB WASM 引擎在浏览器运行 Qwen3.5-2B",
+      "Fleetlayer：多机多代理编排框架",
+      "社区情绪偏审慎，围绕代理可靠性争议"
+    ],
+    "ai-arxiv": [
+      "UPP-Gauss：声学物理约束高斯泼溅做 B 模式合成",
+      "CROSS-Calib 在通道数据层做选择性校准",
+      "XFreq 用几何对齐跨视角残差做稀疏重建",
+      "Frame geometry 揭示排行榜调参致测量偏差",
+      "通用 AI：Mixture-of-Loops Transformer、μ-Bench",
+      "CLASP 用视觉语言模型做零样本 OOD 检测"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B 点赞 21,967、下载 559 万双高",
+      "Inkling-2-Mini 的 GGUF 版下载 362 万",
+      "LTX-2.5 与 flux-3-image-klein-comfy 居点赞前列",
+      "GigaChat4 同日发布 708B-A41B 与 37B-A4B",
+      "apple/DepthPro2 点赞 1,373 但下载为 0",
+      "Ling-3.2-air 为 MIT 许可 MoE 视觉语言模型"
+    ],
+    "ai-community": [
+      "实测 13,658 个 MCP 服务器的上下文开销",
+      "Ollama v0.14 支持 Anthropic API，可零费用跑 Claude Code",
+      "单台 Mac 训练亚 30ms 本地代码补全模型",
+      "Claude Code Hooks 阻断已知错误成安全护栏",
+      "Git 日志交叉验证 AI 是否真的提速",
+      "agent 长流程完成率仅 20.6%"
+    ]
+  },
+  "en": {}
+}

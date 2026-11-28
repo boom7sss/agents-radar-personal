@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {
+      "title": "dcmjs 发布 1.x：DICOM 解析库正式版与无作用域包名",
+      "context": "dcmjs 是 JavaScript 解析、读写 DICOM 医学影像的库，1.0 成为正式版并新增 dcmjs 包名发布",
+      "relevance": "掌超 App 或网页端读取影像、导出 DICOM 到 PACS 的上传解析模块需评估升级兼容性",
+      "action": "进入 DICOM 集成开发时评估；新项目优先用 1.x",
+      "category": "工程集成",
+      "source": "dcmjs",
+      "url": "https://github.com/dcmjs-org/dcmjs/releases/tag/v1.1.0",
+      "kind": "open-source-release"
+    }
+  ]
+}
