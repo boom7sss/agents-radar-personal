@@ -1,6 +1,21 @@
 {
-  "generated": "2026-11-27T19:32:17.761Z",
+  "generated": "2026-11-28T18:18:29.866Z",
   "dates": [
+    {
+      "date": "2026-11-28",
+      "reports": [
+        "ai-picks",
+        "ai-paper-picks",
+        "ai-handheld-ultrasound",
+        "ai-cli",
+        "ai-agents",
+        "ai-trending",
+        "ai-hn",
+        "ai-arxiv",
+        "ai-hf",
+        "ai-community"
+      ]
+    },
     {
       "date": "2026-11-27",
       "reports": [
