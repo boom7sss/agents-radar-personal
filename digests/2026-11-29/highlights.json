@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "九款工具当日基本无发版，Qwen Code 发布 v0.29.1 与 nightly",
+      "MCP 成共同基础设施，痛点转向认证可靠性与上下文占用",
+      "Agent 终止语义误报、无限挂起成多个工具共性缺陷",
+      "Copilot CLI 48 条 Issue 更新中 17/20 涉 area:mcp",
+      "安全与凭据治理浮现：MCP token 明文输出、审批旁路",
+      "各社区从功能扩张转入工程化收敛阶段"
+    ],
+    "ai-agents": [
+      "OpenClaw 24 小时 Issue 更新 435 条、PR 500 条",
+      "发布 v2026.11.11（134 commits）与 v2026.11.12",
+      "待合并 PR 达 310 条，评审带宽成主要瓶颈",
+      "v2026.11.12 修复 agent 处理中续发消息的答复问题",
+      "#208502 修复一次性运行后对话阻塞 24 小时缺陷",
+      "P0/P1 滞留：SQLite WAL 损坏、Codex 会话恢复失败"
+    ],
+    "ai-trending": [
+      "Agent Skills 技能包生态集体爆发，多技能库同时上榜",
+      "obra/superpowers 单日 +825 star，主打技能化开发流程",
+      "HKUDS/CLI-Anything 单日 +617 star，主张 CLI 为 Agent 接口",
+      "stitch-skills 单日 +329 star，兼容 Claude Code、Gemini CLI",
+      "caveman 压缩工具输出节省 token，star 达 123,679",
+      "cursor/plugins 单日 +177 star，编码 Agent 扩展接口标准化"
+    ],
+    "ai-hn": [
+      "TrojanMaxxing 以 96 分 34 评论成当日唯一高分热议",
+      "该论文称可在权重空间一次性植入 VLM 后门",
+      "工程复盘指控 Claude 拖累本地推理内核",
+      "Squashfs 维护者称 AI 找错能力令人疲惫",
+      "Amazon 拟以 75 亿美元收购 Decart 抢 AI 人才",
+      "OpenAI 反诉 Apple；AI 需求致网络设备交期 18 个月"
+    ],
+    "ai-arxiv": [
+      "超声方向转向物理建模加任务验证，而非仅报 PSNR/SSIM",
+      "结构化噪声扩散用于超声心动图雾状伪影去除",
+      "UPP-Gauss 将声传播物理引入 Gaussian Splatting",
+      "CROSS-Calib 做通道域校准，服务超声重建链路",
+      "XFreq 用几何对齐跨视图残差重建稀疏 3D 超声",
+      "多篇论文强调数据集与基准的验证缺口"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B 以 22,037 点赞登顶，下载 550 万",
+      "Inkling-2-Mini 衍生版本占榜单近三分之一席位",
+      "LTX-2.5 视频生成 13,938 点赞、下载超 306 万",
+      "DeepSeek-V4.1-Flash-1017 获 6,897 点赞",
+      "GigaChat4-708B-A41B 为 708B 总参/41B 激活 MoE",
+      "GGUF 成衍生模型标准分发格式，量化微调活跃"
+    ],
+    "ai-community": [
+      "五个被投毒 GGUF 模型藏 Windows 木马并植入模板指令",
+      "Quint 与 Lean 用于校验 LLM 生成代码的硬规则",
+      "Agent 违规日志反推可执行规则，获 22 赞 11 评论",
+      "讨论 AI Agent 维护架构文档，16 条评论最热",
+      "MoE 科普：30B 模型如何跑在 8GB 显存 PC 上",
+      "Lobste.rs 热议形式化可验证编程语言与矩阵乘法复杂度"
+    ]
+  },
+  "en": {}
+}

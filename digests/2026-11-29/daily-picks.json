@@ -1,0 +1,52 @@
+{
+  "picks": [
+    {
+      "title": "TrojanMaxxing：权重空间一次性植入 VLM 后门",
+      "why": "当日 HN 最高分论文，直接挑战现有对齐与安全评测有效性",
+      "source": "Hacker News",
+      "url": "https://arxiv.org/abs/2611.27425"
+    },
+    {
+      "title": "Qwen3.8-27B 登顶 Hugging Face 人气榜",
+      "why": "全榜最高点赞与下载，27B 多模态模型并已衍生多个社区版本",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
+      "title": "五个被投毒 GGUF 模型藏 Windows 木马",
+      "why": "直击本地模型供应链安全，附自查方法，使用者需立即核查",
+      "source": "Dev.to",
+      "url": "https://dev.to/gabrielanhaia/five-poisoned-gguf-models-a-trojan-after-the-last-tensor-orders-in-the-chat-template-1a93"
+    },
+    {
+      "title": "OpenClaw 发布 v2026.11.12 并维持极高活跃度",
+      "why": "单日 435 Issue、500 PR，但 310 条待合并暴露评审瓶颈",
+      "source": "OpenClaw 生态日报",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "title": "Agent Skills 技能包生态集体上榜",
+      "why": "社区从造 Agent 框架转向为已有 Agent 补垂直能力",
+      "source": "GitHub Trending",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "title": "UPP-Gauss：声传播物理引导的超声新视图合成",
+      "why": "以物理先验替代纯外观拟合，代表超声重建新路线",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2611.33920v1"
+    },
+    {
+      "title": "Amazon 拟 75 亿美元收购 Decart",
+      "why": "大厂以高额并购争抢 AI 人才的又一信号",
+      "source": "Hacker News",
+      "url": "https://www.timesofisrael.com/amazon-to-buy-israeli-startup-decart-for-a-reported-7-5-billion-tapping-ai-talent/"
+    },
+    {
+      "title": "Qwen Code 发布 v0.29.1 及每日构建",
+      "why": "当日九款 CLI 工具中唯一正式发版，含 Managed Agent 调度改造",
+      "source": "AI CLI 工具社区日报",
+      "url": "https://github.com/QwenLM/qwen-code"
+    }
+  ]
+}
