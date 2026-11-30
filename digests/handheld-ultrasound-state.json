@@ -1151,7 +1151,11 @@
     "dcmjs-org/dcmjs@v1.0.0-beta.24": "2026-11-27T20:37:50Z",
     "dcmjs-org/dcmjs@v0.54.2": "2026-11-27T23:35:27Z",
     "dcmjs-org/dcmjs@v0.54.1": "2026-11-27T22:45:09Z",
-    "cornerstonejs/cornerstone3D@v5.22.1": "2026-11-27T20:00:16Z"
+    "cornerstonejs/cornerstone3D@v5.22.1": "2026-11-27T20:00:16Z",
+    "OHIF/Viewers@v3.14.0-beta.120": "2026-11-30T22:43:02Z",
+    "OHIF/Viewers@v3.14.0-beta.119": "2026-11-30T15:23:11Z",
+    "cornerstonejs/cornerstone3D@v5.24.0": "2026-11-30T15:06:43Z",
+    "cornerstonejs/cornerstone3D@v5.23.0": "2026-11-30T14:07:25Z"
   },
   "pendingItems": []
 }

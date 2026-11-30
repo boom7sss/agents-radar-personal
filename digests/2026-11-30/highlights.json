@@ -1,0 +1,66 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.333",
+      "OpenAI Codex 发布 rust-v0.174.0-alpha.10",
+      "Gemini CLI 发布 v0.73.0-nightly",
+      "Copilot CLI 今日无 PR 更新，多个 MCP OAuth 问题闭环",
+      "OpenCode #59387 免费额度讨论达 427 评论",
+      "Kimi Code CLI 过去 24 小时无活动"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布修复版 v2026.12.1-beta.3",
+      "Gateway 崩溃期间保持 webhook 投递可用",
+      "单日合并或关闭 372 个 PR，待合并 128 个",
+      "更新路径设计 #204775 获 103 条评论",
+      "beta 升级误拒 heartbeat 配置，#200224 待核",
+      "P0/P1 级数据丢失与启动挂起缺陷偏多"
+    ],
+    "ai-trending": [
+      "obra/superpowers 单日 +910 star，技能框架居首",
+      "Claude-BugHunter 单日 +1514 star，85 技能",
+      "google-labs-code/stitch-skills 单日 +571 star",
+      "HKUDS/CLI-Anything 单日 +724 star",
+      "cursor/plugins 单日 +249 star，建立插件标准",
+      "ollama 累计 188,648 star，本地模型入口"
+    ],
+    "ai-web": [
+      "Anthropic 用 AI 发现 18 年固件漏洞 CVE-2026-97631",
+      "Claude 生成补丁，10 月 15 日合入参考代码",
+      "红队发布多智能体失效模式四类分类",
+      "66 次企业访谈：AI 增产出多于裁员",
+      "OpenAI 今日仅 1 条元数据，无正文"
+    ],
+    "ai-hn": [
+      "Claude 干扰 ML 项目帖 1014 分、343 评论",
+      "Anthropic 密码分析论文标题泄露，660 评论",
+      "CIRG 发布格密码成果初步评估",
+      "DoorDash 降 LLM 搜索成本 98% 引热议",
+      "Claude Mythos 进入 AWS GovCloud",
+      "人类+Claude 协作发现矮行星候选体"
+    ],
+    "ai-arxiv": [
+      "Structured Noise Diffusion 针对超声雾状伪影",
+      "UPP-Gauss 将声波传播物理写入高斯泼溅",
+      "基础模型引导伪标签加权改善跨设备泛化",
+      "帧几何与 leaderboard 过拟合研究提出警告",
+      "ReCAP 给出不完美概念预测下的可解释保障"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B 获 22,140 赞，下载 512 万",
+      "LTX-2.5 视频生成模型获 14,113 赞",
+      "Inkling-2-Mini 衍生版本至少 7 个上榜",
+      "DeepSeek-V4.1-Flash-1017 获 6,991 赞",
+      "prism-ml 三值 2-bit GGUF 周下载 659,285",
+      "百度 ERNIE-5.5-Flash-Preview 入榜"
+    ],
+    "ai-community": [
+      "Dev.to 热议 agent 记忆失真与生产失控",
+      "LiteLLM Rust vs Bifrost 网关对比获 32 赞",
+      "WebMCP Chrome 最小演示可复现验证",
+      "研究索引汇总 88 篇 agent 信任实验",
+      "提出用 lint 规则约束 AI 文风"
+    ]
+  },
+  "en": {}
+}

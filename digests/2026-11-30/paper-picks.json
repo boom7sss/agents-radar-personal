@@ -1,0 +1,18 @@
+{
+  "picks": [
+    {
+      "title": "Hybrid Physics-Driven Deep Learning for Enhanced Ultrasound Image Quality and Speckle Noise Suppression.",
+      "venue": "Ultrasonic imaging · 2026",
+      "url": "https://doi.org/10.1177/01617346261452679",
+      "takeaway": "提出物理正则化自监督去噪U-Net（PR-SSD-Net），以乘性散斑统计约束残差噪声模式，在保留结构的同时抑制散斑。",
+      "why": "可迁移点是把物理散斑统计作为残差一致性损失，用于自监督训练无需干净标签；前提是噪声模型须与真实采集或体模散斑匹配。"
+    },
+    {
+      "title": "A Novel Preprocessing Method for Common Carotid Artery Ultrasound Images Based on Phase Asymmetry Metric and Non-subsampled Shearlet Transform.",
+      "venue": "Ultrasonic imaging · 2026",
+      "url": "https://doi.org/10.1177/01617346261441786",
+      "takeaway": "用非下采样剪切波域分频子带、对高频子带自适应阈值去散斑，再用相位不对称度量做边缘增强，在模拟颈动脉图像评估CNR。",
+      "why": "可借鉴频域/子带解耦加相位一致性边缘保护的思路，以及结构保真的对照评估方式；需注意评估主要基于模拟图像，真实采集证据待确认。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "picks": [
+    {
+      "title": "开源医学影像浏览器 OHIF 修复预设快捷键不匹配问题",
+      "context": "OHIF 是可自托管的网页医学影像查看器，本次测试版修复了无匹配窗宽窗位预设却触发快捷键的问题。",
+      "relevance": "掌超若采用网页界面或复用其调窗交互，可避免按快捷键后无响应或状态错乱。",
+      "action": "进入调窗与快捷键模块开发时再评估，无需立即升级测试版。",
+      "category": "界面交互",
+      "source": "OHIF Viewer",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.120",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "医学影像渲染库 Cornerstone3D 新增方位标记边距配置",
+      "context": "Cornerstone3D 是网页端医学影像渲染与工具库，本次新增方位标记工具的可配置边距。",
+      "relevance": "影响掌超界面上方位字母与图像边缘留白，小屏布局可避免标记压住图像或被子图裁切。",
+      "action": "做小屏方位标记布局时参考其边距配置方式，暂不必须集成。",
+      "category": "界面交互",
+      "source": "Cornerstone3D",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.23.0",
+      "kind": "open-source-release"
+    }
+  ]
+}
