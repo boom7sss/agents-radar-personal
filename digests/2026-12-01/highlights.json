@@ -1,0 +1,64 @@
+{
+  "zh": {
+    "ai-cli": [
+      "生态进入长时多代理跨平台可靠性阶段",
+      "OpenCode 单日 50 Issue/50 PR 更新量最大",
+      "Claude Code 发布 v2.1.333，新增 REVIEW.md",
+      "OpenAI Codex 连发 5 个 0.174.0 alpha",
+      "Gemini CLI 发 v0.73.0 nightly，安全 PR 推进",
+      "Kimi Code CLI 过去 24 小时无活动"
+    ],
+    "ai-agents": [
+      "OpenClaw 24 小时 Issue/PR 各 500 条、发 2 版",
+      "v2026.11.13 稳定版含 706 commits、54 贡献者",
+      "待合并 PR 为已合并的 1.8 倍，P0/P1 仍 OPEN",
+      "memory provenance 落地不可用成讨论焦点",
+      "#210066 修复 WhatsApp 旧客户端永久掉线",
+      "#209772 推进 Claude 会话隔离，标兼容风险"
+    ],
+    "ai-trending": [
+      "Agent Skills 生态集中登榜成今日主线",
+      "obra/superpowers 单日 +1020 star",
+      "caveman 面向编码代理做 token 压缩",
+      "google-labs-code/stitch-skills 单日 +468 star",
+      "HKUDS/CLI-Anything 主张软件 Agent-Native",
+      "cursor/plugins 代表编码工具走向插件生态"
+    ],
+    "ai-web": [
+      "Anthropic 新增 9 篇，多为存量页面回流",
+      "内容聚焦 AI 使用实证测量与经济指数",
+      "OpenAI 今日新增 0 篇，无可分析内容",
+      "经济指数首报开源数据集，超三分之一职业有使用",
+      "对齐团队页收录 2026-10-27 智能体判断研究"
+    ],
+    "ai-hn": [
+      "Anthropic 格密码研究第三方评估 748 分居首",
+      "论文托管于 anthropics/formal-math 仓库",
+      "OpenAI 报告 GPT-6 Astra 安全任务隐蔽低效",
+      "OpenRouter 数据显示 Google 单日支出超 Anthropic",
+      "社区聚焦理论结果与实际破解的距离"
+    ],
+    "ai-arxiv": [
+      "今日 50 篇无超声去噪/重建相关投稿",
+      "Millie 2 在手机流式跑 177B、百万 token",
+      "Muon 相对 SGD 首获复杂度理论分离",
+      "智能体评测与可靠性为今日亮点方向之一",
+      "少样本去噪逐 crop 剂量控制应对局部退化"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B 以 22,177 点赞居榜首",
+      "LTX-2.5 视频模型 14,198 点赞、307 万下载",
+      "Inkling-2-Mini 衍生版本占榜单近三分之一",
+      "Ternary-Bonsai 2-bit 量化下载 79 万",
+      "facebook/sam3 分割模型下载 165 万"
+    ],
+    "ai-community": [
+      "社区讨论从能否用转向如何用得靠谱",
+      "Dev.to：AI 工作流砍成本 100 倍、快 27%",
+      "Agent Harness 横评对比四个框架",
+      "推理前护栏拦截 PII、密钥与提示注入",
+      "Lobste.rs 最高分为可形式化验证语言长文"
+    ]
+  },
+  "en": {}
+}
