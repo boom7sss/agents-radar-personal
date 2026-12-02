@@ -1157,7 +1157,26 @@
     "cornerstonejs/cornerstone3D@v5.24.0": "2026-11-30T15:06:43Z",
     "cornerstonejs/cornerstone3D@v5.23.0": "2026-11-30T14:07:25Z",
     "OHIF/Viewers@v3.14.0-beta.122": "2026-11-30T23:56:01Z",
-    "OHIF/Viewers@v3.14.0-beta.121": "2026-11-30T23:49:25Z"
+    "OHIF/Viewers@v3.14.0-beta.121": "2026-11-30T23:49:25Z",
+    "cornerstonejs/cornerstone3D@v5.25.0": "2026-12-01T21:58:23Z",
+    "OHIF/Viewers@v3.14.0-beta.123": "2026-12-01T20:47:21Z"
   },
-  "pendingItems": []
+  "pendingItems": [
+    {
+      "title": "Cornerstone3D v5.25.0",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.25.0",
+      "source": "Cornerstone3D",
+      "date": "2026-12-01T21:58:23Z",
+      "summary": "## What's Changed * feat(core): GPU memory failures, the wait for WebGL and calibration for auto by @igoroctaviano in https://github.com/cornerstonejs/cornerstone3D/pull/3167 **Full Changelog**: https://github.com/cornerstonejs/cornerstone3D/compare/v5.24.0...v5.25.0",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.123",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.123",
+      "source": "OHIF Viewer",
+      "date": "2026-12-01T20:47:21Z",
+      "summary": "## What's Changed * test(undo-redo): cover more measurement tools, spline and livewire contours, and the threshold brush by @diattamo in https://github.com/OHIF/Viewers/pull/6418 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.122...v3.14.0-beta.123",
+      "kind": "open-source-release"
+    }
+  ]
 }
