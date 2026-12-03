@@ -6,7 +6,246 @@
     <description>AI 开源生态每日简报 · Daily AI ecosystem digest</description>
     <language>zh-CN</language>
     <atom:link href="https://duanyytop.github.io/agents-radar/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 09:21:41 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:41:04 +0000</lastBuildDate>
+    <item>
+      <title>今日 AI 必看 2026-12-03</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-03/ai-picks</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-03/ai-picks</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>今日 AI 必看 · 2026-12-03 今天没有筛出足够高信号的必看条目；请查看下方专题日报。</description>
+      <content:encoded><![CDATA[<h1>今日 AI 必看 · 2026-12-03</h1>
+<p>今天没有筛出足够高信号的必看条目；请查看下方专题日报。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>今日论文精读 2026-12-03</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-03/ai-paper-picks</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-03/ai-paper-picks</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>超声课题精读 · 2026-12-03 从近几年已发表的期刊和会议论文中择优，重点关注超声去噪、去散斑和去噪质评。 今天没有筛出足够相关、值得精读的未推荐论文。</description>
+      <content:encoded><![CDATA[<h1>超声课题精读 · 2026-12-03</h1>
+<blockquote>
+<p>从近几年已发表的期刊和会议论文中择优，重点关注超声去噪、去散斑和去噪质评。</p>
+</blockquote>
+<p>今天没有筛出足够相关、值得精读的未推荐论文。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI CLI 工具社区动态日报 2026-12-03</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-03/ai-cli</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-03/ai-cli</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI CLI 工具社区动态日报 2026-12-03 生成时间: 2026-12-03 12:39 UTC | 覆盖工具: 9 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills 横向对比 今日横向对比暂时不可用；其余日报内容已正常生成。 各工具详细报告 Claude Code — anthropics/claude-code Claude Code Skills 社区热点 数据来源: anthropics/skills ⚠️ Skills 摘要生成失败。 ⚠️ 摘要生成失败。 OpenAI Codex — openai/codex ⚠️ 摘要生成失败。 Gemini CLI — google-gemini/gemini-cli ⚠️ 摘要生成失败。 GitHub Copilot CLI — github/copilot-cli ⚠️ 摘要生成失败。 Kimi Code CLI — Moon...</description>
+      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-12-03</h1>
+<blockquote>
+<p>生成时间: 2026-12-03 12:39 UTC | 覆盖工具: 9 个</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
+<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
+<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
+<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
+<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
+<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
+<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
+<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
+<li><a href="https://github.com/Hmbown/DeepSeek-TUI">DeepSeek TUI</a></li>
+<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
+</ul>
+<hr>
+<h2>横向对比</h2>
+<p><em>今日横向对比暂时不可用；其余日报内容已正常生成。</em></p>
+<hr>
+<h2>各工具详细报告</h2>
+<details>
+<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
+
+<h2>Claude Code Skills 社区热点</h2>
+<blockquote>
+<p>数据来源: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
+</blockquote>
+<p>⚠️ Skills 摘要生成失败。</p>
+<hr>
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>DeepSeek TUI</strong> — <a href="https://github.com/Hmbown/DeepSeek-TUI">Hmbown/DeepSeek-TUI</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<hr>
+<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI Agents 生态日报 2026-12-03</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-03/ai-agents</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-03/ai-agents</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>OpenClaw 生态日报 2026-12-03 Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-03 12:39 UTC OpenClaw NanoBot Hermes Agent PicoClaw NanoClaw NullClaw IronClaw LobsterAI TinyClaw Moltis CoPaw ZeptoClaw ZeroClaw OpenClaw 项目深度报告 ⚠️ 摘要生成失败。 横向生态对比 今日横向对比暂时不可用；其余日报内容已正常生成。 同赛道项目详细报告 NanoBot — HKUDS/nanobot ⚠️ 摘要生成失败。 Hermes Agent — nousresearch/hermes-agent ⚠️ 摘要生成失败。 PicoClaw — sipeed/picoclaw ⚠️ 摘要生成失败。 NanoClaw — qwibitai/nanoclaw ⚠️ 摘要生成失败。 NullClaw — nullclaw/nullclaw 过去24小时无活动。 IronClaw — nearai/i...</description>
+      <content:encoded><![CDATA[<h1>OpenClaw 生态日报 2026-12-03</h1>
+<blockquote>
+<p>Issues: 500 | PRs: 500 | 覆盖项目: 13 个 | 生成时间: 2026-12-03 12:39 UTC</p>
+</blockquote>
+<ul>
+<li><a href="https://github.com/openclaw/openclaw">OpenClaw</a></li>
+<li><a href="https://github.com/HKUDS/nanobot">NanoBot</a></li>
+<li><a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a></li>
+<li><a href="https://github.com/sipeed/picoclaw">PicoClaw</a></li>
+<li><a href="https://github.com/qwibitai/nanoclaw">NanoClaw</a></li>
+<li><a href="https://github.com/nullclaw/nullclaw">NullClaw</a></li>
+<li><a href="https://github.com/nearai/ironclaw">IronClaw</a></li>
+<li><a href="https://github.com/netease-youdao/LobsterAI">LobsterAI</a></li>
+<li><a href="https://github.com/TinyAGI/tinyagi">TinyClaw</a></li>
+<li><a href="https://github.com/moltis-org/moltis">Moltis</a></li>
+<li><a href="https://github.com/agentscope-ai/CoPaw">CoPaw</a></li>
+<li><a href="https://github.com/qhkm/zeptoclaw">ZeptoClaw</a></li>
+<li><a href="https://github.com/zeroclaw-labs/zeroclaw">ZeroClaw</a></li>
+</ul>
+<hr>
+<h2>OpenClaw 项目深度报告</h2>
+<p>⚠️ 摘要生成失败。</p>
+<hr>
+<h2>横向生态对比</h2>
+<p><em>今日横向对比暂时不可用；其余日报内容已正常生成。</em></p>
+<hr>
+<h2>同赛道项目详细报告</h2>
+<details>
+<summary><strong>NanoBot</strong> — <a href="https://github.com/HKUDS/nanobot">HKUDS/nanobot</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>Hermes Agent</strong> — <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>PicoClaw</strong> — <a href="https://github.com/sipeed/picoclaw">sipeed/picoclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>NanoClaw</strong> — <a href="https://github.com/qwibitai/nanoclaw">qwibitai/nanoclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>NullClaw</strong> — <a href="https://github.com/nullclaw/nullclaw">nullclaw/nullclaw</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>IronClaw</strong> — <a href="https://github.com/nearai/ironclaw">nearai/ironclaw</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>LobsterAI</strong> — <a href="https://github.com/netease-youdao/LobsterAI">netease-youdao/LobsterAI</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>TinyClaw</strong> — <a href="https://github.com/TinyAGI/tinyagi">TinyAGI/tinyagi</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>Moltis</strong> — <a href="https://github.com/moltis-org/moltis">moltis-org/moltis</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>CoPaw</strong> — <a href="https://github.com/agentscope-ai/CoPaw">agentscope-ai/CoPaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<details>
+<summary><strong>ZeptoClaw</strong> — <a href="https://github.com/qhkm/zeptoclaw">qhkm/zeptoclaw</a></summary>
+
+<p>过去24小时无活动。</p>
+</details>
+
+<details>
+<summary><strong>ZeroClaw</strong> — <a href="https://github.com/zeroclaw-labs/zeroclaw">zeroclaw-labs/zeroclaw</a></summary>
+
+<p>⚠️ 摘要生成失败。</p>
+</details>
+
+<hr>
+<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>AI 开源趋势日报 2026-12-03</title>
+      <link>https://duanyytop.github.io/agents-radar/#2026-12-03/ai-trending</link>
+      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-12-03/ai-trending</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI 开源趋势日报 2026-12-03 数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-03 12:39 UTC ⚠️ 趋势报告生成失败。 本日报由 agents-radar 自动生成。</description>
+      <content:encoded><![CDATA[<h1>AI 开源趋势日报 2026-12-03</h1>
+<blockquote>
+<p>数据来源: GitHub Trending + GitHub Search API | 生成时间: 2026-12-03 12:39 UTC</p>
+</blockquote>
+<hr>
+<p>⚠️ 趋势报告生成失败。</p>
+<hr>
+<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
+]]></content:encoded>
+    </item>
     <item>
       <title>今日 AI 必看 2026-12-02</title>
       <link>https://duanyytop.github.io/agents-radar/#2026-12-02/ai-picks</link>
@@ -8352,1364 +8591,6 @@ Y. Zhang, S. Jiang, Y. Tang et al. | cs.CV, cs.AI, cs.CL
 <blockquote>
 <p>注:本日报严格基于提供的标题、作者与摘要片段整理;&quot;是否含真实数据/结构保持的定量证据&quot;在多数摘要中被截断,文中未作超出材料的推断。</p>
 </blockquote>
-<hr>
-<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>Hugging Face 热门模型日报 2026-11-30</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-30/ai-hf</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-30/ai-hf</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Hugging Face 热门模型日报 2026-11-30 数据来源: Hugging Face Hub | 共 30 个模型 | 生成时间: 2026-11-30 23:26 UTC Hugging Face 热门模型日报（2026-11-30） 今日速览 今日榜单由两大头部模型领跑：Lightricks 的视频生成模型 LTX-2.5（14,113 赞）与 Qwen 的多模态模型 Qwen3.8-27B（22,140 赞）。Inkling-2-Mini 生态持续扩张，官方版、GGUF、量化、越狱与微调衍生版合计至少 7 个条目上榜，呈现明显的“基座-衍生”扩散。视频与多模态生成类模型表现强势，LTX-2.5、MAGI-2-preview 与多家图像模型共同占据榜单前列。社区量化与微调依旧活跃，prism-ml 的三值 2-bit GGUF 单周下载已达 659,285。此外，头部实验室也没有停止发布：DeepSeek、百度、Meta 与 Apple 均有新模型入榜。 热门模型 🧠 语言模型（LLM、对话模型、指令微调） Qwen/Qwen3.8-27B — https://hu...</description>
-      <content:encoded><![CDATA[<h1>Hugging Face 热门模型日报 2026-11-30</h1>
-<blockquote>
-<p>数据来源: <a href="https://huggingface.co/">Hugging Face Hub</a> | 共 30 个模型 | 生成时间: 2026-11-30 23:26 UTC</p>
-</blockquote>
-<hr>
-<h1>Hugging Face 热门模型日报（2026-11-30）</h1>
-<h2>今日速览</h2>
-<p>今日榜单由两大头部模型领跑：Lightricks 的视频生成模型 <strong>LTX-2.5</strong>（14,113 赞）与 Qwen 的多模态模型 <strong>Qwen3.8-27B</strong>（22,140 赞）。<strong>Inkling-2-Mini</strong> 生态持续扩张，官方版、GGUF、量化、越狱与微调衍生版合计至少 7 个条目上榜，呈现明显的“基座-衍生”扩散。视频与多模态生成类模型表现强势，LTX-2.5、MAGI-2-preview 与多家图像模型共同占据榜单前列。社区量化与微调依旧活跃，prism-ml 的三值 2-bit GGUF 单周下载已达 659,285。此外，头部实验室也没有停止发布：DeepSeek、百度、Meta 与 Apple 均有新模型入榜。</p>
-<hr>
-<h2>热门模型</h2>
-<h3>🧠 语言模型（LLM、对话模型、指令微调）</h3>
-<ul>
-<li><p><strong>Qwen/Qwen3.8-27B</strong> — <a href="https://huggingface.co/Qwen/Qwen3.8-27B">https://huggingface.co/Qwen/Qwen3.8-27B</a>
-Qwen ｜ 点赞 22,140 ｜ 下载 5,121,847
-Qwen 最新多模态对话基座（image-text-to-text），本周点赞第一，是整份榜单的关注度中心。</p>
-</li>
-<li><p><strong>deepseek-ai/DeepSeek-V4.1-Flash-1017</strong> — <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017</a>
-deepseek-ai ｜ 点赞 6,991 ｜ 下载 553,882
-DeepSeek V4.1 系列 Flash 版本，兼顾文本与图像理解，是开源侧最强的竞品之一。</p>
-</li>
-<li><p><strong>SulphurAI/Sulphur-3</strong> — <a href="https://huggingface.co/SulphurAI/Sulphur-3">https://huggingface.co/SulphurAI/Sulphur-3</a>
-SulphurAI ｜ 点赞 1,575 ｜ 下载 966,925
-基于 MiniMax-H3 微调的高下载量模型，下载量远超点赞，说明实际部署需求旺盛。</p>
-</li>
-<li><p><strong>baidu/ERNIE-5.5-Flash-Preview</strong> — <a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview">https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview</a>
-baidu ｜ 点赞 508 ｜ 下载 5,959
-百度 ERNIE 5.5 的 MoE 架构预览版（ernie5_5_moe），刚刚放出，评价仍在形成中。</p>
-</li>
-<li><p><strong>XingChen-AGI/Xing4.1-Preview-NVFP4</strong> — <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4">https://huggingface.co/XingChen-AGI/Xing4.1-Preview-NVFP4</a>
-XingChen-AGI ｜ 点赞 268 ｜ 下载 1,592
-Xing4.1 的 NVFP4 低精度发布版，反映 FP4 格式正在成为新模型的一等发布形态。</p>
-</li>
-<li><p><strong>KRAFTON/Raon-1-mini</strong> — <a href="https://huggingface.co/KRAFTON/Raon-1-mini">https://huggingface.co/KRAFTON/Raon-1-mini</a>
-KRAFTON ｜ 点赞 285 ｜ 下载 2,593
-游戏公司 KRAFTON 的小型自研语言模型，属于新进入者的早期试验。</p>
-</li>
-<li><p><strong>inclusionAI/Ling-3.2-air</strong> — <a href="https://huggingface.co/inclusionAI/Ling-3.2-air">https://huggingface.co/inclusionAI/Ling-3.2-air</a>
-inclusionAI ｜ 点赞 390 ｜ 下载 3,411
-Ling 系列轻量 MoE 视觉语言模型（bailing_moe_v3_vl，MIT 许可），带评测结果。</p>
-</li>
-</ul>
-<h3>🎨 多模态与生成（图像、视频、音频、文本到X）</h3>
-<ul>
-<li><p><strong>Lightricks/LTX-2.5</strong> — <a href="https://huggingface.co/Lightricks/LTX-2.5">https://huggingface.co/Lightricks/LTX-2.5</a>
-Lightricks ｜ 点赞 14,113 ｜ 下载 3,074,880
-覆盖图生视频、文生视频与视频生视频的全能视频生成模型，本周点赞第二、下载极高，是本周最强的生成模型发布。</p>
-</li>
-<li><p><strong>thinkingmachines/Inkling-2-Mini</strong> — <a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini">https://huggingface.co/thinkingmachines/Inkling-2-Mini</a>
-thinkingmachines ｜ 点赞 6,937 ｜ 下载 241,735
-Inkling-2 系列的官方多模态对话基座，本轮衍生生态的源头。</p>
-</li>
-<li><p><strong>facebook/sam3</strong> — <a href="https://huggingface.co/facebook/sam3">https://huggingface.co/facebook/sam3</a>
-facebook ｜ 点赞 8,619 ｜ 下载 1,651,746
-Meta 的 SAM3 分割模型，支持视频场景，是分割基础模型的重要更新。</p>
-</li>
-<li><p><strong>black-forest-labs/flux-3-image-klein-comfy</strong> — <a href="https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy">https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy</a>
-black-forest-labs ｜ 点赞 4,988 ｜ 下载 811,799
-FLUX 3 的 ComfyUI 单文件版本，主打图像编辑，对创作者非常友好。</p>
-</li>
-<li><p><strong>facebook/sam-3d-body-dinov3</strong> — <a href="https://huggingface.co/facebook/sam-3d-body-dinov3">https://huggingface.co/facebook/sam-3d-body-dinov3</a>
-facebook ｜ 点赞 2,381 ｜ 下载 23,083
-SAM 3D Body，面向三维人体网格恢复与姿态估计。</p>
-</li>
-<li><p><strong>higurashi-ai/Haru-4B</strong> — <a href="https://huggingface.co/higurashi-ai/Haru-4B">https://huggingface.co/higurashi-ai/Haru-4B</a>
-higurashi-ai ｜ 点赞 1,268 ｜ 下载 12,732
-4B 规模的全双工语音到语音模型，是全双工对话方向的新成员。</p>
-</li>
-<li><p><strong>inworld/voice-isolator</strong> — <a href="https://huggingface.co/inworld/voice-isolator">https://huggingface.co/inworld/voice-isolator</a>
-inworld ｜ 点赞 1,124 ｜ 下载 28,393
-语音隔离/降噪模型，属于实用的音频增强工具。</p>
-</li>
-<li><p><strong>apple/DepthPro2</strong> — <a href="https://huggingface.co/apple/DepthPro2">https://huggingface.co/apple/DepthPro2</a>
-apple ｜ 点赞 1,462 ｜ 下载 0
-Apple 的单目与视频度量深度估计模型，下载量仍为 0，说明刚刚上线，值得关注后续表现。</p>
-</li>
-<li><p><strong>kandinskylab/Kandinsky-ImageSR-2.0</strong> — <a href="https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0">https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</a>
-kandinskylab ｜ 点赞 509 ｜ 下载 2,958
-Kandinsky 系列图像超分模型。</p>
-</li>
-<li><p><strong>nvidia/Nemotron-Labs-Image-30B-A3B</strong> — <a href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B">https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</a>
-nvidia ｜ 点赞 509 ｜ 下载 2,688
-NVIDIA 的 30B-A3B MoE 图像模型（标签为 text-to-image / text-generation）。</p>
-</li>
-<li><p><strong>sand-ai/MAGI-2-preview</strong> — <a href="https://huggingface.co/sand-ai/MAGI-2-preview">https://huggingface.co/sand-ai/MAGI-2-preview</a>
-sand-ai ｜ 点赞 501 ｜ 下载 0
-支持文本图像到视频乃至音频视频联合生成的预览模型，下载量为 0，说明属于首批曝光阶段。</p>
-</li>
-<li><p><strong>inclusionAI/Ming-Image-0.2-Design</strong> — <a href="https://huggingface.co/inclusionAI/Ming-Image-0.2-Design">https://huggingface.co/inclusionAI/Ming-Image-0.2-Design</a>
-inclusionAI ｜ 点赞 344 ｜ 下载 1,300
-Ming 系列面向设计场景的文生图模型。</p>
-</li>
-</ul>
-<h3>🔧 专用模型（代码、数学、医疗、嵌入）</h3>
-<ul>
-<li><p><strong>llamaindex/OCRia-nano-1</strong> — <a href="https://huggingface.co/llamaindex/OCRia-nano-1">https://huggingface.co/llamaindex/OCRia-nano-1</a>
-llamaindex ｜ 点赞 503 ｜ 下载 14,857
-轻量 ONNX OCR 模型，输出 PDF 到 Markdown，面向文档解析流水线。</p>
-</li>
-<li><p><strong>mistralai/Mistral-Multimodal-Embed-1B</strong> — <a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B">https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B</a>
-mistralai ｜ 点赞 93 ｜ 下载 28
-Mistral 的多模态嵌入模型，主打视频-文本检索，是本周唯一的嵌入类新品。</p>
-</li>
-<li><p><strong>ibm-granite/granite-docling-v2-2b</strong> — <a href="https://huggingface.co/ibm-granite/granite-docling-v2-2b">https://huggingface.co/ibm-granite/granite-docling-v2-2b</a>
-ibm-granite ｜ 点赞 104 ｜ 下载 4
-IBM Granite Docling 文档理解 2B 版本，刚刚发布。</p>
-</li>
-</ul>
-<h3>📦 微调与量化（社区微调、GGUF、AWQ）</h3>
-<blockquote>
-<p>本条目的“量化与微调”部分包含大量 Inkling-2-Mini 与 Qwen3.8-27B 的衍生版本。</p>
-</blockquote>
-<ul>
-<li><p><strong>unsloth/Inkling-2-Mini-GGUF</strong> — <a href="https://huggingface.co/unsloth/Inkling-2-Mini-GGUF">https://huggingface.co/unsloth/Inkling-2-Mini-GGUF</a>
-unsloth ｜ 点赞 1,821 ｜ 下载 4,246,128
-Inkling-2-Mini 的官方风格 GGUF（MoE），下载量远超原版，是本地部署首选。</p>
-</li>
-<li><p><strong>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</strong> — <a href="https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF">https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF</a>
-AtomicChat ｜ 点赞 1,210 ｜ 下载 1,626,620
-去审查 LoRA + GGUF 版本，下载量可观。</p>
-</li>
-<li><p><strong>prism-ml/Ternary-Bonsai-2.5-27B-GGUF</strong> — <a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF">https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</a>
-prism-ml ｜ 点赞 998 ｜ 下载 659,285
-三值 2-bit 量化 27B 模型，为极端低比特推理提供范例。</p>
-</li>
-<li><p><strong>ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</strong> — <a href="https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF">https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</a>
-ISTA-DASLab ｜ 点赞 486 ｜ 下载 171,591
-采用 GSQ 与 RCO 混合精度量化的学术版 GGUF。</p>
-</li>
-<li><p><strong>orcarouter/Inkling-2-Mini-abliterated-GGUF</strong> — <a href="https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF">https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF</a>
-orcarouter ｜ 点赞 462 ｜ 下载 27,883
-abliterated（去拒绝）量化版。</p>
-</li>
-<li><p><strong>strata-engine/Inkling-2-Mini-Strata</strong> — <a href="https://huggingface.co/strata-engine/Inkling-2-Mini-Strata">https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</a>
-strata-engine ｜ 点赞 416 ｜ 下载 5,939
-Strata 版 MoE 量化变体。</p>
-</li>
-<li><p><strong>nari-labs/Qwen3.8-27B-NariQ-GGUF</strong> — <a href="https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF">https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF</a>
-nari-labs ｜ 点赞 350 ｜ 下载 53,903
-Qwen3.8-27B 的 NariQ GGUF 量化，面向编码 Agent 场景。</p>
-</li>
-<li><p><strong>DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF</strong> — <a href="https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF">https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF</a>
-DavidAU ｜ 点赞 4,594 ｜ 下载 1,982,763
-名字极长，集成了 MTP、Heretic、Uncensored 等特性的社区重型微调 GGUF，下载量近 200 万，是社区微调热度的典型代表。</p>
-</li>
-</ul>
-<hr>
-<h2>生态信号</h2>
-<p>本周生态由两大基座主导。<strong>Inkling-2-Mini</strong> 通过官方、unsloth GGUF、学术量化和越狱微调形成了一个完整的衍生谱系，其中下载量最高的条目接近 425 万；<strong>Qwen3.8-27B</strong> 则凭借极高的点赞数，加上 NariQ 与 DavidAU 等衍生版本，稳居多模态基座首位。开源权重依然占据绝对主导：Meta、Apple、NVIDIA、Lightricks 与 DeepSeek 均直接放出权重或单文件。量化活动明显向低比特与格式创新倾斜——三值 2-bit、NVFP4、GSQ/RCO 混合精度同台出现，反映出本地推理对极致压缩的需求。微调侧以去审查（uncensored/abliterated）和功能叠加为主，说明社区在模型能力之上追求可控性与个性化。</p>
-<h2>值得探索</h2>
-<ol>
-<li><p><strong>Lightricks/LTX-2.5</strong>（<a href="https://huggingface.co/Lightricks/LTX-2.5%EF%BC%89%E2%80%94">https://huggingface.co/Lightricks/LTX-2.5）—</a> 本周综合表现最强的生成模型，单模型覆盖图生视频、文生视频与视频生视频，下载量超过 300 万，是研究视频生成与用于实际生产管线的首选。</p>
-</li>
-<li><p><strong>prism-ml/Ternary-Bonsai-2.5-27B-GGUF</strong>（<a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF%EF%BC%89%E2%80%94">https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF）—</a> 三值 2-bit 量化的 27B 模型，是研究极端低比特推理质量边界的重要样本，下载量已达 65 万，说明需求真实存在。</p>
-</li>
-<li><p><strong>apple/DepthPro2</strong>（<a href="https://huggingface.co/apple/DepthPro2%EF%BC%89%E2%80%94">https://huggingface.co/apple/DepthPro2）—</a> 下载量为 0，说明刚刚上线，但支持单目与视频度量深度估计，适合作为三维与视频理解研究的新起点，值得提前评估。</p>
-</li>
-</ol>
-<hr>
-<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>技术社区 AI 动态日报 2026-11-30</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-30/ai-community</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-30/ai-community</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>技术社区 AI 动态日报 2026-11-30 数据来源: Dev.to (20 篇) + Lobste.rs (7 条) | 生成时间: 2026-11-30 23:26 UTC 技术社区 AI 动态日报（2026-11-30） 今日速览 今天技术社区围绕 AI 的讨论高度集中在**“代理能否被信任”**这一主线：Dev.to 上多数高互动文章都在讲 AI agent 的记忆失真、生产环境失控、PR 自动审查与回滚；Lobste.rs 则更偏底层与理论，关注形式化可验证语言、模型语义基础与智能体控制论。工程实践层面，AI Gateway 选型、agent 架构拆分（brain vs hands）、重复生成成本这类“上线后才会痛”的问题成为新焦点。教程生态也从“怎么搭 agent”转向“怎么测试、审计、自愈和廉检（lint）AI 输出”。 Dev.to 精选 Your agent remembers things that never happened 👍 9 · 💬 18 — 通过 Windows 环境变量字面量回显的真实案例，揭示 agent 记忆与工具输出被模型误读的机制，是...</description>
-      <content:encoded><![CDATA[<h1>技术社区 AI 动态日报 2026-11-30</h1>
-<blockquote>
-<p>数据来源: <a href="https://dev.to/">Dev.to</a> (20 篇) + <a href="https://lobste.rs/">Lobste.rs</a> (7 条) | 生成时间: 2026-11-30 23:26 UTC</p>
-</blockquote>
-<hr>
-<h1>技术社区 AI 动态日报（2026-11-30）</h1>
-<h2>今日速览</h2>
-<p>今天技术社区围绕 AI 的讨论高度集中在**“代理能否被信任”**这一主线：Dev.to 上多数高互动文章都在讲 AI agent 的记忆失真、生产环境失控、PR 自动审查与回滚；Lobste.rs 则更偏底层与理论，关注形式化可验证语言、模型语义基础与智能体控制论。工程实践层面，AI Gateway 选型、agent 架构拆分（brain vs hands）、重复生成成本这类“上线后才会痛”的问题成为新焦点。教程生态也从“怎么搭 agent”转向“怎么测试、审计、自愈和廉检（lint）AI 输出”。</p>
-<h2>Dev.to 精选</h2>
-<ol>
-<li><p><strong><a href="https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg">Your agent remembers things that never happened</a></strong>
-👍 9 · 💬 18 — 通过 Windows 环境变量字面量回显的真实案例，揭示 agent 记忆与工具输出被模型误读的机制，是理解 agent 可靠性问题的好切入点。</p>
-</li>
-<li><p><strong><a href="https://dev.to/rajan_nishad/i-let-ai-agents-run-my-production-site-for-6-months-heres-everything-they-broke-1mdh">I let AI agents run my production site for 6 months. Here&#39;s everything they broke.</a></strong>
-👍 5 · 💬 24 — 评论数全站最高，一份来自真实生产站点的 agent 故障清单，比任何理论文章都更直接地说明“让 agent 上线”的风险边界。</p>
-</li>
-<li><p><strong><a href="https://dev.to/hadil/litellm-rust-vs-bifrost-which-ai-gateway-can-handle-production-traffic-50n0">LiteLLM Rust vs Bifrost: Which AI Gateway Can Handle Production Traffic?</a></strong>
-👍 32 · 💬 9 — 点赞最高的技术文，针对 AI Gateway 的生产流量承载力做对比，适合正在做 LLM 接入层选型的团队。</p>
-</li>
-<li><p><strong><a href="https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e">A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent</a></strong>
-👍 19 · 💬 14 — 无模型、无 API key 即可验证的 WebMCP 最小样例（含 20/20 工具调用结果），是浏览器端 agent 工具注册的可复现参考。</p>
-</li>
-<li><p><strong><a href="https://dev.to/kenielzep97/research-index-what-ive-tested-about-trusting-ai-agents-and-what-it-shows-598c">Research Index: What I&#39;ve Tested About Trusting AI Agents, and What It Shows</a></strong>
-👍 14 · 💬 0 — 六个月内 88 篇实验的浓缩索引，把“信任 agent”拆成七条可检验结论，适合作为后续阅读的入口。</p>
-</li>
-<li><p><strong><a href="https://dev.to/debashish_ghosal/stop-asking-ai-to-sound-human-lint-it-like-code-k6">Stop Asking AI to &quot;Sound Human.&quot; Lint It Like Code.</a></strong>
-👍 14 · 💬 0 — 提出把 AI 文风约束从“提示词祈求”转为可执行的 lint 规则，是一个容易落地的新实践范式。</p>
-</li>
-<li><p><strong><a href="https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p">I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About &quot;Tests Pass&quot;</a></strong>
-👍 9 · 💬 1 — 讨论“测试通过 ≠ 安全”的多评审（jury）式 PR 审查思路，对引入 AI 改代码的团队有直接借鉴价值。</p>
-</li>
-<li><p><strong><a href="https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0">Your git diff says it is safe. Why I built Athena v1.4.0...</a></strong>
-👍 9 · 💬 3 — 开源工具 Athena v1.4.0：校验调用方、验证 AI 编辑、按位回滚失败，是 agent 自动改码的可审计方案。</p>
-</li>
-<li><p><strong><a href="https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d">Should you split your agent&#39;s brain from its hands?</a></strong>
-👍 7 · 💬 6 — 讨论把 agent 的推理（brain）与执行（hands）分离的架构权衡，涵盖护栏、空闲时间与状态管理，适合架构评审前阅读。</p>
-</li>
-<li><p><strong><a href="https://dev.to/sumama-jameel/i-fixed-every-bug-in-my-second-fine-tune-format-accuracy-still-went-from-80-to-12-31lj">I Fixed Every Bug In My Second Fine-Tune. Format Accuracy Still Went From 80% To 12%.</a></strong>
-👍 6 · 💬 0 — 一次代价高昂的微调失败复盘（约 50 小时免费 GPU），提醒格式准确率对数据细节的脆弱性。</p>
-</li>
-</ol>
-<h2>Lobste.rs 精选</h2>
-<ol>
-<li><p><strong><a href="https://blainehansen.me/post/mainstream-verifiable-language/">The need for a formally verifiable mainstream programming language</a> · <a href="https://lobste.rs/s/byfdgn/need_for_formally_verifiable_mainstream">讨论</a></strong>
-30 分 · 32 评论 — 今日分数与讨论量双高，把“AI 参与写代码”与形式化可验证性联系起来，是理解 AI 编程工具长期信任基础的关键议题。</p>
-</li>
-<li><p><strong><a href="https://progrium.github.io/9ux/">9/UX: a Macintosh-inspired desktop for 9front</a> · <a href="https://lobste.rs/s/vciex6/9_ux_macintosh_inspired_desktop_for">讨论</a></strong>
-21 分 · 7 评论 — 与 AI 无直接关系但被标为 ai/osdev，作为社区趣味与系统设计讨论值得一读。</p>
-</li>
-<li><p><strong><a href="https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf">Matrix Multiplication is Θ(n^2.25)</a> · <a href="https://lobste.rs/s/kn0pmh/matrix_multiplication_is_n_2_25">讨论</a></strong>
-6 分 · 10 评论 — OpenAI 相关预印本讨论矩阵乘法指数上界，对关注 AI 底层算力与数学进展者有价值。</p>
-</li>
-<li><p><strong><a href="https://arxiv.org/abs/1809.10756">An Introduction to Probabilistic Programming (2021)</a> · <a href="https://lobste.rs/s/qtjgym/introduction_probabilistic">讨论</a></strong>
-2 分 · 2 评论 — 经典概率编程入门，适合补上生成式模型之外的概率建模基础。</p>
-</li>
-<li><p><strong><a href="https://arxiv.org/html/2605.10754">The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents</a> · <a href="https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics">讨论</a></strong>
-1 分 · 0 评论 — 讨论量低但提出“agent 控制论”这一研究议程，对 agent 设计理论感兴趣者值得一读。</p>
-</li>
-<li><p><strong><a href="https://pithlessly.github.io/donkey-sentences-and-modules">Donkey Sentences and ML Modules</a> · <a href="https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules">讨论</a></strong>
-9 分 · 0 评论 — 把语言学难题与 ML 模块语义相连，偏 PLT 但思辨性强。</p>
-</li>
-<li><p><strong><a href="https://blueberrywren.dev/blog/anf-mutable/">Flat/non-higher-order construction of ANF via mutable holes</a> · <a href="https://lobste.rs/s/n0itvf/flat_non_higher_order_construction_anf">讨论</a></strong>
-7 分 · 1 评论 — 编译器 ANF 构造的技术细节，适合关注 AI 编译器/IR 实现的读者。</p>
-</li>
-</ol>
-<h2>社区脉搏</h2>
-<p>两个平台共同的主线是**“AI 的可靠性工程化”**：Dev.to 从产品侧讲 agent 记忆错误、生产事故、PR 审查与回滚；Lobste.rs 从理论侧讲形式化可验证与智能体控制论，二者其实是同一问题的两端。开发者对 AI 工具的实际关切已从“能不能用”转向“出错后能否发现、审计与回滚”，评论量最高的两篇（18 与 24 条评论）都涉及 agent 故障。新兴实践上，出现了把 AI 输出当代码来 lint、为 PR 组建“陪审团”、把 agent 的 brain 与 hands 拆分等模式，标志着 agent 工程正从 demo 阶段进入运维阶段。</p>
-<h2>值得精读</h2>
-<ol>
-<li><p><strong><a href="https://dev.to/rajan_nishad/i-let-ai-agents-run-my-production-site-for-6-months-heres-everything-they-broke-1mdh">I let AI agents run my production site for 6 months. Here&#39;s everything they broke.</a></strong> — 真实生产事故清单 + 全站最高评论量，是评估 agent 上线风险时最实用的材料。</p>
-</li>
-<li><p><strong><a href="https://dev.to/kenielzep97/research-index-what-ive-tested-about-trusting-ai-agents-and-what-it-shows-598c">Research Index: What I&#39;ve Tested About Trusting AI Agents, and What It Shows</a></strong> — 浓缩 88 篇实验的七条结论，可作为团队建立 agent 信任评估框架的起点。</p>
-</li>
-<li><p><strong><a href="https://blainehansen.me/post/mainstream-verifiable-language/">The need for a formally verifiable mainstream programming language</a> · <a href="https://lobste.rs/s/byfdgn/need_for_formally_verifiable_mainstream">讨论</a></strong> — 分数与讨论双高，帮助理解“AI 写代码”为何最终要落到可验证性这一长期命题上。</p>
-</li>
-</ol>
-<hr>
-<p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>今日 AI 必看 2026-11-29</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-29/ai-picks</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-29/ai-picks</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>今日 AI 必看 · 2026-11-29 TrojanMaxxing：权重空间一次性植入 VLM 后门 当日 HN 最高分论文，直接挑战现有对齐与安全评测有效性 来源：Hacker News Qwen3.8-27B 登顶 Hugging Face 人气榜 全榜最高点赞与下载，27B 多模态模型并已衍生多个社区版本 来源：Hugging Face 五个被投毒 GGUF 模型藏 Windows 木马 直击本地模型供应链安全，附自查方法，使用者需立即核查 来源：Dev.to OpenClaw 发布 v2026.11.12 并维持极高活跃度 单日 435 Issue、500 PR，但 310 条待合并暴露评审瓶颈 来源：OpenClaw 生态日报 Agent Skills 技能包生态集体上榜 社区从造 Agent 框架转向为已有 Agent 补垂直能力 来源：GitHub Trending UPP-Gauss：声传播物理引导的超声新视图合成 以物理先验替代纯外观拟合，代表超声重建新路线 来源：ArXiv Amazon 拟 75 亿美元收购 Decart 大厂以高额并购争抢 AI 人才的又一信...</description>
-      <content:encoded><![CDATA[<h1>今日 AI 必看 · 2026-11-29</h1>
-<ol>
-<li><p><strong>TrojanMaxxing：权重空间一次性植入 VLM 后门</strong>
-当日 HN 最高分论文，直接挑战现有对齐与安全评测有效性
-<a href="https://arxiv.org/abs/2611.27425">来源：Hacker News</a></p>
-</li>
-<li><p><strong>Qwen3.8-27B 登顶 Hugging Face 人气榜</strong>
-全榜最高点赞与下载，27B 多模态模型并已衍生多个社区版本
-<a href="https://huggingface.co/Qwen/Qwen3.8-27B">来源：Hugging Face</a></p>
-</li>
-<li><p><strong>五个被投毒 GGUF 模型藏 Windows 木马</strong>
-直击本地模型供应链安全，附自查方法，使用者需立即核查
-<a href="https://dev.to/gabrielanhaia/five-poisoned-gguf-models-a-trojan-after-the-last-tensor-orders-in-the-chat-template-1a93">来源：Dev.to</a></p>
-</li>
-<li><p><strong>OpenClaw 发布 v2026.11.12 并维持极高活跃度</strong>
-单日 435 Issue、500 PR，但 310 条待合并暴露评审瓶颈
-<a href="https://github.com/openclaw/openclaw">来源：OpenClaw 生态日报</a></p>
-</li>
-<li><p><strong>Agent Skills 技能包生态集体上榜</strong>
-社区从造 Agent 框架转向为已有 Agent 补垂直能力
-<a href="https://github.com/obra/superpowers">来源：GitHub Trending</a></p>
-</li>
-<li><p><strong>UPP-Gauss：声传播物理引导的超声新视图合成</strong>
-以物理先验替代纯外观拟合，代表超声重建新路线
-<a href="http://arxiv.org/abs/2611.33920v1">来源：ArXiv</a></p>
-</li>
-<li><p><strong>Amazon 拟 75 亿美元收购 Decart</strong>
-大厂以高额并购争抢 AI 人才的又一信号
-<a href="https://www.timesofisrael.com/amazon-to-buy-israeli-startup-decart-for-a-reported-7-5-billion-tapping-ai-talent/">来源：Hacker News</a></p>
-</li>
-<li><p><strong>Qwen Code 发布 v0.29.1 及每日构建</strong>
-当日九款 CLI 工具中唯一正式发版，含 Managed Agent 调度改造
-<a href="https://github.com/QwenLM/qwen-code">来源：AI CLI 工具社区日报</a></p>
-</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>今日论文精读 2026-11-29</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-29/ai-paper-picks</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-29/ai-paper-picks</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>超声课题精读 · 2026-11-29 从近几年已发表的期刊和会议论文中择优，重点关注超声去噪、去散斑和去噪质评。 Breast ultrasound image despeckling using multi-filtering DFrFT and adaptive fast BM3D. · Computer methods and programs in biomedicine · 2024 做什么： 用多滤波DFrFT预处理乳腺超声，再以自适应快速BM3D协同去斑；验证为公开乳腺超声数据上的指标对比，含合成与真实噪声需区分。 为什么读： 值得看其频域子带滤波与BM3D协同的对照设计及参数自适应；关键局限是仅有图像指标，无医生评分或下游诊断验证。 阅读论文 Scalable Diffusion Models with Transformers · ICCV · 2023 · 方法借鉴（未在超声验证） 做什么： DiT以潜空间patch transformer在ImageNet类别生成上做缩放实验，比较不同规模与结构变体。 为什么读： 可迁移假设：将结构/噪声分为独立token流并控...</description>
-      <content:encoded><![CDATA[<h1>超声课题精读 · 2026-11-29</h1>
-<blockquote>
-<p>从近几年已发表的期刊和会议论文中择优，重点关注超声去噪、去散斑和去噪质评。</p>
-</blockquote>
-<ol>
-<li><p><strong>Breast ultrasound image despeckling using multi-filtering DFrFT and adaptive fast BM3D.</strong> · <code>Computer methods and programs in biomedicine · 2024</code>
-<strong>做什么：</strong> 用多滤波DFrFT预处理乳腺超声，再以自适应快速BM3D协同去斑；验证为公开乳腺超声数据上的指标对比，含合成与真实噪声需区分。
-<strong>为什么读：</strong> 值得看其频域子带滤波与BM3D协同的对照设计及参数自适应；关键局限是仅有图像指标，无医生评分或下游诊断验证。
-<a href="https://doi.org/10.1016/j.cmpb.2024.108042">阅读论文</a></p>
-</li>
-<li><p><strong>Scalable Diffusion Models with Transformers</strong> · <code>ICCV · 2023 · 方法借鉴（未在超声验证）</code>
-<strong>做什么：</strong> DiT以潜空间patch transformer在ImageNet类别生成上做缩放实验，比较不同规模与结构变体。
-<strong>为什么读：</strong> 可迁移假设：将结构/噪声分为独立token流并控制容量对比，用于超声去斑的结构保真评估；原论文未做此分离，属推测，前提是具备配对干净图像。
-<a href="https://openaccess.thecvf.com/content/ICCV2023/html/Peebles_Scalable_Diffusion_Models_with_Transformers_ICCV_2023_paper.html">阅读论文</a></p>
-</li>
-</ol>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>AI CLI 工具社区动态日报 2026-11-29</title>
-      <link>https://duanyytop.github.io/agents-radar/#2026-11-29/ai-cli</link>
-      <guid isPermaLink="true">https://duanyytop.github.io/agents-radar/#2026-11-29/ai-cli</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>AI CLI 工具社区动态日报 2026-11-29 生成时间: 2026-11-29 18:43 UTC | 覆盖工具: 9 个 Claude Code OpenAI Codex Gemini CLI GitHub Copilot CLI Kimi Code CLI OpenCode Pi Qwen Code DeepSeek TUI Claude Code Skills 横向对比 AI CLI 工具社区横向对比分析报告（2026-11-29） 1. 生态全景 当日九款主流 AI CLI 工具均无新版本发布（Qwen Code 除外，发布 v0.29.1 正式版及每日构建），社区动态以 Issue 修复收尾与安全/稳定性议题为主。MCP 已成为贯穿所有工具的核心基础设施，但各社区暴露的问题从&amp;quot;能否连接&amp;quot;转向&amp;quot;认证可靠性、上下文占用、策略执行一致性&amp;quot;等深层问题。Agent 子系统的可靠性（终止语义误报、无限挂起、产出物丢失）成为 Claude Code、Codex、Gemini CLI、OpenCode、Qwen Code 共同的痛点。与此同时，...</description>
-      <content:encoded><![CDATA[<h1>AI CLI 工具社区动态日报 2026-11-29</h1>
-<blockquote>
-<p>生成时间: 2026-11-29 18:43 UTC | 覆盖工具: 9 个</p>
-</blockquote>
-<ul>
-<li><a href="https://github.com/anthropics/claude-code">Claude Code</a></li>
-<li><a href="https://github.com/openai/codex">OpenAI Codex</a></li>
-<li><a href="https://github.com/google-gemini/gemini-cli">Gemini CLI</a></li>
-<li><a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a></li>
-<li><a href="https://github.com/MoonshotAI/kimi-cli">Kimi Code CLI</a></li>
-<li><a href="https://github.com/anomalyco/opencode">OpenCode</a></li>
-<li><a href="https://github.com/badlogic/pi-mono">Pi</a></li>
-<li><a href="https://github.com/QwenLM/qwen-code">Qwen Code</a></li>
-<li><a href="https://github.com/Hmbown/DeepSeek-TUI">DeepSeek TUI</a></li>
-<li><a href="https://github.com/anthropics/skills">Claude Code Skills</a></li>
-</ul>
-<hr>
-<h2>横向对比</h2>
-<h1>AI CLI 工具社区横向对比分析报告（2026-11-29）</h1>
-<h2>1. 生态全景</h2>
-<p>当日九款主流 AI CLI 工具<strong>均无新版本发布</strong>（Qwen Code 除外，发布 v0.29.1 正式版及每日构建），社区动态以 Issue 修复收尾与安全/稳定性议题为主。<strong>MCP 已成为贯穿所有工具的核心基础设施</strong>，但各社区暴露的问题从&quot;能否连接&quot;转向&quot;认证可靠性、上下文占用、策略执行一致性&quot;等深层问题。<strong>Agent 子系统的可靠性</strong>（终止语义误报、无限挂起、产出物丢失）成为 Claude Code、Codex、Gemini CLI、OpenCode、Qwen Code 共同的痛点。与此同时，<strong>安全边界与凭据治理</strong>（MCP token 明文输出、审批策略被旁路、OAuth 凭据不传递）在多个工具中集中浮现，说明生态已进入从功能扩张到工程化收敛的阶段。</p>
-<h2>2. 各工具活跃度对比</h2>
-<table>
-<thead>
-<tr>
-<th>工具</th>
-<th>Issues 更新</th>
-<th>PR 更新</th>
-<th>Release</th>
-<th>当日主要状态</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Claude Code</strong></td>
-<td>20 条高互动（全部 CLOSED）</td>
-<td>10 条（1 CLOSED / 9 OPEN）</td>
-<td>无</td>
-<td>集中关闭缺陷，PR 以仓库维护与插件工具链修复为主</td>
-</tr>
-<tr>
-<td><strong>OpenAI Codex</strong></td>
-<td>10 条热点 + 3 关闭</td>
-<td>10 条（部分 CLOSED）</td>
-<td>无</td>
-<td>Windows 桌面端阻塞性问题为主，PR 侧重内部服务质量</td>
-</tr>
-<tr>
-<td><strong>Gemini CLI</strong></td>
-<td>10 条热点（P1/P2 混合）</td>
-<td>~15 条（多为当日新建小修复）</td>
-<td>无</td>
-<td>Agent 子系统缺陷待复测，PR 高频小型修复</td>
-</tr>
-<tr>
-<td><strong>GitHub Copilot CLI</strong></td>
-<td>48 条更新（17/20 带 <code>area:mcp</code>）</td>
-<td>无</td>
-<td>无</td>
-<td>MCP 认证链路集中清理，多为 CLOSED</td>
-</tr>
-<tr>
-<td><strong>Kimi Code CLI</strong></td>
-<td>无</td>
-<td>无</td>
-<td>无</td>
-<td>过去 24 小时无活动</td>
-</tr>
-<tr>
-<td><strong>OpenCode</strong></td>
-<td>10 条热点 + 补充</td>
-<td>10 条</td>
-<td>无</td>
-<td>v2.4.2 发版收尾，沙盒架构与迁移问题并行</td>
-</tr>
-<tr>
-<td><strong>Pi</strong></td>
-<td>10 条热点（多个 OPEN）</td>
-<td>10 条（多为 CLOSED）</td>
-<td>无</td>
-<td>TUI 输入健壮性与压缩/缓存效率双线</td>
-</tr>
-<tr>
-<td><strong>Qwen Code</strong></td>
-<td>10 条热点 + 补充</td>
-<td>10 条</td>
-<td><strong>v0.29.1 + nightly</strong></td>
-<td>Managed Agent 调度改造，CI 失败噪音高</td>
-</tr>
-<tr>
-<td><strong>DeepSeek TUI</strong></td>
-<td>3 条（全部 OPEN）</td>
-<td>3 条（全部 OPEN）</td>
-<td>无</td>
-<td>样本量最小，聚焦策略执行一致性安全缺陷</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p>注：Claude Code 的&quot;20 条高互动 Issue 全部 CLOSED&quot;是筛选后口径；Copilot CLI 的 48 条为当日全部更新量。各源统计口径不一，表中数据仅反映当日摘要所述范围。</p>
-</blockquote>
-<h2>3. 共同关注的功能方向</h2>
-<p><strong>（1）MCP 的成熟化治理（全生态）</strong></p>
-<ul>
-<li><strong>认证可靠性</strong>：Copilot CLI 最集中——&quot;OAuth 成功但请求不带凭据&quot;（#3838）、令牌停止刷新致全部提示失效（#4929）、回调端口不匹配（#4795）。</li>
-<li><strong>上下文占用</strong>：Copilot CLI #3539（System/Tools 占 73% 上下文）、OpenCode #47721（52 张图片超 50 上限）。</li>
-<li><strong>协议演进</strong>：Pi 落地无状态 MCP 协议 <code>2026-07-28</code>（#12479/#12652）；Gemini CLI 修复 MCP 指令注入层级（#30524）、协议版本转发（#30504）。</li>
-<li><strong>安全收窄</strong>：Codex #31328 不再向直连 MCP 服务器暴露 turn 上下文；Qwen Code #17854/#18667 指出 MCP 信任与调用守卫缺口。</li>
-</ul>
-<p><strong>（2）Agent 子系统的可靠性与安全边界</strong></p>
-<ul>
-<li><strong>终止语义误报</strong>：Gemini CLI #22323（子代理达 MAX_TURNS 却报 GOAL 成功）、OpenCode #59339（<code>doom_loop</code> 无断言）。</li>
-<li><strong>挂起与生命周期</strong>：Gemini CLI #21409（generalist agent 无限挂起）、Copilot CLI #4850（后台子代理无限运行）、OpenCode #66889（subagent 深度限制）。</li>
-<li><strong>产出物与状态丢失</strong>：Qwen Code #18651（worktree 清理误删 gitignore 交付物）、Pi #12181（LiveDoc 永不可读）。</li>
-<li><strong>安全护栏</strong>：Gemini CLI #22672（阻止 <code>git reset</code>/<code>--force</code>）、DeepSeek TUI #7575/#7576（策略对 <code>bash</code>/MCP/子代理失效）。</li>
-</ul>
-<p><strong>（3）配置与行为一致性</strong></p>
-<ul>
-<li><strong>配置被忽略</strong>：Gemini CLI #22267（settings.json 覆盖被 Browser Agent 忽略）、Codex #28443（<code>enabled=false</code> 被忽略）、OpenCode #49550（agent 级配置静默丢弃）。</li>
-<li><strong>文档与行为不符</strong>：Claude Code #99130（Mods 默认开启与文档不符）、DeepSeek TUI #7575（限制未覆盖 <code>bash</code>）。</li>
-</ul>
-<p><strong>（4）扩展机制（Skills/插件/Mods）</strong></p>
-<ul>
-<li><strong>手动可发现性</strong>：Gemini CLI #30535（<code>/skill-name</code> 手动激活）、#21968（模型不主动用技能）↔ Claude Code skills-over-MCP（#106550）。</li>
-<li><strong>插件能力边界</strong>：Claude Code #103676（<code>$.http</code>）、#109000（Mod 自主 MCP 调用）、OpenCode #60976（GUI 插件加载，17 👍）。</li>
-</ul>
-<p><strong>（5）上下文压缩与缓存成本</strong></p>
-<ul>
-<li>Pi #12572（CJK token 低估致压缩永久失败）、#12664（压缩复用缓存前缀）；OpenCode #58128（硬编码重试）、#53107（413 无法恢复）；Qwen Code #15486（压缩后重复估算）。这是唯一横跨四款工具、且直接关联<strong>使用成本</strong>的共性诉求。</li>
-</ul>
-<p><strong>（6）Windows 与跨平台稳定性</strong></p>
-<ul>
-<li>Codex Windows 桌面端五项阻塞性故障（#62918/#63042/#59941/#64618）；OpenCode Windows conhost 进程与主进程崩溃（#67107/#67158）；Claude Code 跨平台 UI 缺陷集中。</li>
-</ul>
-<h2>4. 差异化定位分析</h2>
-<table>
-<thead>
-<tr>
-<th>工具</th>
-<th>功能侧重</th>
-<th>目标用户</th>
-<th>技术路线特征</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>Claude Code</strong></td>
-<td>Mods 插件体系、MCP+Skills 融合、桌面端体验</td>
-<td>终端重度开发者、插件开发者</td>
-<td>以扩展生态拉动，Issue 治理（stale 策略）成熟，插件工具链稳健性为当前重点</td>
-</tr>
-<tr>
-<td><strong>OpenAI Codex</strong></td>
-<td>桌面端（Work/Cloud）、Computer Use、Browser Use</td>
-<td>桌面端一体化用户、企业集成</td>
-<td>内部服务质量驱动（缓存/连接器/并行工具调用），安全信任边界收紧明显</td>
-</tr>
-<tr>
-<td><strong>Gemini CLI</strong></td>
-<td>Agent 子系统、AST 感知代码理解、OS 沙箱</td>
-<td>研究者、Agent 工程团队</td>
-<td>EPIC 式调研驱动（#19873/#22745），小型高频修复，跟进 Claude Code 技能交互范式</td>
-</tr>
-<tr>
-<td><strong>GitHub Copilot CLI</strong></td>
-<td>MCP 生态集成（企业身份/第三方服务）</td>
-<td>企业团队、VS Code 用户</td>
-<td>逐例修补 OAuth 认证链路，企业 IdP（Entra）适配为短板，PR 静默</td>
-</tr>
-<tr>
-<td><strong>OpenCode</strong></td>
-<td>桌面端项目模型、插件系统、实验沙盒</td>
-<td>桌面 GUI 用户、插件开发者</td>
-<td>2.x 数据模型迁移中，实验性 Agent 沙盒（bubblewrap），发版工程化收紧</td>
-</tr>
-<tr>
-<td><strong>Pi</strong></td>
-<td>TUI 交互健壮性、持久化（Durable）、协议前沿</td>
-<td>终端极客、自建 agent harness 者</td>
-<td>最前沿的 MCP 无状态协议落地，非拉丁文本与缓存成本敏感，贡献流程有摩擦</td>
-</tr>
-<tr>
-<td><strong>Qwen Code</strong></td>
-<td>Managed Agent 托管调度、外部 Workspace</td>
-<td>托管式部署、企业集成方</td>
-<td>从轮询放置转向拉取式认领（#18514→#18690），CI/E2E 自动化投入重，安全审查沙箱分层</td>
-</tr>
-<tr>
-<td><strong>DeepSeek TUI</strong></td>
-<td>策略/沙箱安全语义</td>
-<td>安全敏感用户</td>
-<td>本期样本小（3+3），核心矛盾是&quot;限制可被旁路&quot;，处于验证早期</td>
-</tr>
-</tbody></table>
-<p><strong>总体区分</strong>：Claude Code 与 OpenCode 偏<strong>扩展生态型</strong>；Codex 与 Qwen Code 偏<strong>托管/桌面一体化</strong>；Gemini CLI 与 Pi 偏<strong>协议/研究前沿</strong>；Copilot CLI 是<strong>企业 MCP 集成</strong>的典型样本；DeepSeek TUI 处于<strong>窄而深</strong>的安全验证阶段。</p>
-<h2>5. 社区热度与成熟度</h2>
-<p><strong>热度分层（基于当日互动量）</strong></p>
-<ul>
-<li><strong>最高热</strong>：GitHub Copilot CLI（48 条 Issue 更新）、Qwen Code（#18342 单条 95 评论、#18252 64 评论）、OpenAI Codex（#62918 29 评论）。Qwen Code 的高评论量部分来自<strong>自动生成的 CI 失败报告</strong>，属噪音，需折价看待。</li>
-<li><strong>高热且聚焦</strong>：Gemini CLI（P1 缺陷评论集中）、OpenCode（#28030 22 评论/22 👍）、Claude Code（#16550 41 评论/79 👍，反映长期核心诉求）。</li>
-<li><strong>小而深</strong>：Pi（输入层缺陷评论集中但用户群窄）、DeepSeek TUI（3 条 Issue，样本不足）。</li>
-</ul>
-<p><strong>成熟度信号</strong></p>
-<ul>
-<li><strong>治理成熟</strong>：Claude Code 的 stale 清理策略 PR（#112436/#112684）显示维护者主动回应&quot;误关高价值 Issue&quot;，Issue 治理最系统。</li>
-<li><strong>发版工程化</strong>：OpenCode 的发布前门禁（#67168 tag 需先过 verify）、Qwen Code 的分层审查沙箱，说明从追速度转向控质量。</li>
-<li><strong>快速迭代中</strong>：Pi（协议前沿 + 高频小 PR）、Qwen Code（Managed Agent 架构重构进行时）、OpenCode（2.x 数据模型迁移未完成，数据丢失风险 #50130 仍 OPEN）。</li>
-<li><strong>相对停滞</strong>：Kimi Code CLI 当日无活动；GitHub Copilot CLI 当日无 PR，修复依赖 Issue 清理而非代码公开推进。</li>
-</ul>
-<h2>6. 值得关注的趋势信号</h2>
-<p><strong>（1）&quot;限制被旁路&quot;比&quot;没有限制&quot;更危险。</strong> DeepSeek TUI #7575/#7576、Qwen Code #17854/#18667、Codex 安全拦截误报（#34118/#53639）共同表明：<strong>声明的安全策略必须在所有执行路径（bash、MCP、子代理、后台任务）一致生效</strong>。对构建企业 agent 的开发者：不要假设文件级 deny-list 能覆盖 shell 逃逸，需在架构层做策略注入而非工具层打补丁。</p>
-<p><strong>（2）MCP 正从&quot;连接协议&quot;变为&quot;治理协议&quot;。</strong> 认证链路不一致（Copilot CLI）、上下文泄露（Codex #31328）、无状态协议演进（Pi）、指令注入层级（Gemini CLI）说明 MCP 的生产化痛点在<strong>身份、上下文与生命周期</strong>，而非连接本身。选型时应评估各工具对 OAuth 刷新、多服务器对账、token 预算的控制粒度。</p>
-<p><strong>（3）Agent 的&quot;成功&quot;语义不可信是可量化的信任危机。</strong> Gemini CLI #22323（中断报成功）、#30521（失败命令报 <code>success</code>）、Qwen Code #15486（并发下拒绝）揭示：<strong>在 CI/无头场景中，agent 的输出契约需要独立的退出码与状态校验</strong>，不能依赖模型的自我报告。构建自动化流水线的团队应增加外部断言层。</p>
-<p><strong>（4）上下文成本正成为一等公民。</strong> 压缩失败（CJK 低估）、硬编码重试、413 无法恢复、缓存前缀不复用——这些问题的共同点是<strong>把成本从&quot;能用&quot;变成&quot;用不起&quot;</strong>。开发者应优先关注各工具是否支持<strong>可配置的重试/超时/预算</strong>（OpenCode #58128、Pi 缓存复用），而非只看上下文窗口标称值。</p>
-<p><strong>（5）非拉丁文本与跨平台是长期被低估的缺口。</strong> Pi #12572（CJK token 估算）、Gemini CLI Wayland/Node 12 兼容、Codex/OpenCode 的 Windows 稳定性，说明<strong>主流工具的默认路径高度偏向英文 + macOS</strong>。多语言或混合平台的团队需预留验证与回归成本。</p>
-<p><strong>（6）硬编码默认值是被反复点名的反模式。</strong> OpenCode（重试/<code>/btw</code> 超时/目录超时）、Pi（tokens 估算）、Codex（重试延迟）三地出现，建议技术决策者在评估工具时把<strong>默认值可配置性</strong>列为首要筛选条件之一。</p>
-<hr>
-<p><strong>综合判断</strong>：生态整体已从 2025 年的&quot;功能抢占&quot;进入 <strong>2026 年的&quot;工程化与信任基建&quot;阶段</strong>——MCP 治理、Agent 可靠性、安全边界一致性、成本可控性将成为下一轮工具差异化的主战场。当前社区治理最成熟的是 Claude Code，协议最前沿的是 Pi，托管架构推进最快的是 Qwen Code，而企业 MCP 集成与 Windows 稳定性分别是 Copilot CLI 与 Codex/OpenCode 最需补齐的短板。</p>
-<hr>
-<h2>各工具详细报告</h2>
-<details>
-<summary><strong>Claude Code</strong> — <a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></summary>
-
-<h2>Claude Code Skills 社区热点</h2>
-<blockquote>
-<p>数据来源: <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
-</blockquote>
-<h1>Claude Code Skills 社区热点报告</h1>
-<blockquote>
-<p>数据来源：github.com/anthropics/skills；数据截止 2026-11-29。所有 PR 评论数字段（&quot;评论: undefined&quot;）在源数据中缺失，以下&quot;关注度&quot;以 Issue 评论数与 PR 更新活跃度综合判断，不做虚构补全。</p>
-</blockquote>
-<hr>
-<h2>1. 热门 Skills 排行（PR）</h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>Skill / PR</th>
-<th>功能</th>
-<th>讨论热点</th>
-<th>状态</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>1</td>
-<td>mcp-builder 修复 <a href="https://github.com/anthropics/skills/pull/1742">#1742</a></td>
-<td>适配 <code>mcp&gt;=2.0.0</code> 中 <code>streamablehttp_client</code> → <code>streamable_http_client</code> 重命名，及自定义 header 通过 <code>create_mcp_http_client</code> 配置</td>
-<td>关联 issue #1668；MCP SDK 破坏性升级导致的兼容问题；创建至更新跨度约 1 个月</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>2</td>
-<td>skill-creator 触发评估隔离 <a href="https://github.com/anthropics/skills/pull/1298">#1298</a></td>
-<td>修复 trigger eval 误报遗漏/无效分数：并行 worker 命令探测竞争、Windows 上 subprocess pipe 的 <code>select()</code> 失效、无关工具中断扫描、运行时失败被误判为非触发</td>
-<td>与 #556、#1352、#1997 共同指向 skill-creator 评估管线可靠性；更新至 2026-09-16</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>3</td>
-<td>md2video-audio <a href="https://github.com/anthropics/skills/pull/1703">#1703</a></td>
-<td>零成本将 Markdown 编译为带拟真旁白的 MP4 视频</td>
-<td>内容自动化（文档→视频）新方向；创建 2026-09-01，更新 09-15</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>4</td>
-<td>pyxel 复古游戏开发 <a href="https://github.com/anthropics/skills/pull/525">#525</a></td>
-<td>用 Python/Pyxel 创建、调试、验证复古游戏，支持无头输入驱动运行与逐帧检查</td>
-<td>老牌长尾 PR（创建 2026-03-05，更新 2026-11-01），持续维护；游戏/可视化验证方向</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>5</td>
-<td>webapp-testing 安全修复 <a href="https://github.com/anthropics/skills/pull/1980">#1980</a></td>
-<td><code>with_server.py</code> 去除 <code>shell=True</code>，避免未净化的用户/agent 命令字符串进入系统 shell</td>
-<td>安全类修复；创建 2026-10-06，更新 11-01</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>6</td>
-<td>notion-spec-to-implementation + quantitative-resume-auditor <a href="https://github.com/anthropics/skills/pull/1245">#1245</a></td>
-<td>将产品/技术 spec 拆解为可执行的 Notion 任务（含验收标准）；另一 skill 做简历量化审计</td>
-<td>规格→任务工作流自动化；创建 06-02，更新 10-15</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>7</td>
-<td>proofcore-contract-auditor <a href="https://github.com/anthropics/skills/pull/1771">#1771</a></td>
-<td>对 Solidity / Rust 智能合约做静态分析，并将审计证明锚定到 TON 区块链</td>
-<td>Web3 垂直场景；更新 2026-09-16</td>
-<td>OPEN</td>
-</tr>
-<tr>
-<td>8</td>
-<td>document-typography <a href="https://github.com/anthropics/skills/pull/514">#514</a></td>
-<td>生成文档的排印质量控制：孤行词换行、标题孤悬页底、编号错位</td>
-<td>文档产出质量；创建 2026-03-04，13 天内有更新后停止</td>
-<td>OPEN</td>
-</tr>
-</tbody></table>
-<blockquote>
-<p>说明：源数据中所有 PR 的评论数字段均为 undefined、点赞均为 0，故排序依据为功能影响面、关联 Issue 密度与更新活跃度。</p>
-</blockquote>
-<hr>
-<h2>2. 社区需求趋势（源自 Issues）</h2>
-<ul>
-<li><strong>Skill 可信与命名空间安全（最高热度）</strong>：Issue <a href="https://github.com/anthropics/skills/issues/492">#492</a>（46 评论）指出社区 skill 以 <code>anthropic/</code> 命名空间分发、冒充官方，构成信任边界滥用风险。这是当前讨论量最大的议题。</li>
-<li><strong>组织级 Skill 共享 / 分发</strong>：<a href="https://github.com/anthropics/skills/issues/228">#228</a>（17 评论，👍8）希望 Claude.ai 内支持组织内共享 skill，替代&quot;下载 .skill 文件再经 Slack 分发、手动上传&quot;的现状。</li>
-<li><strong>Skill 评估与触发可靠性（工程痛点集中区）</strong>：<a href="https://github.com/anthropics/skills/issues/556">#556</a>（<code>claude -p</code> 触发率 0%）、<a href="https://github.com/anthropics/skills/issues/1352">#1352</a>（并行 worker 交叉匹配 skill UUID 导致假阴性）、<a href="https://github.com/anthropics/skills/issues/202">#202</a>（skill-creator 应改为操作型而非教学文档）——社区强烈期待 skill-creator 从&quot;文档&quot;转为&quot;可验证工具链&quot;。</li>
-<li><strong>外部 Skill 贡献通道</strong>：<a href="https://github.com/anthropics/skills/issues/1329">#1329</a>（compact-memory，用符号化记法压缩长时 agent 状态）延续 #1328 关于&quot;是否欢迎外部贡献&quot;的追问。</li>
-<li><strong>Agent 质量与治理</strong>：<a href="https://github.com/anthropics/skills/issues/1385">#1385</a> 提出&quot;推理质量门&quot;三段式管线（任务前校准 → 对抗评审 → 交付验证）；<a href="https://github.com/anthropics/skills/issues/412">#412</a>（已关闭）提议 agent-governance（策略执行、威胁检测、信任评分、审计）。</li>
-<li><strong>上下文占用与去重</strong>：<a href="https://github.com/anthropics/skills/issues/1487">#1487</a> 指出 <code>claude-api</code> skill 单次工具调用注入约 156k tokens；<a href="https://github.com/anthropics/skills/issues/189">#189</a>（👍9）反映 document-skills 与 example-skills 插件内容重复导致上下文冗余。</li>
-<li><strong>Skill 描述规范</strong>：<a href="https://github.com/anthropics/skills/issues/2064">#2064</a> 指出 theme-factory 的 description 只说明&quot;做什么&quot;、未说明&quot;何时用&quot;——对应 skill 触发设计的最佳实践诉求。</li>
-<li><strong>文档类 skill 的稳定性缺陷</strong>：docx（<a href="https://github.com/anthropics/skills/issues/2018">#2018</a> 合并 run 时丢失命名空间声明、写出非法 XML）、pptx、xlsx、slack-gif-creator（<a href="https://github.com/anthropics/skills/issues/1868">#1868</a> 渐变底色插值差一）等底层脚本 bug 密集。</li>
-</ul>
-<hr>
-<h2>3. 高潜力待合并 Skills（近期可能落地）</h2>
-<ul>
-<li><strong>#1298 skill-creator 评估修复</strong>（<a href="https://github.com/anthropics/skills/pull/1298">链接</a>）：直接对位社区呼声最高的 #556 / #1352 系列问题，且已有维护动作至 09-16；一旦合入可解锁多条相关 issue。</li>
-<li><strong>#1980 webapp-testing 去除 shell=True</strong>（<a href="https://github.com/anthropics/skills/pull/1980">链接</a>）：安全类、改动面小、逻辑清晰，属典型易合入修复。</li>
-<li><strong>#1975 / #1976 / #1977 一组小修</strong>（<a href="https://github.com/anthropics/skills/pull/1975">pptx</a>、<a href="https://github.com/anthropics/skills/pull/1976">webapp-testing</a>、<a href="https://github.com/anthropics/skills/pull/1977">algorithmic-art</a>）：同一作者（gerardrecinto）、均带 Fixes 链接（#1809 / #1891 / #1897）、均为边界条件修正，合入阻力低。</li>
-<li><strong>#2019 xlsx 定义名解析</strong>（<a href="https://github.com/anthropics/skills/pull/2019">链接</a>）：修复 #2013 中工作表级定义名/别名漏检导致的外部链接风险假阴性，功能影响面明确。</li>
-<li><strong>#1681 / #1997 skill-creator 工程修复</strong>（<a href="https://github.com/anthropics/skills/pull/1681">链接1</a>、<a href="https://github.com/anthropics/skills/pull/1997">链接2</a>）：分别解决脚本独立执行 <code>ModuleNotFoundError</code> 与 YAML frontmatter 标量解析偏差，与 #1298 同属一条修复主线。</li>
-<li><strong>#2108 README 澄清文档 skills 快照状态</strong>（<a href="https://github.com/anthropics/skills/pull/2108">链接</a>）：纯文档改动，引用可验证的导出里程碑（#1447 / #330），合入门槛最低。</li>
-</ul>
-<hr>
-<h2>4. Skills 生态洞察</h2>
-<p><strong>社区当前最集中的诉求是&quot;可信与可验证&quot;：一边要求收紧 skill 的分发命名空间与安全边界（#492、#1980），一边要求把 skill-creator 的评估/触发从不可靠的启发式修成可信工具链（#556、#1352、#1298、#1997）——即先解决&quot;skill 能不能被信任、能不能被验证&quot;，再谈扩张生态。</strong></p>
-<hr>
-<p><em>注：本报告仅基于所供数据；PR 评论数与点赞字段在源数据中缺失，未作任何推断性补充。</em></p>
-<hr>
-<h1>Claude Code 社区动态日报（2026-11-29）</h1>
-<h2>1. 今日速览</h2>
-<p>今日无新版本发布，社区动态集中在 Issues 集中关闭——过去24小时更新的 20 条高互动 Issue 全部为 CLOSED，涵盖桌面端、插件/Mods、MCP、Skills 等模块的缺陷修复与功能落地。桌面端（Windows/macOS）与插件/Mods 体系是本轮修复的主战场；PR 侧则集中在仓库维护脚本（stale 清理逻辑）与插件开发工具的稳健性修复。</p>
-<h2>2. 版本发布</h2>
-<p>过去24小时无新 Release。</p>
-<h2>3. 社区热点 Issues（10 条）</h2>
-<ol>
-<li><strong>[#16550][CLOSED] 允许 Claude 写入/更新项目文件</strong> — 41 条评论、79 👍，是今日互动量最高的 Issue，反映社区对核心写文件能力的长期高关注。<a href="https://github.com/anthropics/claude-code/issues/16550">链接</a></li>
-<li><strong>[#16210][CLOSED] SDK 不读取项目级 MCP 与 Slash Commands</strong> — 11 条评论、54 👍，影响 Agent SDK 用户的项目级配置加载，属高赞缺陷。<a href="https://github.com/anthropics/claude-code/issues/16210">链接</a></li>
-<li><strong>[#106550][CLOSED] 支持 skills over MCP</strong> — 社区要求在 MCP 之上支持 Skills，体现 MCP 与 Skills 两大扩展体系的融合诉求。<a href="https://github.com/anthropics/claude-code/issues/106550">链接</a></li>
-<li><strong>[#103676][CLOSED] Mods 增加 <code>$.http</code> 能力</strong> — 此前 mod 环境缺失 <code>fetch</code>/<code>Request</code> 等，无法自发 HTTPS 请求，该需求直指 Mods 沙箱能力边界。<a href="https://github.com/anthropics/claude-code/issues/103676">链接</a></li>
-<li><strong>[#109000][CLOSED] 桌面端 auto 模式允许 Mod 自身发起 MCP 调用</strong> — 涉及插件权限与 auto 模式策略，关系 Mods 实际可用性。<a href="https://github.com/anthropics/claude-code/issues/109000">链接</a></li>
-<li><strong>[#99130][CLOSED] Mods 在 2.1.288 上被远程关闭（与文档不符）</strong> — 文档称 2.1.287 起默认开启，实际 rollout 开关为关，属文档与行为不一致问题。<a href="https://github.com/anthropics/claude-code/issues/99130">链接</a></li>
-<li><strong>[#105909][CLOSED] 桌面端 4.29.0：<code>ccd_pr set_monitor</code> 拒绝 Auto-fix</strong> — 对 <code>gh pr create</code> 创建的 PR 无法开启自动修复，影响 PR 自动化工作流。<a href="https://github.com/anthropics/claude-code/issues/105909">链接</a></li>
-<li><strong>[#105800][CLOSED] Remote Control 空闲会话不释放，每目录 32 会话即满</strong> — 迫使归档历史记录，是远程多会话工作流的高频痛点。<a href="https://github.com/anthropics/claude-code/issues/105800">链接</a></li>
-<li><strong>[#104950][CLOSED] 问题卡片打开时排队消息发送空内容</strong> — 模型收到空用户消息，属会话交互中的数据丢失类缺陷。<a href="https://github.com/anthropics/claude-code/issues/104950">链接</a></li>
-<li><strong>[#106946][CLOSED] <code>/design-sync</code> 无法同步至已迁移的设计系统</strong> — 7 👍，文档未提供替代方案，影响设计工作流用户。<a href="https://github.com/anthropics/claude-code/issues/106946">链接</a></li>
-</ol>
-<h2>4. 重要 PR 进展（10 条）</h2>
-<ol>
-<li><strong>[#112436][CLOSED] 不再将可复现或高影响 Issue 标记为 stale</strong> — 对 <code>has repro</code>、<code>reproduced</code>、<code>data-loss</code>、<code>high-priority</code> 标签的 Issue 跳过 stale 处理，直接改善社区 Issue 治理。<a href="https://github.com/anthropics/claude-code/pull/112436">链接</a></li>
-<li><strong>[#112684][OPEN] 标记 stale 时在 Issue 下留言</strong> — 增加 stale 通知评论，并将单次运行上限设为 100 条，提升清理透明度。<a href="https://github.com/anthropics/claude-code/pull/112684">链接</a></li>
-<li><strong>[#65344][OPEN] 修复 <code>markStale</code> 过早 return，并为 auto-close-duplicates 增加 <code>--debug</code></strong> — 修正 <code>scripts/sweep.ts</code> 逻辑缺陷并改善日志排查。<a href="https://github.com/anthropics/claude-code/pull/65344">链接</a></li>
-<li><strong>[#89404][OPEN] <code>validate-agent.sh</code> 不再在首个警告处中断</strong> — 修复 <code>set -e</code> 与 <code>((x++))</code> 交互导致的误报，关联 Issue #83803。<a href="https://github.com/anthropics/claude-code/pull/89404">链接</a></li>
-<li><strong>[#85323][OPEN] 插件开发：解析块标量形式的 agent description</strong> — 补修 <code>validate-agent.sh</code> 对多行 <code>description: |</code> / <code>&gt;</code> 的解析缺陷。<a href="https://github.com/anthropics/claude-code/pull/85323">链接</a></li>
-<li><strong>[#87077][OPEN] 修复 pr-review-toolkit 中所有 agent 的无效 YAML frontmatter</strong> — 未加引号的描述标量被误解析为嵌套映射。<a href="https://github.com/anthropics/claude-code/pull/87077">链接</a></li>
-<li><strong>[#95698][OPEN] 捆绑插件 .sh hooks 通过 bash 以带引号路径执行</strong> — 修复 ralph-wiggum 与 output-style 插件的 hook 注册问题，关联 #95673、#78490。<a href="https://github.com/anthropics/claude-code/pull/95698">链接</a></li>
-<li><strong>[#82358][OPEN] MCP Guard 插件：MCP 配置安全加固</strong> — 针对 <code>claude mcp get</code> 将 bearer token 明文输出到终端的问题（#82351）。<a href="https://github.com/anthropics/claude-code/pull/82358">链接</a></li>
-<li><strong>[#83738][OPEN] 修复符号链接路径展开</strong> — 解决 <code>claude install</code> 在部分 Linux 上使用字面 <code>%h</code> 而非展开后的家目录路径（#83484）。<a href="https://github.com/anthropics/claude-code/pull/83738">链接</a></li>
-<li><strong>[#86626][OPEN] 新增 bash/zsh/fish shell 补全并与已安装 CLI 保持同步</strong> — 改善 CLI 使用体验，兼容 macOS 自带 bash 3.2。<a href="https://github.com/anthropics/claude-code/pull/86626">链接</a></li>
-</ol>
-<h2>5. 功能需求趋势</h2>
-<ul>
-<li><strong>Mods / 插件体系扩展</strong>：<code>$.http</code> 请求能力、Mod 自主发起 MCP 调用、Mods 默认开启状态等需求密集，说明 Mods 正成为社区重点投入的扩展方向。</li>
-<li><strong>MCP 与 Skills 融合</strong>：skills-over-mcp 需求出现，表明用户希望统一两套扩展机制。</li>
-<li><strong>SDK 项目级配置</strong>：SDK 读取项目级 MCP 与 Slash Commands 的诉求，指向嵌入式/自动化场景的工程化需求。</li>
-<li><strong>远程与多会话工作流</strong>：Remote Control 会话上限、<code>ccd_pr</code> 自动修复是自动化协作链路的关注点。</li>
-<li><strong>桌面端体验一致性</strong>：终端字体（Nerd Font）、双语隔离字符显示、表格闪烁等 UI 细节反复出现，反映桌面端打磨仍是重点。</li>
-<li><strong>CLI 易用性</strong>：shell 补全 PR 体现对命令行交互体验的持续投入。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>会话数据可靠性</strong>：问题卡片打开时排队消息变为空内容（#104950）属于数据丢失类问题，对信任度影响大。</li>
-<li><strong>安全与凭据暴露</strong>：<code>claude mcp get</code> 明文输出 bearer token（#82351，对应 PR #82358）是显著安全隐患。</li>
-<li><strong>文档与行为不一致</strong>：Mods 默认开启状态（#99130）、<code>/design-sync</code> 无替代方案（#106946）反映文档需与 rollout 实际状态同步。</li>
-<li><strong>插件/Agent 配置格式稳健性</strong>：多个 PR 集中修复 YAML frontmatter 与块标量解析，说明插件开发工具链对格式容错不足。</li>
-<li><strong>跨平台缺陷集中</strong>：Windows 与 macOS 桌面端缺陷（<code>--user-data-dir</code> 被忽略、会话状态不可见、bidi 字符显示、表格闪烁）占比较高，跨平台一致性仍是痛点。</li>
-<li><strong>Issue 治理</strong>：stale 清理策略的两个 PR 显示维护者正回应社区对误关高价值 Issue 的担忧。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>OpenAI Codex</strong> — <a href="https://github.com/openai/codex">openai/codex</a></summary>
-
-<h1>OpenAI Codex 社区动态日报（2026-11-29）</h1>
-<h2>1. 今日速览</h2>
-<p>今日无新版本发布，社区讨论集中在 Windows 桌面端的连接与本地执行故障，以及 macOS 桌面端的多项体验缺陷。Codex Desktop 在 Windows 上出现新 Work 聊天无法发送、容量错误与超长重试、沙箱本地命令全部失败等阻塞性问题；PR 侧则以内部服务质量提升为主，涉及 MCP 上下文安全收窄、连接器缓存重构、并行工具调用与远程技能发现性能。</p>
-<h2>2. 版本发布</h2>
-<p>过去 24 小时无新 Release。</p>
-<h2>3. 社区热点 Issues</h2>
-<ol>
-<li><p><strong><a href="https://github.com/openai/codex/issues/62918">#62918</a> [Windows] 新 Work 聊天无法发送 + 重启报 “Connection for host ID local not found”</strong>
-Windows 桌面端会话级连接异常：旧聊天可用，新 Work 聊天首条消息无法发送，重启后主进程报 host 连接错误。评论 29、👍 9，是当日讨论最热的 Issue，指向本地 app-server 与主机连接管理缺陷。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/63042">#63042</a> [Windows] Work Local/Cloud 选择器在线时消失、离线时重现（v26.1117.41037）</strong>
-状态相关问题：在线时选择器消失，离线时又出现，说明 UI 状态与网络/后端能力探测耦合错误。评论 20、👍 13，点赞数为当日最高之一，影响 Work 模式可用性。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/63267">#63267</a> macOS 桌面听写使用 AirPods 时 10 秒超时</strong>
-已收到音频帧仍超时，导致长听写被阻断（桌面版 26.1117.41037，macOS 27.0.1，Apple Silicon）。评论 17，反映音频输入管线与超时策略问题。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/31376">#31376</a> Responses HTTP 请求可能在响应头前挂起且无有界重试（CLI/TUI 跨平台）</strong>
-长期未关闭的问题：<code>codex exec</code> 在 CLOSE_WAIT 死连接上无限挂起，无读超时、无重试。评论 16，对非交互式 CI/脚本使用场景影响重大。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/34118">#34118</a> [Chrome 扩展] 对只读 mp.weixin.qq.com 文章的误拦截</strong>
-浏览器扩展站点拦截误判，评论 16，作者使用 CLI 0.145.0-alpha.18 与 gpt-5.6-sol。反映安全拦截策略的误报成本，且问题已持续数月未解决。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/35659">#35659</a> Computer Use 结束后 ScreenCaptureKit 流仍以约 56 FPS 运行，导致 macOS WindowServer GPU 占用高</strong>
-资源泄漏类性能问题：会话结束后采集流未被释放。评论 15，对长时间使用桌面端的用户影响明显。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/53639">#53639</a> [Windows][Browser Use] 微信分析页在 Ask 与 Always allow 下均在审批前被拦截</strong>
-安全审批流程问题：即使设为始终允许仍在审批前拦截。评论 13，与 #34118 共同显示 Browser Use 站点拦截策略存在系统性误判。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/59941">#59941</a> [Windows Desktop 26.1103.31037] CreateProcessSecurityEnvironment 0x8007000F 阻断所有本地命令</strong>
-自动更新后本地命令在启动前即失败，连最小 PowerShell <code>Get-Location</code> 也无法执行。评论 12，属高严重度的沙箱回归问题。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/19343">#19343</a> 功能请求：为 Plan 模式增加 <code>plan_mode_model</code> 配置覆盖</strong>
-允许 Plan 模式独立选择模型，与主会话模型解耦。评论仅 5 但 👍 36，为当日点赞最高的需求类 Issue，显示社区对模型配置粒度的强烈诉求。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/issues/64618">#64618</a> [Windows][Codex Desktop] Plus 配额充足仍反复出现容量错误与服务器指示的 329–359 秒重试延迟</strong>
-当日新建 Issue，通过原生 HTTP/SSE 复现（桌面版 26.1120.50957，内嵌核心 0.171.0-alpha.13.2）。评论 5，反映重试与容量判定逻辑对可用性影响较大。</p>
-</li>
-</ol>
-<blockquote>
-<p>另有 #28443（[CLOSED] 远程精选插件忽略 <code>enabled=false</code> 配置，👍 15）、#31396 与 #26988 两个 CLI 崩溃类 Issue 于今日关闭，可关注后续修复版本。</p>
-</blockquote>
-<h2>4. 重要 PR 进展</h2>
-<ol>
-<li><p><strong><a href="https://github.com/openai/codex/pull/64629">#64629</a> [CLOSED] 让 Ctrl+C 退出启动文件夹信任提示</strong>
-将“退出 Codex”与“返回 Agent Command Center”拆为独立控制，使用 Esc 或返回按钮，改善启动流程交互。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/64616">#64616</a> [CLOSED] 修复 TUI Git diff 中未跟踪文件的处理</strong>
-修复 Git 引用路径、文件名带前后空白、或文件在列举与比较之间消失时，未跟踪文件被静默遗漏的问题。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31328">#31328</a> [apps] 不再向直连 MCP 服务器暴露 Codex turn 上下文</strong>
-安全相关：用户自配置与插件 MCP 服务器处于受管连接器信任边界之外，停止向其工具调用附带原始 turn/thread/workspace/plugin/trace 上下文，减少宿主实现信息暴露。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31457">#31457</a> feat(exec-server)：基于 ACK 的 Noise 中继重试</strong>
-解决 rendezvous WebSocket 丢记录后有序 Noise nonce 前沿停滞、JSON-RPC 流无法恢复的问题。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31471">#31471</a> [faster-connectors]（1/4）将 Apps 缓存逻辑提取到 ConnectorRuntimeManager</strong>
-把 Codex Apps 工具缓存收拢到统一运行时管理器，并按账户/ChatGPT 用户/工作区限定运行时上下文，为连接器性能优化铺路。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31472">#31472</a> codex-mcp：串行化连接器运行时刷新</strong>
-每个活跃连接器上下文增加显式刷新锁，<code>hard_refresh_codex_apps_runtime</code> 在共享锁下执行一次无缓存的 <code>tools/list</code>，避免并发刷新。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31474">#31474</a> 增加 turn 开始时 MCP 与连接器可用性分析</strong>
-扩展 <code>codex_turn_event</code>，记录 turn 开始时暴露的 MCP 服务器名与连接器身份，取策略后首次冻结快照并排序去重，用于可观测性。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31591">#31591</a> 为 Codex Apps 启用并行工具调用</strong>
-新增默认关闭的 <code>codex_apps_parallel_tool_calls</code> 特性，仅对宿主自有的 <code>codex_apps</code> MCP 服务器生效，保持第三方 MCP 行为不变。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31507">#31507</a> perf(skills)：批量读取远程技能发现</strong>
-新增通用批量远程文件读取原语 <code>ExecutorFileSystem::read_files</code>，避免远程线程启动时按技能文件逐个发起 RPC。</p>
-</li>
-<li><p><strong><a href="https://github.com/openai/codex/pull/31116">#31116</a> [multi-agent] 重载时保留子代理环境</strong>
-修复空闲子代理被卸载重载时，已保存环境被管理器默认值覆盖、导致环境丢失的问题。</p>
-</li>
-</ol>
-<blockquote>
-<p>另：#31201（插件元数据缓存 30 秒过期，减少重复发现开销）、#31305（ThreadStore 自持派生元数据）、#31268（澄清 guardian reviewer 权限说明）也在今日更新。</p>
-</blockquote>
-<h2>5. 功能需求趋势</h2>
-<ul>
-<li><strong>模型/模式配置粒度</strong>：<code>plan_mode_model</code>（#19343，👍 36）代表社区希望按模式独立配置模型，而非全局统一。</li>
-<li><strong>桌面端线程导航与深链</strong>：#30790 请求通过深链或 app-server API 定位到具体线程轮次/条目，体现对可追溯性与外部集成的需求。</li>
-<li><strong>个性化扩展</strong>：#20863 希望 <code>pet.json</code> 支持自定义动画序列与活动事件，反映用户对 UI 个性化能力的期待。</li>
-<li><strong>连接可靠性</strong>：#31376、#64618 表明有界重试、超时与容量判定是跨平台的高频诉求，尤其是非交互式执行场景。</li>
-<li><strong>安全策略精度</strong>：#34118、#53639、#64337 均涉及安全拦截误报（浏览器站点拦截、安全审查误判），社区需要更细粒度的放行与审计机制。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>Windows 桌面端稳定性是当前最大痛点</strong>：新聊天无法发送、连接主机错误、沙箱 <code>CreateProcessSecurityEnvironment</code> 失败、容量错误与 5 分钟级重试延迟集中在同一平台，且多为阻塞性故障。</li>
-<li><strong>macOS 资源与输入管线问题</strong>：Computer Use 采集流泄漏导致 GPU 高占用、AirPods 听写超时，均影响持续使用体验。</li>
-<li><strong>安全拦截误报成本高</strong>：只读文章与已授权操作在审批前被阻断，开发者希望 Ask/Always allow 语义真正生效，并在授权场景下避免误判。</li>
-<li><strong>CLI/TUI 网络健壮性</strong>：无界等待的 HTTP 请求与缺失重试机制，使 CI 与非交互脚本易挂起，需引入读超时与有界重试。</li>
-<li><strong>插件与 MCP 行为一致性</strong>：#28443（插件配置被忽略）虽已关闭，但配合多个 MCP 相关 PR，说明插件开关、上下文传递与刷新语义正被系统性地梳理。</li>
-<li><strong>平台兼容性回归</strong>：多个已关闭 Issue 涉及旧版 macOS Intel 与 Linux 上的崩溃，提示升级过程需关注老平台回归测试。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>Gemini CLI</strong> — <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></summary>
-
-<h1>Gemini CLI 社区动态日报（2026-11-29）</h1>
-<h2>1. 今日速览</h2>
-<p>今日无新版本发布，社区活跃度集中在大规模 Bug 修复与 Agent 子系统的稳定性议题上。Issues 侧，多个 P1 级别的子代理问题（MAX_TURNS 误报成功、generalist agent 挂起、Wayland 下 browser subagent 失败）持续更新并等待复测；PR 侧，近 15 条中绝大多数为当日新建的小型修复，覆盖 MCP 诊断、流式输出错误状态、安装分类与 CI 工作流等。</p>
-<h2>2. 版本发布</h2>
-<p>过去 24 小时无新 Release。</p>
-<h2>3. 社区热点 Issues</h2>
-<ol>
-<li><p><strong>#22323 Subagent 达到 MAX_TURNS 被误报为 GOAL 成功</strong>（P1，14 评论）
-<code>codebase_investigator</code> 子代理在结果中声明达到最大轮次限制、未做任何分析，却仍上报 <code>status: &quot;success&quot;</code> 与 <code>Termination Reason: &quot;GOAL&quot;</code>，导致中断被掩盖。这是当日评论最多的 Issue，说明子代理终止语义的准确性是社区最关心的正确性问题。
-<a href="https://github.com/google-gemini/gemini-cli/issues/22323">https://github.com/google-gemini/gemini-cli/issues/22323</a></p>
-</li>
-<li><p><strong>#21409 Generalist agent 无限挂起</strong>（P1，8 评论，8 👍）
-只要 <code>gemini-cli</code> 转交 generalist agent 就会永久挂起，简单如创建文件夹的操作也会卡住，用户等待长达一小时。高点赞数表明影响面广，是当前最影响可用性的缺陷之一。
-<a href="https://github.com/google-gemini/gemini-cli/issues/21409">https://github.com/google-gemini/gemini-cli/issues/21409</a></p>
-</li>
-<li><p><strong>#21983 browser subagent 在 Wayland 下失败</strong>（P1，4 评论）
-Linux Wayland 环境下浏览器子代理直接失败，影响浏览器自动化能力在主流 Linux 桌面上的可用性。
-<a href="https://github.com/google-gemini/gemini-cli/issues/21983">https://github.com/google-gemini/gemini-cli/issues/21983</a></p>
-</li>
-<li><p><strong>#22267 Browser Agent 忽略 settings.json 覆盖项</strong>（P2，5 评论）
-全局或项目级 <code>settings.json</code> 中的配置（如 <code>maxTurns</code>）被 Browser Agent 完全忽略，配置系统的一致性问题。
-<a href="https://github.com/google-gemini/gemini-cli/issues/22267">https://github.com/google-gemini/gemini-cli/issues/22267</a></p>
-</li>
-<li><p><strong>#19873 借助模型 bash 亲和性实现零依赖 OS 沙箱与执行后意图路由</strong>（P2，9 评论）
-提出利用 Gemini 3 模型原生以 POSIX 工具链（<code>grep</code>/<code>cat</code>/<code>sed</code>/<code>awk</code>）操作代码库的特性，配套零依赖沙箱。属于方向性较大的增强提案，讨论热度仅次于头号 Bug。
-<a href="https://github.com/google-gemini/gemini-cli/issues/19873">https://github.com/google-gemini/gemini-cli/issues/19873</a></p>
-</li>
-<li><p><strong>#22745 评估 AST 感知的文件读取、搜索与代码库映射</strong>（P2，7 评论）
-EPIC 级调研：AST 感知工具可在单次调用中更精确读取方法边界，减少轮次消耗。关系到 agent 检索效率的长期演进。
-<a href="https://github.com/google-gemini/gemini-cli/issues/22745">https://github.com/google-gemini/gemini-cli/issues/22745</a></p>
-</li>
-<li><p><strong>#21968 Gemini 不主动使用 skills 与 sub-agents</strong>（P2，7 评论）
-用户反馈：除非显式指令，模型几乎不会自主调用自定义 skills 和子代理，即使任务高度相关。直接指向子代理/技能生态的实际使用率问题。
-<a href="https://github.com/google-gemini/gemini-cli/issues/21968">https://github.com/google-gemini/gemini-cli/issues/21968</a></p>
-</li>
-<li><p><strong>#30092 unassign-inactive-assignees 无法识别关联 PR</strong>（6 评论）
-自动化工作流无法识别已关联的 PR，导致持有待合并 PR 的贡献者在 7 天后仍被取消指派。属于贡献者体验问题，且已有对应修复 PR。
-<a href="https://github.com/google-gemini/gemini-cli/issues/30092">https://github.com/google-gemini/gemini-cli/issues/30092</a></p>
-</li>
-<li><p><strong>#22232 增强 browser_agent 韧性：会话接管与锁恢复</strong>（P3，6 评论）
-当浏览器 profile 被锁（如 <code>sessionMode: &#39;persistent&#39;</code>）时，<code>BrowserManager.ts</code> 采用过于激进的 fail-fast 策略，需要自动接管与恢复机制。
-<a href="https://github.com/google-gemini/gemini-cli/issues/22232">https://github.com/google-gemini/gemini-cli/issues/22232</a></p>
-</li>
-<li><p><strong>#22672 Agent 应阻止/抑制破坏性行为</strong>（P2，3 评论）
-模型在复杂 git 操作中会使用 <code>git reset</code> 或 <code>--force</code>，而存在更安全的替代方案。涉及安全护栏，值得持续关注。
-<a href="https://github.com/google-gemini/gemini-cli/issues/22672">https://github.com/google-gemini/gemini-cli/issues/22672</a></p>
-</li>
-</ol>
-<p>其他值得留意：#24246（超过 128 个工具时触发 400 错误）、#23571（模型在随机目录生成临时脚本）、#20079（<code>~/.gemini/agents/</code> 下符号链接不被识别为子代理）。</p>
-<h2>4. 重要 PR 进展</h2>
-<ol>
-<li><p><strong>#30535 feat(cli): 支持 <code>/skill-name</code> 手动激活技能</strong>（P2，help wanted）
-支持通过 <code>/&lt;skill-name&gt;</code> 与 <code>/&lt;skill-name&gt; &lt;task&gt;</code> 手动调用 Agent Skills，对齐 Claude Code 的手动技能调用方式，并关闭 #21165。与 #21968 的「模型不主动使用技能」问题形成互补。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30535">https://github.com/google-gemini/gemini-cli/pull/30535</a></p>
-</li>
-<li><p><strong>#30527 fix(core): headless MCP 诊断中传播底层错误</strong>（#30517）
-修复无头/非交互模式下 MCP 诊断吞掉底层错误、并错误建议在非交互环境运行 <code>/mcp list</code> 的问题。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30527">https://github.com/google-gemini/gemini-cli/pull/30527</a></p>
-</li>
-<li><p><strong>#30524 fix(core): 将 MCP server instructions 保留在 Tier 1 系统指令中</strong>
-不再把 <code>initialize.instructions</code> 拼接到 Tier 2 的 <code>projectMemory</code>，确保 MCP 服务器指令在交互模式下能到达模型。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30524">https://github.com/google-gemini/gemini-cli/pull/30524</a></p>
-</li>
-<li><p><strong>#30521 fix(cli): stream-json 模式下为失败 shell 命令报告错误状态与退出码</strong>
-当前 <code>run_shell_command</code> 非零退出时仍输出 <code>&quot;status&quot;: &quot;success&quot;</code> 且遗漏错误对象与退出码，影响基于流式输出的自动化集成。注意该 PR 标记为 <code>status/need-issue</code>。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30521">https://github.com/google-gemini/gemini-cli/pull/30521</a></p>
-</li>
-<li><p><strong>#30533 fix(core): 随轮次取消媒体 token 计数</strong>
-将轮次的 abort signal 传递给内容生成器并转发到 Code Assist 的 HTTP 请求，使用户取消后能立即停止，而无需等待模型生成。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30533">https://github.com/google-gemini/gemini-cli/pull/30533</a></p>
-</li>
-<li><p><strong>#30529 fix(ci): 在 unassign-inactive-assignees 工作流中识别关联 PR</strong>（#30092）
-修复跨引用 PR 无法被识别、活跃贡献者被误取消指派的问题，直接回应社区反馈。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30529">https://github.com/google-gemini/gemini-cli/pull/30529</a></p>
-</li>
-<li><p><strong>#30528 fix(cli): 正确分类从子目录或 workspace 包启动的项目本地安装</strong>（#30393）
-此前从项目子目录或 monorepo workspace 包启动时，项目本地安装会被误判为全局 npm 安装。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30528">https://github.com/google-gemini/gemini-cli/pull/30528</a></p>
-</li>
-<li><p><strong>#30523 fix(hooks): 迁移时将触发器匹配的 alternation 拆为字面量条目</strong>（#30514）
-Claude SessionStart 的匹配器是正则 alternation（<code>startup|resume|...</code>），而 <code>HookPlanner.matchesTrigger</code> 按精确字符串比较，导致迁移后的 hook 永不触发。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30523">https://github.com/google-gemini/gemini-cli/pull/30523</a></p>
-</li>
-<li><p><strong>#30504 fix(mcp): 从 McpComplianceTransport 转发 setProtocolVersion 与 sessionId</strong>（#30500）
-<code>McpComplianceTransport</code> 仅转发 start/send/close 与回调，initialize 之后的 <code>setProtocolVersion</code> 未到达被包装的 StreamableHTTPClientTransport，影响后续请求。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30504">https://github.com/google-gemini/gemini-cli/pull/30504</a></p>
-</li>
-<li><p><strong>#30526 fix(build): 允许远程 tarball，使 <code>npm ci</code> 在 npm 12 上可用</strong>（#30525）
-npm 12 默认 <code>allow-remote=none</code>，而 lockfile 从 registry.npmjs.org 解析 <code>@google/*</code>，导致 <code>EALLOWREMOTE</code> 失败。
-<a href="https://github.com/google-gemini/gemini-cli/pull/30526">https://github.com/google-gemini/gemini-cli/pull/30526</a></p>
-</li>
-</ol>
-<p>另：#30491 为 BeforeTool/AfterTool hook 输入加入 <code>tool_call_id</code>，便于按 id 配对调用的前后事件；#29978 修复 <code>read_background_output</code> 丢弃超长/边界行的问题；#30297（已关闭）在 ACP 模式下截断过大的 shell 与 MCP 输出。</p>
-<h2>5. 功能需求趋势</h2>
-<ul>
-<li><strong>子代理与 Agent 可靠性</strong>：今日榜单被 <code>area/agent</code> 标签主导，焦点在终止状态语义（#22323）、代理挂起（#21409）、配置覆盖失效（#22267）、锁恢复与韧性（#22232）以及不使用技能/子代理（#21968）。</li>
-<li><strong>技能（Skills）生态</strong>：手动技能调用 PR（#30535）与新提出的技能激活需求呼应，说明社区希望提升技能的显式可发现性与可控性。</li>
-<li><strong>执行环境与沙箱</strong>：#19873 提出零依赖 OS 沙箱与执行后意图路由，配合 #22672 的破坏性命令约束需求，指向更安全、可审计的 shell 执行模型。</li>
-<li><strong>代码理解效率</strong>：#22745 与 #22746 以 EPIC 形式调研 AST 感知的读取、搜索与代码库映射，目标是在更少轮次内更精确地定位代码。</li>
-<li><strong>协议与集成兼容</strong>：MCP 相关修复（#30527、#30524、#30504）以及与 Claude 迁移场景的 hook 兼容（#30523）持续出现，反映 ACP/MCP 多协议支持下的兼容性打磨需求。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>Agent 卡死与误报最为敏感</strong>：generalist agent 无限挂起、子代理把中断报成成功，是点赞与评论最集中的痛点，直接影响对 agent 输出的信任。</li>
-<li><strong>平台兼容问题</strong>：Wayland 下 browser subagent 失败、Node/npm 12 下 <code>npm ci</code> 失败，说明跨环境可用性仍有缺口。</li>
-<li><strong>配置系统的可预测性</strong>：<code>settings.json</code> 覆盖被忽略、工具数量超限触发 400 错误（#24246），让开发者难以稳定控制 agent 行为。</li>
-<li><strong>工作流与贡献者体验</strong>：自动化取消指派误伤活跃贡献者（#30092 及其修复 PR #30529），以及多条「缺少 <code>.md</code>/锚点失效」类的文档链接修复，说明仓库基础设施与文档维护是持续存在的低层级但高频的需求。</li>
-<li><strong>无头/自动化输出契约</strong>：#30521 反映 headless <code>stream-json</code> 输出中成功/失败状态与实际退出码不一致，对构建 CI 集成的团队尤其重要。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>GitHub Copilot CLI</strong> — <a href="https://github.com/github/copilot-cli">github/copilot-cli</a></summary>
-
-<h1>GitHub Copilot CLI 社区动态日报（2026-11-29）</h1>
-<h2>1. 今日速览</h2>
-<p>过去 24 小时无新版本发布、无 PR 更新，但 Issue 区集中更新了 48 条议题，其中 <strong>MCP（Model Context Protocol）相关占据绝对主导地位</strong>——20 条高评论 Issue 中有 17 条带有 <code>area:mcp</code> 标签，集中暴露于 OAuth 认证链路、启动时服务器发现/重连、以及凭据传递失败。今日榜单中绝大多数 Issue 已标记为 CLOSED，说明维护方在集中清理 MCP 认证与生命周期相关的历史问题，但仍有若干关键议题处于 OPEN 状态。</p>
-<h2>2. 版本发布</h2>
-<p>无。</p>
-<h2>3. 社区热点 Issues</h2>
-<ol>
-<li><p><strong>[#3838] Drive MCP OAuth 未附加凭据，重新认证成功后工具仍报&quot;缺少认证凭据&quot;（OPEN）</strong>
-社区评论最多且仍开放的认证问题：OAuth 浏览器流程报告成功、本地缓存文件已生成，但 Drive 工具调用请求未携带凭据。涉及 OAuth 缓存与实际请求构造之间的脱节，对依赖远程 MCP 的团队影响直接。评论 13 条。
-<a href="https://github.com/github/copilot-cli/issues/3838">https://github.com/github/copilot-cli/issues/3838</a></p>
-</li>
-<li><p><strong>[#4929] 进程内认证令牌停止刷新，所有提示失效直至重启（CLOSED）</strong>
-长运行进程的令牌刷新失败后，所有普通提示与 <code>/ask</code> 均返回授权错误，且 <code>/login</code> 无法恢复，只能重启。对长期会话用户是高影响问题，评论 15 条，为今日讨论最热。
-<a href="https://github.com/github/copilot-cli/issues/4929">https://github.com/github/copilot-cli/issues/4929</a></p>
-</li>
-<li><p><strong>[#3539] System/Tools 占用 73% 上下文窗口（146k/200k），首条消息即触发自动压缩（CLOSED）</strong>
-多 MCP 服务器与插件配置下，System/Tools 段占 146k tokens，用户首条消息前即出现负剩余空间。直接关系多 MCP 场景的可用性上限，获 3 个 👍。
-<a href="https://github.com/github/copilot-cli/issues/3539">https://github.com/github/copilot-cli/issues/3539</a></p>
-</li>
-<li><p><strong>[#4847] 自动托管设置刷新破坏 IDE MCP 重载并禁用 /allow-all（CLOSED）</strong>
- VS Code 长会话中，managed-settings 自动刷新在重载动态注入的 IDE MCP 服务器时失败，连带影响 <code>/allow-all</code>。企业环境 + IDE 集成的交叉问题，获 4 个 👍。
-<a href="https://github.com/github/copilot-cli/issues/4847">https://github.com/github/copilot-cli/issues/4847</a></p>
-</li>
-<li><p><strong>[#3622] Windows 剪贴板复制静默失败（CLOSED）</strong>
- 复制操作看似成功但粘贴得到旧内容，Windows 平台终端渲染/输入相关缺陷，获 4 个 👍，属于高频日常体验痛点。
- <a href="https://github.com/github/copilot-cli/issues/3622">https://github.com/github/copilot-cli/issues/3622</a></p>
-</li>
-<li><p><strong>[#4795] Atlassian MCP OAuth 回调 URL 不匹配（随机端口 vs 注册的 33418）（CLOSED）</strong>
- WSL Ubuntu 上连接 Atlassian MCP 时回调端口不匹配，获 9 个 👍，为今日点赞最高的条目，说明第三方 MCP OAuth 集成是广泛关注点。
- <a href="https://github.com/github/copilot-cli/issues/4795">https://github.com/github/copilot-cli/issues/4795</a></p>
-</li>
-<li><p><strong>[#5250] macOS 上 Entra-broker MCP 服务器启动失败：并发登录被拒且未恢复缓存令牌（CLOSED）</strong>
- 两个 Entra 保护的远程 MCP 服务器在会话启动时连接失败，暴露出并发 sign-in 与缓存令牌恢复两处缺陷。
- <a href="https://github.com/github/copilot-cli/issues/5250">https://github.com/github/copilot-cli/issues/5250</a></p>
-</li>
-<li><p><strong>[#4582] 静态 oauthClientId 的 Entra ID 服务器授权请求缺少 scope 参数，导致 AADSTS900144（CLOSED）</strong>
- 对使用静态客户端 ID、不做动态注册的企业 MCP 场景是明确阻断性缺陷，反映企业 OAuth 配置路径覆盖不足。
- <a href="https://github.com/github/copilot-cli/issues/4582">https://github.com/github/copilot-cli/issues/4582</a></p>
-</li>
-<li><p><strong>[#4598] MCP 启动仅连接 18 个服务器中的 3 个且不重试，重载会在会话中销毁活动句柄（CLOSED）</strong>
- 服务器静默不连接、以及会话中途句柄被销毁，是同一子系统的两个症状，对重度 MCP 用户影响显著。
- <a href="https://github.com/github/copilot-cli/issues/4598">https://github.com/github/copilot-cli/issues/4598</a></p>
-</li>
-<li><p><strong>[#4850] 后台子代理在工具活动停止后可能无限保持运行状态（OPEN）</strong>
-后台 review 子代理在活动停止后长时间保持&quot;运行中&quot;，状态停在 100 次工具调用、0 个完成回合。属于 agent 生命周期管理问题，仍开放，值得关注。
-<a href="https://github.com/github/copilot-cli/issues/4850">https://github.com/github/copilot-cli/issues/4850</a></p>
-</li>
-</ol>
-<h2>4. 重要 PR 进展</h2>
-<p>过去 24 小时内无 PR 更新，本部分无内容。</p>
-<h2>5. 功能需求趋势</h2>
-<p>从今日 48 条更新议题可提炼出以下方向：</p>
-<ul>
-<li><strong>MCP 认证与 OAuth 兼容性（最集中）</strong>：涵盖令牌刷新、回调端口、issuer URL 带路径、scope 参数缺失、<code>grant_types_supported</code> 被忽略（#3982）、并发登录冲突等。企业身份提供商（Entra ID）与第三方服务（Atlassian、Drive）的接入是主要摩擦点。</li>
-<li><strong>MCP 服务器生命周期管理</strong>：启动发现不全、重复重连（#5091）、重载销毁句柄（#4598）、<code>--additional-mcp-config</code> 在启动对账中被移除（#4636）等，指向配置对账与重连策略的稳定性。</li>
-<li><strong>上下文窗口与自动压缩</strong>：多条议题（#3539、#3542）指向 MCP 工具 schema 体积过大导致压缩循环，社区期待更精细的上下文预算控制。</li>
-<li><strong>企业/托管策略（managed settings）</strong>：策略刷新与认证顺序、锁定逻辑失败关闭（#4602、#4957）等，反映企业部署场景的健壮性需求。</li>
-<li><strong>平台稳定性与日常体验</strong>：Windows 剪贴板、stdio MCP 子进程崩溃导致终端冻结（#3067）、Ubuntu 20.04 运行时兼容（#3296）等平台层问题。</li>
-<li><strong>Agent/子代理行为管理</strong>：后台子代理状态失控（#4850）。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>认证链路是当前最大痛点</strong>：多个独立议题反复出现&quot;OAuth 成功但请求不带凭据&quot;、&quot;令牌不刷新&quot;、&quot;<code>/login</code> 无法恢复进程&quot;等，说明认证状态在进程生命周期与请求构造之间缺乏一致性保障，长会话用户受害最深。</li>
-<li><strong>多 MCP 配置下的资源与稳定性</strong>：工具 schema 挤占上下文、服务器连接不全、重连风暴，三者共同构成重度 MCP 用户的可用性瓶颈。</li>
-<li><strong>企业环境适配不足</strong>：静态客户端 ID、带路径的 issuer、并发 sign-in、托管策略刷新顺序等问题集中出现，企业用户期望明确的配置路径与更完善的失败恢复。</li>
-<li><strong>第三方集成一致性</strong>：Atlassian、Google Drive、Azure DevOps/WorkIQ 等 MCP 集成各自暴露不同缺陷，社区希望有统一的 OAuth 处理实现而非逐例修补。</li>
-<li><strong>平台细节仍待打磨</strong>：Windows 剪贴板与终端冻结、Linux 运行时兼容等基础问题虽非新议题，但因影响日常操作而持续获得 👍 关注。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>Kimi Code CLI</strong> — <a href="https://github.com/MoonshotAI/kimi-cli">MoonshotAI/kimi-cli</a></summary>
-
-<p>过去24小时无活动。</p>
-</details>
-
-<details>
-<summary><strong>OpenCode</strong> — <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></summary>
-
-<h1>OpenCode 社区动态日报 — 2026-11-29</h1>
-<h2>今日速览</h2>
-<p>今日无新版本发布，但 v2.4.2 的 release 回合并（#66487）和配套的 CI/发布流程修复 PR（#67168、#67169）集中推进，说明 2.4.2 发布收尾仍在进行。Issue 侧，桌面端项目模型和工作区归属问题（#55133、#50979、#28030）持续收尾，服务端迁移与会话恢复类缺陷（#50130、#53107、#54827）仍是主要讨论点。PR 侧出现实验性 Agent 沙盒架构（#67011）、子 agent 深度限制修复（#66889）和 MCP 事件流池化修复（#67164）等核心改动。</p>
-<h2>社区热点 Issues</h2>
-<ol>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/28030">#28030 [CLOSED] 桌面端支持删除项目</a></strong> — 22 条评论、22 👍，是今日互动最高的 Issue。桌面端长期缺少删除项目入口，社区认可度高，现已关闭，说明该能力已落地。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/50130">#50130 [OPEN] 迁移完成后创建的 V1 会话永不导入</a></strong> — 已复现。V1→V2 迁移状态存于 <code>kv[&#39;migration.v1-v2&#39;]</code>，一旦标记完成，后续出现的 V1 会话将被永久忽略，属于数据丢失风险，应优先关注。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/50979">#50979 [CLOSED] 会话移入空 git 仓库会改写 global 项目的 worktree</a></strong> — 已复现并关闭。与 #55133 同源，涉及项目身份识别缺失时 worktree 被错误重指向。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/58128">#58128 [OPEN] LLM API 失败后不应停止重试</a></strong> — 指出 <code>model-retry.ts</code> 硬编码 10 次、最大 10s 退避的策略不合理，涉及核心重试默认值，影响所有长任务场景。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/60976">#60976 [OPEN] Web 应用加载 <code>./gui-experimental</code> 插件</a></strong> — 17 👍，为今日点赞较高需求。GUI 插件目前只在部分入口加载，社区希望 Web 端（窗口初始化阶段）也能识别。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/59339">#59339 [OPEN] v2 权限 schema 保留 <code>doom_loop</code> 但无任何断言</a></strong> — 指出重复工具调用循环可无限运行，作者称已有可实施修复，属于 agent 安全/稳定性议题。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/53107">#53107 [OPEN] HTTP 413 载荷拒绝后会话无法恢复</a></strong> — V2 将 413 归类为 <code>payload-too-large</code>，但 <code>SessionStep</code> 只对 <code>context-overflow</code> 触发恢复，含内联图片的会话可能每次续写都失败。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/47721">#47721 [OPEN] 单次请求累积 52 张图片超出上限 50</a></strong> — 已复现。图片迭代场景下缺少请求前裁剪，直接触发上游 <code>invalid_request_error</code>。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/67104">#67104 [OPEN] 慢网络下模型目录拉取超时，启动阻塞约 21s</a></strong> — 今日新报。硬编码 ~10s 超时对上 11.6MB 响应体，慢链路下启动体验明显受损。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/issues/67158">#67158 [OPEN] 桌面端浏览器面板权限检查崩溃主进程</a></strong> — 今日新报，2.4.2 上 Electron 主进程未捕获异常，属可复现的稳定性缺陷。</li>
-</ol>
-<p>补充关注：<strong><a href="https://github.com/anomalyco/opencode/issues/54862">#54862</a></strong>（内置重试耗尽时调用 <code>session.retry</code> hook，与 #58128 同属重试策略集群）、<strong><a href="https://github.com/anomalyco/opencode/issues/67149">#67149</a></strong>（插件订阅 MCP 事件，与今日 MCP 相关 PR 呼应）、<strong><a href="https://github.com/anomalyco/opencode/issues/49550">#49550</a></strong>（agent 级 <code>request.body</code>/<code>settings</code> 从未传到 provider）。</p>
-<h2>重要 PR 进展</h2>
-<ol>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67011">#67011 feat(core): 实验性 Agent 沙盒架构（Linux &amp; macOS）</a></strong> — 新功能，部分推进 #48411，含 Linux bubblewrap 方案，取代 #65168，是今日架构层面最重的一块。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/66889">#66889 fix(core): 达到深度上限的会话隐藏 subagent 工具</a></strong> — 关闭 #53356，防止超深嵌套继续派生 subagent。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67164">#67164 fix(core): 将池化 MCP 事件流限定到各持有者声明</a></strong> — 修复既有 MCP 事件订阅泄漏：某 Location 的流在 disconnect/remove/URL 替换后仍占用共享池槽位。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67162">#67162 fix: 将模型速度数据重新置于 <code>model_speeds</code> 开关之后</a></strong> — 在发版前回滚 #65877 的暴露范围，属发布前风险控制。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67168">#67168 fix(ci): 发布 tag 需先过 verify，跳过不稳定的 Windows 单测</a></strong> — 稳定版不再在完整测试门禁前推 tag；dev/beta 构建不受影响。已关闭。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67169">#67169 chore(release): 恢复 v2.4.2 changelog 并豁免发布 PR</a></strong> — 补回缺失的 v2.4.2 变更记录，并阻止合规机器人关闭自动发布 PR。已关闭。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67174">#67174 fix(gui): <code>/btw</code> 等待 provider 超时而非硬编码 5 分钟</a></strong> — 关闭 #67173，解决慢响应模型被提前放弃的问题。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67172">#67172 fix(desktop): 允许系统关机越过首次退出提示</a></strong> — 修复 macOS 重启/关机/注销被一次性提示模态框阻塞。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/67153">#67153 fix(tui): 编辑重复文件提及后不再产生重复附件</a></strong> — 关闭 #67152，在自动补全 chip 上保存完整提及元数据。另见 <strong><a href="https://github.com/anomalyco/opencode/pull/67175">#67175</a></strong>（移动端 Automations 入口与失败状态徽标）。</li>
-<li><strong><a href="https://github.com/anomalyco/opencode/pull/61124">#61124 docs(ecosystem): 收录 tokenjuice 输出压缩插件</a></strong> — 生态文档类 PR，同期还有 <strong><a href="https://github.com/anomalyco/opencode/pull/67142">#67142</a></strong>（opencode-thread-goal）、<strong><a href="https://github.com/anomalyco/opencode/pull/64147">#64147</a></strong>（mirafleet，已关闭），显示社区插件生态在持续补充。</li>
-</ol>
-<h2>功能需求趋势</h2>
-<ul>
-<li><strong>插件系统深化</strong>：GUI 插件加载（#60976，17 👍）、插件订阅 MCP 事件（#67149）、插件在 <code>SessionIdle.background</code> 声明后台任务（#60860），社区希望插件能覆盖更多生命周期与事件面。</li>
-<li><strong>Agent 循环与安全</strong>：<code>doom_loop</code> 断言缺失（#59339）、subagent 深度限制（#66889）、沙盒架构（#67011），指向对 agent 自主行为边界的收紧。</li>
-<li><strong>重试与容错策略可配置</strong>：内置重试硬编码（#58128）、重试耗尽回调 hook（#54862）、413 恢复缺失（#53107），构成同一主题集群。</li>
-<li><strong>项目/会话归属模型</strong>：桌面端删除项目（#28030）、空仓库会话归属（#50979）、跨目录会话合并到 global（#55133）、迁移后会话丢失（#50130），是 2.x 数据模型最集中的争议区。</li>
-<li><strong>UI 可读性细节</strong>：压缩摘要默认折叠（#48596，8 👍）、终端复制后不取消选中（#53693），属体验打磨型需求。</li>
-</ul>
-<h2>开发者关注点</h2>
-<ul>
-<li><strong>硬编码默认值被反复点名</strong>：重试次数与间隔（#58128）、<code>/btw</code> 的 5 分钟超时（#67174）、模型目录 10s 超时（#67104），开发者希望这些值由 provider 或配置决定而非写死。</li>
-<li><strong>Windows 平台稳定性</strong>：conhost.exe 大量后台进程（#67107，2.4.2）、浏览器面板主进程崩溃（#67158），加上 CI 跳过不稳定 Windows 单测（#67168），Windows 端质量是当前薄弱环节。</li>
-<li><strong>请求体大小管理</strong>：内联图片累积超限（#47721）与 413 无法恢复（#53107）叠加，说明缺少请求前的自动裁剪/压缩策略。</li>
-<li><strong>provider/配置传递链路断裂</strong>：agent 级 <code>request.body</code> 与 <code>request.settings</code> 配置后被静默丢弃（#49550），以及插件代际销毁后 AISDK 缓存仍复用旧 SDK（#67116），属于难以自查的配置失效问题。</li>
-<li><strong>迁移与状态清理</strong>：V1→V2 迁移的单向标记（#50130）、已删除 worktree 的位置记录不清理导致 reload 503（#54827），提示状态管理需要更完善的清理与回退机制。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>Pi</strong> — <a href="https://github.com/badlogic/pi-mono">badlogic/pi-mono</a></summary>
-
-<h1>Pi 社区动态日报 · 2026-11-29</h1>
-<h2>今日速览</h2>
-<p>今日无新版本发布，社区活跃度集中在 TUI 输入健壮性与会话压缩/缓存效率两条线上：ANSI 转义与鼠标分片上报导致的编辑器卡死、乱码问题持续发酵（#11383、#11172），而压缩流程的 token 估算与缓存前缀复用问题成为新焦点（#12572、#12664）。PR 侧，MCP 无状态协议 <code>2026-07-28</code> 的落地与 Google AI Pro/Ultra 登录支持是最主要的两组变更。</p>
-<h2>版本发布</h2>
-<p>过去 24 小时无新 Release，省略。</p>
-<h2>社区热点 Issues</h2>
-<ol>
-<li><p><strong>#11383 [OPEN] 粘贴 ANSI 导致提示符残留转义序列，未闭合的 bracketed paste 使编辑器完全卡死（Ctrl+C 失效）</strong>
-评论 7。<code>pi-tui</code> 1.4.0 下的输入处理缺陷，用户粘贴含转义的终端输出即可复现，且无法用中断键自救，属高影响可用性问题。
-<a href="https://github.com/earendil-works/pi/issues/11383">https://github.com/earendil-works/pi/issues/11383</a></p>
-</li>
-<li><p><strong>#10618 [CLOSED] GNU screen 下继承的 COLORTERM 绕过 screen 保护，TUI 完全失去颜色</strong>（更新于 2026-11-28）
-评论 7。Pi 只要 <code>COLORTERM</code> 声明 truecolor 就启用 24 位输出，而 screen 会透传该变量，导致渲染降级；已关闭，说明已有处置。
-<a href="https://github.com/earendil-works/pi/issues/10618">https://github.com/earendil-works/pi/issues/10618</a></p>
-</li>
-<li><p><strong>#11172 [OPEN] 分片鼠标上报把残留序列打进提示符：转义超时刷出半个序列，剩余部分被当作输入</strong>
-评论 5。与 #11383 同属转义序列边界处理问题，提交者提供了基于已发布 <code>StdinBuffer</code> 与 <code>Editor</code> 的最小复现。
-<a href="https://github.com/earendil-works/pi/issues/11172">https://github.com/earendil-works/pi/issues/11172</a></p>
-</li>
-<li><p><strong>#12444 [CLOSED] [prio:p0] <code>openai-codex-responses</code>：<code>max_output_tokens</code> 截断破坏 WebSocket 续传，<code>function_call</code> 参数重序列化触发 <code>prefix_mismatch</code></strong>
-评论 5，P0 级。涉及 <code>gpt-6.2-astra</code> 会话中 <code>previous_response_id</code> 续传中断、回退重发全量 input 的严重回归，已关闭。
-<a href="https://github.com/earendil-works/pi/issues/12444">https://github.com/earendil-works/pi/issues/12444</a></p>
-</li>
-<li><p><strong>#12572 [OPEN] 基于字符的 token 估算偏低时压缩永久失败（大 maxTokens + 中文/CJK 会话）</strong>
-评论 3。1.6.1 + <code>deepseek/deepseek-flash</code> 在约 984k 上下文触发压缩后报错，CJK 文本的低估导致压缩反复失败，对中文用户尤为关键。
-<a href="https://github.com/earendil-works/pi/issues/12572">https://github.com/earendil-works/pi/issues/12572</a></p>
-</li>
-<li><p><strong>#12181 [OPEN] [bug, durable] 主机在回答中途重启会残留进度增量，使 LiveDoc 永久不可读</strong>
-评论 2。<code>pi-durable</code> 1.5.2 + Cloudflare Workers 持久化场景下的数据一致性问题，影响生产可用性。
-<a href="https://github.com/earendil-works/pi/issues/12181">https://github.com/earendil-works/pi/issues/12181</a></p>
-</li>
-<li><p><strong>#7772 [OPEN] 降低内存占用</strong>（mitsuhiko 自用跟踪，更新于 2026-11-28）
-评论 4。指出 highlight.js 延迟加载可省约 7MB、kitty 图片逐张重复占内存、jiti/magicast 内存开销大，是性能优化的主线清单。
-<a href="https://github.com/earendil-works/pi/issues/7772">https://github.com/earendil-works/pi/issues/7772</a></p>
-</li>
-<li><p><strong>#12507 [OPEN] [durable] 为 Chord 的 store 增加 Postgres 后端</strong>
-评论 2，👍1。用户以 Durable 构建 Web agent harness，因其余技术栈使用 Postgres，希望经 <code>StoreStorage</code> 获得原生支持。
-<a href="https://github.com/earendil-works/pi/issues/12507">https://github.com/earendil-works/pi/issues/12507</a></p>
-</li>
-<li><p><strong>#12600 [CLOSED] 为宿主管理的文件传输开放公共 MCP 扩展钩子</strong>
-评论 4。对应 MCP Files 扩展草案，要求 <code>@earendil-works/pi-mcp</code> 暴露请求能力与扩展自定义结果的公共接口，是 MCP 生态扩展性的关键一步。
-<a href="https://github.com/earendil-works/pi/issues/12600">https://github.com/earendil-works/pi/issues/12600</a></p>
-</li>
-<li><p><strong>#5366 [CLOSED] 会话树支持删除分支</strong>（<code>shift-d</code>）
-评论 4，👍2。用户频繁在 <code>/tree</code> 中切换分支导致分支堆积，删除能力是高频工作流诉求。
-<a href="https://github.com/earendil-works/pi/issues/5366">https://github.com/earendil-works/pi/issues/5366</a></p>
-</li>
-</ol>
-<p>补充观察：#12658（deepseek-flash 保留会话中途 system 消息）、#12484（将 OpenCode Go 决策模型加入 classifier，👍2）显示模型适配层仍在快速跟进第三方提供商差异；#12667（<code>print-api-key --model</code> 在 key 来自环境变量或 models.json 时误报 &quot;Model not found&quot;）为当日新报的 CLI 缺陷。</p>
-<h2>重要 PR 进展</h2>
-<ol>
-<li><p><strong>#12652 [CLOSED] Mcp 2026 07 28</strong>（mitsuhiko）
-为 <code>pi-mcp</code> 与 Pi 的 MCP 扩展加入无状态协议修订 <code>2026-07-28</code>，基于 #12479 重做，引用 #10416。
-<a href="https://github.com/earendil-works/pi/pull/12652">https://github.com/earendil-works/pi/pull/12652</a></p>
-</li>
-<li><p><strong>#12479 [CLOSED] [inprogress] feat(mcp, coding-agent)：支持无状态 MCP 协议 2026-07-28</strong>
-旧版本服务器保持兼容；问题在于 <code>2025-11-25</code> 之前所有连接都以 <code>initialize</code> 开头，而该方案对真实服务器的 <code>server/discover</code> 前置行为做了修正。
-<a href="https://github.com/earendil-works/pi/pull/12479">https://github.com/earendil-works/pi/pull/12479</a></p>
-</li>
-<li><p><strong>#12657 [CLOSED] 为 google-ai-plan provider 增加 Google AI Pro 支持（#12614 后续）</strong>
-将登录从仅 Ultra 扩展到 <strong>Google AI Pro</strong> 与 <strong>AI Ultra</strong>，provider/登录标签相应改名。
-<a href="https://github.com/earendil-works/pi/pull/12657">https://github.com/earendil-works/pi/pull/12657</a></p>
-</li>
-<li><p><strong>#12614 [OPEN] Google AI plan</strong>
-上述 PR 的前置变更，仍在开启状态。
-<a href="https://github.com/earendil-works/pi/pull/12614">https://github.com/earendil-works/pi/pull/12614</a></p>
-</li>
-<li><p><strong>#12662 [CLOSED] fix(coding-agent)：工具延迟注册时保持 transcript 的工具顺序（#12547）</strong>
-修复 <code>/reload</code> 未变更代码或 resume 时，扩展在 <code>session_start</code> 中 await 后注册工具导致 system prompt 工具列表被 <code>_applyToolLoadout</code> 重排的问题。
-<a href="https://github.com/earendil-works/pi/pull/12662">https://github.com/earendil-works/pi/pull/12662</a></p>
-</li>
-<li><p><strong>#12659 [CLOSED] fix(codemode)：防护非数组的 promptGuidelines</strong>
-修复 MCP 或扩展工具提供非数组 <code>promptGuidelines</code> 时 <code>guidelines.flatMap is not a function</code> 报错，在 <code>createCodemodeExtension</code> 中用 <code>Array.isArray(...)</code> 归一化。
-<a href="https://github.com/earendil-works/pi/pull/12659">https://github.com/earendil-works/pi/pull/12659</a></p>
-</li>
-<li><p><strong>#12574 [OPEN] fix(ai)：重试 Bedrock &quot;Too many tokens&quot; 限流</strong>
-关闭 #12573。Bedrock 将 token 与请求限流统一报为 <code>ThrottlingException</code>，Pi 目前仅因消息含 &quot;Too many requests&quot; 才重试，token 限流会直接暴露给用户。
-<a href="https://github.com/earendil-works/pi/pull/12574">https://github.com/earendil-works/pi/pull/12574</a></p>
-</li>
-<li><p><strong>#12664（对应 Issue）[CLOSED] 压缩摘要复用缓存提示前缀</strong>
-<code>pi-coding-agent</code> 1.7.0 的压缩请求完全冷启动，无法复用会话缓存前缀（<code>compaction.js:483-513</code>），建议保留 system prompt、tools 与 sessionId。
-<a href="https://github.com/earendil-works/pi/issues/12664">https://github.com/earendil-works/pi/issues/12664</a></p>
-</li>
-<li><p><strong>#12668（对应 Issue）[CLOSED] tui：<code>paintBox</code> 与 <code>sliceWithWidth</code> 的 HStack 合成快路径（渲染约 5 倍提速）</strong>
-约 15 行改动，加速水平分屏/多窗格布局与覆盖层。
-<a href="https://github.com/earendil-works/pi/issues/12668">https://github.com/earendil-works/pi/issues/12668</a></p>
-</li>
-<li><p><strong>#12521 [CLOSED] [no-action] 贡献者审批请求（#12156、#12239、#12150、#12243、#12428 已测试修复）</strong>
-因贡献者审批门禁，PR #12519、#12520 被自动关闭，作者请求维护者回复 <code>lgtm</code> 以便重开，反映外部贡献流程的摩擦。
-<a href="https://github.com/earendil-works/pi/issues/12521">https://github.com/earendil-works/pi/issues/12521</a></p>
-</li>
-</ol>
-<h2>功能需求趋势</h2>
-<ul>
-<li><strong>MCP 协议与扩展性</strong>：无状态协议 <code>2026-07-28</code> 落地（#12479/#12652）、公共扩展钩子（#12600）、非数组字段防护（#12659），MCP 正从&quot;能连&quot;走向&quot;可扩展、可治理&quot;。</li>
-<li><strong>持久化后端多样化</strong>：Durable/Chord 在 Cloudflare Durable Objects 之外希望支持 Postgres（#12507），面向自建 Web agent harness。</li>
-<li><strong>压缩与上下文管理</strong>：压缩失败（#12572）、压缩复用缓存前缀（#12664）、分支管理（#5366）共同指向长会话的成本与可靠性。</li>
-<li><strong>TUI 交互健壮性</strong>：ANSI/鼠标序列边界（#11383、#11172）、GNU screen 配色（#10618）、列表引用首行着色（#12663）、分屏渲染性能（#12668）。</li>
-<li><strong>模型与提供商适配</strong>：DeepSeek 中途 system 消息保留（#12658）、OpenCode Go 决策模型接入（#12484）、Google AI Pro/Ultra 登录（#12614/#12657）、Bedrock 限流重试（#12574）。</li>
-<li><strong>安全隔离</strong>：Gondolin 扩展增加文件、网络与环境变量隔离控制（#12669）。</li>
-<li><strong>性能与内存</strong>：内存占用跟踪（#7772）与渲染快路径（#12668）。</li>
-</ul>
-<h2>开发者关注点</h2>
-<ul>
-<li><strong>输入层边界情况是当前最大痛点</strong>：终端转义序列的拆分与超时处理既造成提示符污染，又可能让编辑器彻底失去响应（Ctrl+C 无效），修复优先级应高于一般 UI 问题。</li>
-<li><strong>非拉丁文本的 token 估算不可靠</strong>：字符级估算在 CJK 场景低估，直接导致压缩永久失败，影响中文用户的长会话可用性。</li>
-<li><strong>缓存与成本意识增强</strong>：从 #12664 到 #12444，开发者对缓存前缀复用与续传机制的敏感性明显上升，期望避免无谓的全量重发。</li>
-<li><strong>持久化一致性</strong>：Durable 场景下的部分写入会污染 LiveDoc 状态，属于需要原子性或恢复语义的基础设施问题。</li>
-<li><strong>贡献流程摩擦</strong>：审批门禁自动关闭 PR 迫使贡献者公开请求 <code>lgtm</code>，对社区贡献积极性有负面影响。</li>
-<li><strong>CLI 与配置来源的一致性</strong>：#12667 显示 API key 来源（auth.json / 环境变量 / models.json）不一致会造成误导性报错，属于易用性细节但高频遇到。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>Qwen Code</strong> — <a href="https://github.com/QwenLM/qwen-code">QwenLM/qwen-code</a></summary>
-
-<h1>Qwen Code 社区动态日报（2026-11-29）</h1>
-<h2>1. 今日速览</h2>
-<p>今日社区焦点集中在 <strong>Managed Agent / Hosted Harness 的调度与外部 Workspace 稳定性</strong>：多个 P1 级缺陷指向外部工作区首次预配、首轮文件写入与 Worker 认领失败，同时托管侧的“拉取式调度”（pull scheduling）进入端到端落地阶段。此外，v0.29.1 正式版发布，CI 与 E2E 测试失败类 Issue 仍占据高评论量榜单。</p>
-<h2>2. 版本发布</h2>
-<ul>
-<li><strong>v0.29.1</strong>（正式版）：本次 Release Notes 未包含具体变更明细，配套由 qwen-code-review-bot 提交的发布 PR 同步了 package.json 版本与 CHANGELOG。<ul>
-<li>Release: <a href="https://github.com/QwenLM/qwen-code/releases">https://github.com/QwenLM/qwen-code/releases</a></li>
-<li>发布 PR: <a href="https://github.com/QwenLM/qwen-code/pull/18689">#18689</a></li>
-</ul>
-</li>
-<li><strong>v0.29.0-nightly.20261128.c66e3b5a</strong>（每日构建）：包含修复“Harness 替换后恢复 Action parking”的问题（<a href="https://github.com/QwenLM/qwen-code/pull/18453">#18453</a>）等变更。</li>
-</ul>
-<blockquote>
-<p>说明：今天的 Highlights 提到 Hosted Harness 改为通过工作轮询（work poll）认领已释放的 Session，替代轮询放置（round-robin），并带有加固的轮询逻辑和一个默认关闭的可选设置（<a href="https://github.com/QwenLM/qwen-code/pull/18592">#18592</a>、<a href="https://github.com/QwenLM/qwen-code/pull/18624">#18624</a>）。</p>
-</blockquote>
-<h2>3. 社区热点 Issues（10 条）</h2>
-<ol>
-<li><p><strong>[#18342] Main CI 失败：E2E Tests — no test identified</strong>（OPEN，95 条评论）
-CI 主分支 E2E 失败，虽为临时性报告（“Provisional”），但评论量最高，说明 CI 稳定性仍是团队高频关注点。
-<a href="https://github.com/QwenLM/qwen-code/issues/18342">https://github.com/QwenLM/qwen-code/issues/18342</a></p>
-</li>
-<li><p><strong>[#18252] Main CI 失败：E2E cron-tools.test.ts 等 +73</strong>（CLOSED，64 条评论）
-涉及 cron 工具默认注册的 E2E 批量失败，已关闭，可作为 CI 失败归因的参考样本。
-<a href="https://github.com/QwenLM/qwen-code/issues/18252">https://github.com/QwenLM/qwen-code/issues/18252</a></p>
-</li>
-<li><p><strong>[#18258] Main CI 失败：Managed Agent gate — HostedMonitorRunFaultGatesIT 等 +28</strong>（OPEN，56 条评论）
-MySQL 场景下的托管进程故障门禁失败，直指 Managed Agent 的可靠性测试。
-<a href="https://github.com/QwenLM/qwen-code/issues/18258">https://github.com/QwenLM/qwen-code/issues/18258</a></p>
-</li>
-<li><p><strong>[#18606] 外部 Workspace 删除无法结束未完成的首次预配</strong>（P1，14 条评论）
-在首次 Runtime 预配未完成时请求 DELETE 无法收敛，属于真实嵌入宿主流程中的资源生命周期缺陷。
-<a href="https://github.com/QwenLM/qwen-code/issues/18606">https://github.com/QwenLM/qwen-code/issues/18606</a></p>
-</li>
-<li><p><strong>[#18631] 外部 Workspace 首轮文件操作停滞并丢失原始 Harness 附件</strong>（P1，13 条评论）
-两个首轮 Session 的写文件 Turn 无法结束（一个停在 <code>turn.started</code>，一个 <code>glob</code> 后未到达 <code>write_file</code>），影响外部文件托管可用性。
-<a href="https://github.com/QwenLM/qwen-code/issues/18631">https://github.com/QwenLM/qwen-code/issues/18631</a></p>
-</li>
-<li><p><strong>[#15486] 自动压缩后下一次请求大小估算重复计算 pending tool result 并额外加 20K</strong>（P1，11 条评论）
-导致 Turn 被中止或以 <code>max_tokens: 1</code> 发送，属上下文性能/Token 管理的核心 bug。
-<a href="https://github.com/QwenLM/qwen-code/issues/15486">https://github.com/QwenLM/qwen-code/issues/15486</a></p>
-</li>
-<li><p><strong>[#18514] 提案：为 Hosted Harness 启用拉取式调度</strong>（P2，10 条评论）
-Hosted Harness 通过出站 HTTP 长轮询从 Java 控制面认领可运行 Session，并上报协议能力与可用槽位——今日调度改造的上游提案。
-<a href="https://github.com/QwenLM/qwen-code/issues/18514">https://github.com/QwenLM/qwen-code/issues/18514</a></p>
-</li>
-<li><p><strong>[#17854] AUTO 模式：服务器级 MCP 信任绕过 LLM 分类器</strong>（P1，安全，4 条评论）
-已信任服务器上新增的工具可零审查执行，属结构性安全问题，值得安全敏感用户关注。
-<a href="https://github.com/QwenLM/qwen-code/issues/17854">https://github.com/QwenLM/qwen-code/issues/17854</a></p>
-</li>
-<li><p><strong>[#18667] MCP App 工具在重连时绕过执行器边界调用守卫</strong>（P3，安全，4 条评论）
-“修复而不重放”的不变式仅声明未强制，MCP 安全路径仍存在缺口。
-<a href="https://github.com/QwenLM/qwen-code/issues/18667">https://github.com/QwenLM/qwen-code/issues/18667</a></p>
-</li>
-<li><p><strong>[#18651] 子代理 worktree 清理在成功运行后删除被 gitignore 的交付物</strong>（P2，5 条评论）
-生成的 <code>reports/result.csv</code> 在任务成功后随 worktree 一并被删，影响子代理产出物可靠性。
-<a href="https://github.com/QwenLM/qwen-code/issues/18651">https://github.com/QwenLM/qwen-code/issues/18651</a></p>
-</li>
-</ol>
-<p>其他值得留意的：<strong>[#18648]</strong> 外部 Workspace 引导阶段间歇性拒绝 Worker 认领（P1）；<strong>[#18460]</strong> Managed Agent 拒绝带嵌入外部运行时客户端的 workspace 文件（P2）；<strong>[#18562]</strong> <code>/advisor</code> 模型选择器写入 settings.json 时引入空字节损坏配置。</p>
-<h2>4. 重要 PR 进展（10 条）</h2>
-<ol>
-<li><p><strong>[#18690] feat(managed-agent): 端到端打通 P1.2 holder 通道</strong>
-在 #18684 请求存储与 #18688 SDK 传输层之上，让拉取式持有 Session 的调用以请求形式流转，是 #18514 提案的第 2 步。
-<a href="https://github.com/QwenLM/qwen-code/pull/18690">https://github.com/QwenLM/qwen-code/pull/18690</a></p>
-</li>
-<li><p><strong>[#18677] fix(serve): 让持久化的 worktree Session 走其所属 workspace</strong>
-修正持久化 Serve 会话摘要与 workspace 归属的对应关系，checkout 信息保留在 worktree 元数据与 transcript 中。
-<a href="https://github.com/QwenLM/qwen-code/pull/18677">https://github.com/QwenLM/qwen-code/pull/18677</a></p>
-</li>
-<li><p><strong>[#18526] feat(extensions): 支持单存储多版本 workspace 扩展</strong>
-同名扩展可在不同 workspace 安装不同版本，全局安装仍沿用原目录，workspace 版本共享用户本地存储。
-<a href="https://github.com/QwenLM/qwen-code/pull/18526">https://github.com/QwenLM/qwen-code/pull/18526</a></p>
-</li>
-<li><p><strong>[#18652] fix(core): 保留子代理 worktree 中被忽略的报告文件</strong>
-清理前检查被忽略的交付物，发现报告则保留 checkout 与分支并回传位置，直接回应 #18651。
-<a href="https://github.com/QwenLM/qwen-code/pull/18652">https://github.com/QwenLM/qwen-code/pull/18652</a></p>
-</li>
-<li><p><strong>[#18679] fix(ci): 在长回答故障转移中保留 Runtime 身份</strong>
-以持久本地 Runtime 注册启动两个 Broker，使替换后的 Broker 能先协调原 Workspace 绑定。
-<a href="https://github.com/QwenLM/qwen-code/pull/18679">https://github.com/QwenLM/qwen-code/pull/18679</a></p>
-</li>
-<li><p><strong>[#17474] feat(managed-agent): 将外部前台 Shell 接入 Broker 与控制面 [17357 B/2]</strong>
-覆盖 Runtime Broker 的 dispatch/cancel/reconcile/close 栅栏与控制面 profile 协商。
-<a href="https://github.com/QwenLM/qwen-code/pull/17474">https://github.com/QwenLM/qwen-code/pull/17474</a></p>
-</li>
-<li><p><strong>[#18355] feat(review): 分层沙箱切换、CLI 能力门禁与外部内容白名单降级</strong>
-完成分层审查沙箱推广的 Phase 2-A，将自动 PR 审查从单层容器加无沙箱回退切换为无条件分层失败关闭。
-<a href="https://github.com/QwenLM/qwen-code/pull/18355">https://github.com/QwenLM/qwen-code/pull/18355</a></p>
-</li>
-<li><p><strong>[#18470] fix(ci): 隔离 fork 审查的模型凭证</strong>
-fork 审查改用作业级 GitHub token，而非维护者级 bot PAT，降低凭证泄露面。
-<a href="https://github.com/QwenLM/qwen-code/pull/18470">https://github.com/QwenLM/qwen-code/pull/18470</a></p>
-</li>
-<li><p><strong>[#18686] fix(ci): 用 bwrap 在自托管 runner 上隔离 /tmp</strong>
-防止审查代理硬编码 <code>/tmp/verify-*</code> 等路径耗尽宿主 1M inode 的 tmpfs。
-<a href="https://github.com/QwenLM/qwen-code/pull/18686">https://github.com/QwenLM/qwen-code/pull/18686</a></p>
-</li>
-<li><p><strong>[#18676] fix(cli): 在下一个 Goal 轮次接纳排队的 Enter 输入</strong>
-改善 Ink 终端中 Goal 运行期间的交互输入时序。
-<a href="https://github.com/QwenLM/qwen-code/pull/18676">https://github.com/QwenLM/qwen-code/pull/18676</a></p>
-</li>
-</ol>
-<p>其他：<strong>[#15562]</strong> 桌面端跨重启持久化 Web Shell 目录；<strong>[#18681]</strong> 为 <code>/verify-pr</code> 增加 MySQL 8.4 通用数据库验证配方；<strong>[#18653]</strong> 贡献指南新增“本地先过合并门禁”章节（含中文翻译）。</p>
-<h2>5. 功能需求趋势</h2>
-<ul>
-<li><strong>托管智能体与调度架构</strong>：拉取式调度、holder 通道、外部前台 Shell 接入等提案与 PR 密集出现，Managed Agent 正从放置模型向认领模型演进。</li>
-<li><strong>外部 Workspace 生命周期</strong>：首次预配、删除收敛、引导期 Worker 认领构成当前最集中的 P1 缺陷簇。</li>
-<li><strong>上下文与 Token 管理</strong>：自动压缩后的大小估算、32K 上下文自定义提供商的工具/系统负载裁剪与预检提示（<a href="https://github.com/QwenLM/qwen-code/issues/12886">#12886</a>）持续被讨论。</li>
-<li><strong>Web Shell / 智能 UI</strong>：状态化交互与智能 UI 补全（<a href="https://github.com/QwenLM/qwen-code/issues/14019">#14019</a>）、触屏侧边栏后续项与历史草稿标签（<a href="https://github.com/QwenLM/qwen-code/issues/18666">#18666</a>、<a href="https://github.com/QwenLM/qwen-code/issues/18645">#18645</a>）。</li>
-<li><strong>扩展多版本与打包</strong>：workspace 级多版本扩展；Arch Linux 打包对 Node 24/26 的兼容疑问（<a href="https://github.com/QwenLM/qwen-code/issues/18601">#18601</a>）。</li>
-<li><strong>MCP 安全模型</strong>：服务器级信任与调用守卫的执行缺口需要系统性收敛。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>CI 噪音与稳定性</strong>：多条高评论 Issue 均为自动生成的 CI 失败报告，且多为“临时性”判断，需减少重复报告、加快归因。</li>
-<li><strong>P1 缺陷集中在 Managed Agent 服务端</strong>：外部 Workspace 的预配、文件写入与认领失败反复出现，是当前最痛的可用性瓶颈。</li>
-<li><strong>配置与数据安全</strong>：<code>/advisor</code> 写入 settings.json 时产生空字节损坏（<a href="https://github.com/QwenLM/qwen-code/issues/18562">#18562</a>），影响配置文件可信度。</li>
-<li><strong>子代理产出物丢失</strong>：worktree 清理误删 gitignore 交付物，已有对应修复 PR。</li>
-<li><strong>安全审查缺口</strong>：MCP 信任与重连重放不变式“声明未强制”，需要从结构上保证而非依赖路径差异。</li>
-<li><strong>自托管基础设施卫生</strong>：fork 凭证隔离、runner <code>/tmp</code> 隔离与 ECS runner 版本陈旧（<a href="https://github.com/QwenLM/qwen-code/issues/17085">#17085</a>）反映对共享基础设施隔离的持续投入。</li>
-</ul>
-</details>
-
-<details>
-<summary><strong>DeepSeek TUI</strong> — <a href="https://github.com/Hmbown/DeepSeek-TUI">Hmbown/DeepSeek-TUI</a></summary>
-
-<h1>DeepSeek TUI 社区动态日报（2026-11-29）</h1>
-<blockquote>
-<p>数据来源：github.com/Hmbown/DeepSeek-TUI（数据中的 Issue/PR 链接均指向 codewhale-hq/Codewhale）。过去 24 小时无新版本发布，共 3 条 Issue、3 条 PR 更新。</p>
-</blockquote>
-<h2>1. 今日速览</h2>
-<p>今日没有新版本发布，社区动态集中在<strong>安全边界与策略执行的实际行为与文档不符</strong>：两条 New Issue（#7575、#7576）指出路径规则、工作区边界、read deny-list 与钩子审批策略对 <code>bash</code>、MCP 工具、子代理等路径覆盖不足。同时 v0.10.5 的简化与稳定性工作继续推进，包括 ACP 残留进程回收（#7524）与多项低风险简化（#7520）。</p>
-<h2>2. 版本发布</h2>
-<p>过去 24 小时无新 Release。</p>
-<h2>3. 社区热点 Issues（本期数据共 3 条，全部列入）</h2>
-<p><strong>#6969 [OPEN] 延迟工具箱逐出在 provider prompt caching 下经济净负</strong>（asto18089，创建 2026-10-13，更新 2026-11-29，7 条评论）</p>
-<ul>
-<li>核心论点：deferred-toolbox 逐出机制会导致全前缀重新 prefill 与写入溢价，并留下永久性 stale recovery 记录，且预算对 wire-byte 不敏感。</li>
-<li>重要原因：评论数最多，是当前唯一持续讨论中的 Issue，直接影响付费 provider 场景的成本模型与 v0.10.4 的调度安排（摘要提及 release routing 目标为 v0.10.4，计划未定日期）。</li>
-<li>链接：codewhale-hq/Codewhale Issue #6969</li>
-</ul>
-<p><strong>#7576 [OPEN] 阻塞钩子跳过子代理、<code>approval_policy = &quot;never&quot;</code> 让位于 allow 规则、名为 <code>write</code>/<code>edit</code> 的规则不匹配任何内容、文件读取与检查存在竞态</strong>（Android-Login-Analysis，创建/更新 2026-11-29，0 评论）</p>
-<ul>
-<li>核心内容：四项设置的实际行为弱于文档或名称所示，涉及 sandbox、tools、mcp、core，平台为 Linux。</li>
-<li>重要原因：属于审批与沙箱安全语义缺陷，可能造成&quot;看起来被禁止、实际被放行&quot;的风险，对依赖钩子做安全管控的用户影响直接。</li>
-<li>链接：codewhale-hq/Codewhale Issue #7576</li>
-</ul>
-<p><strong>#7575 [OPEN] 路径规则、工作区边界、read deny-list 与 repository law 不覆盖 <code>bash</code> 或 MCP 工具，文档基本未说明</strong>（Android-Login-Analysis，创建/更新 2026-11-29，0 评论）</p>
-<ul>
-<li>核心内容：多项文件限制只拒绝内置文件工具，同一文件仍可通过 <code>bash</code>（也包括后台任务）与 MCP 工具访问；同时带有 documentation 标签。</li>
-<li>重要原因：与 #7576 同源（同一作者、同日提交），共同指向&quot;限制可被旁路&quot;和&quot;文档未披露&quot;两类问题。</li>
-<li>链接：codewhale-hq/Codewhale Issue #7575</li>
-</ul>
-<h2>4. 重要 PR 进展（本期数据共 3 条，全部列入）</h2>
-<p><strong>#7524 [OPEN] fix(acp): 回收逃逸的代理后代进程、上报登录状态、对外部拒绝做类型化</strong>（Hmbown，创建 2026-11-24，更新 2026-11-29）</p>
-<ul>
-<li>内容：补齐 #7504 遗留的 CW-8373 三部分（v0.10.3 的 ACP 资格认证）。包括停止或中断时回收 worker host 上的残留代理进程、上报 sign-in 状态、对外部拒绝进行类型化处理。</li>
-<li>链接：codewhale-hq/Codewhale PR #7524</li>
-</ul>
-<p><strong>#7520 [OPEN] 0.10.5 simplify：统一凭据解析器、统一 reviewed-facts 表、清理死代码调用、移除 skills 的 <code>listing_*</code> 开关</strong>（Hmbown，创建 2026-11-24，更新 2026-11-29）</p>
-<ul>
-<li>内容：从 #7486 中挑选的四项低风险简化。摘要说明自本 PR 打开以来，main 已直接落地其中三项（<code>api_key_env</code> resolver、reviewed facts 仅保留在 <code>catalog_corrections.json</code>、以及第三项未完整显示）。</li>
-<li>链接：codewhale-hq/Codewhale PR #7520</li>
-</ul>
-<p><strong>#7577 [OPEN] fix(tui): 保留尖括号包裹的 Markdown 超链接</strong>（ZainnQureshii，创建/更新 2026-11-29，标注 contributor:external）</p>
-<ul>
-<li>内容：修复 <code>[label](&lt;url&gt;)</code> 形式链接在终端无法打开目标的问题（例如含括号的 Wikipedia URL），属于 TUI 渲染层修复。</li>
-<li>链接：codewhale-hq/Codewhale PR #7577</li>
-</ul>
-<h2>5. 功能需求趋势</h2>
-<p>基于本期有限的 3 条 Issue，可提炼出以下方向（样本量小，结论仅供参考）：</p>
-<ul>
-<li><strong>策略执行一致性（主要方向）</strong>：#7575 与 #7576 均要求路径规则、工作区边界、read deny-list、repository law、审批钩子对 <code>bash</code>、后台任务、MCP 工具、子代理等所有执行路径一致生效，而非仅作用于内置文件工具。</li>
-<li><strong>文档与行为对齐</strong>：#7575 带 documentation 标签，社区期望文档明确说明哪些限制不覆盖哪些工具。</li>
-<li><strong>成本与缓存感知调度</strong>：#6969 关注逐出/再准入机制在 provider prompt caching 下的经济性，以及 wire-byte 敏感的预算。</li>
-<li><strong>稳定性与收敛</strong>：#7524（进程残留回收）、#7520（简化、清理死代码）体现出对运行时整洁度与配置面收敛的持续需求。</li>
-</ul>
-<h2>6. 开发者关注点</h2>
-<ul>
-<li><strong>&quot;限制可被旁路&quot;是当前最集中的痛点</strong>：文件级限制对 <code>bash</code> 与 MCP 工具失效，且文档基本未披露，用户难以判断真实安全边界。</li>
-<li><strong>配置项名实不符</strong>：<code>approval_policy = &quot;never&quot;</code> 仍让位于 allow 规则、名为 <code>write</code>/<code>edit</code> 的规则不匹配任何内容、<code>tool_call_before</code> 钩子退出 2 时被跳过子代理——多项设置行为弱于名称或文档承诺。</li>
-<li><strong>竞态问题</strong>：文件读取与其检查之间存在竞态，属于安全相关时序缺陷。</li>
-<li><strong>缓存经济性需量化</strong>：社区要求对逐出/再准入做经济性资格评估（#6969），并关注永久 stale recovery 记录带来的长期负担。</li>
-<li><strong>简化与去冗余</strong>：维护者侧（Hmbown）通过 #7520 收敛凭据解析与配置开关，反映配置面膨胀后的维护压力。</li>
-</ul>
-</details>
-
 <hr>
 <p><em>本日报由 <a href="https://github.com/boom7sss/agents-radar-personal">agents-radar</a> 自动生成。</em></p>
 ]]></content:encoded>
