@@ -970,7 +970,24 @@
     "https://clarius.com/es/blog/como-se-hizo-clarius-una-mirada-entre-bastidores/": "2026-03-13T16:30:09+00:00",
     "https://clarius.com/fr/blog/les-participants-a-laium-decouvrent-clarius-en-avant-premiere/": "2026-03-13T16:30:29+00:00",
     "https://clarius.com/es/blog/los-asistentes-a-aium-pueden-echar-un-vistazo-a-clarius/": "2026-03-13T16:30:30+00:00",
-    "https://clarius.com/fr/blog/utilisation-de-lechographie-portable-pour-diagnostiquer-les-complications-cardiaques-chez-une-femme-de-99-ans/": "2026-03-13T17:24:05+00:00"
+    "https://clarius.com/fr/blog/utilisation-de-lechographie-portable-pour-diagnostiquer-les-complications-cardiaques-chez-une-femme-de-99-ans/": "2026-03-13T17:24:05+00:00",
+    "https://clarius.com/fr/blog/un-chirurgien-plasticien-resout-une-complication-liee-a-un-produit-de-comblement-datant-de-10-ans-a-laide-de-clarius-ultrasound/": "2026-03-13T17:25:06+00:00",
+    "https://clarius.com/es/blog/un-cirujano-plastico-resuelve-una-complicacion-de-relleno-de-hace-10-anos-usando-ultrasonidos-clarius/": "2026-03-13T17:25:09+00:00",
+    "https://clarius.com/de/blog/plastischer-chirurg-loest-10-jahre-alte-filler-komplikation-mit-clarius-ultraschall/": "2026-03-13T17:25:10+00:00",
+    "https://clarius.com/ja/blog/clarius-needle-enhance-8-0%e3%81%a7%e8%b6%85%e9%9f%b3%e6%b3%a2%e3%82%ac%e3%82%a4%e3%83%89%e3%83%97%e3%83%ad%e3%82%b7%e3%83%bc%e3%82%b8%e3%83%a3%e4%b8%ad%e3%81%ab%e9%87%9d%e3%81%8c%e3%83%a9%e3%82%a4/": "2026-03-13T17:30:18+00:00",
+    "https://clarius.com/fr/blog/regardez-votre-aiguille-silluminer-pendant-les-procedures-guidees-par-ultrasons-avec-clarius-needle-enhance-8-0/": "2026-03-13T17:30:24+00:00",
+    "https://clarius.com/es/blog/mira-como-se-ilumina-tu-aguja-durante-los-procedimientos-guiados-por-ecografia-con-clarius-needle-enhance-8-0/": "2026-03-13T17:30:27+00:00",
+    "https://clarius.com/de/blog/sehen-sie-wie-ihre-nadel-bei-ultraschallgesteuerten-eingriffen-mit-clarius-needle-enhance-8-0-aufleuchtet/": "2026-03-13T17:30:29+00:00",
+    "https://clarius.com/fr/blog/percee-de-lia-dans-le-domaine-de-lechographie-clarius-est-le-premier-a-detecter-lanatomie-et-a-selectionner-automatiquement-un-prereglage-pour-une-fenetre-instantanee-sur-le-corps/": "2026-03-13T17:30:33+00:00",
+    "https://clarius.com/es/blog/avance-de-la-inteligencia-artificial-en-ecografia-clarius-es-el-primero-en-detectar-la-anatomia-y-preseleccionar-automaticamente-una-ventana-instantanea-al-cuerpo/": "2026-03-13T17:31:18+00:00",
+    "https://clarius.com/de/blog/durchbruch-bei-der-ultraschall-ki-clarius-ist-das-erste-geraet-das-die-anatomie-erkennt-und-automatisch-ein-preset-fuer-einen-sofortigen-einblick-in-den-koerper-auswaehlt/": "2026-03-13T17:31:20+00:00",
+    "https://clarius.com/fr/blog/comment-3-cliniciens-utilisent-les-ultrasons-portables-clarius-pour-des-injections-faciales-esthetiques-en-toute-securite/": "2026-03-13T17:31:29+00:00",
+    "https://clarius.com/es/blog/como-3-clinicos-utilizan-los-ultrasonidos-portatiles-clarius-para-inyecciones-faciales-cosmeticas-seguras/": "2026-03-13T17:31:31+00:00",
+    "https://clarius.com/de/blog/wie-3-kliniker-clarius-hand-ultraschall-fuer-sichere-kosmetische-gesichtsinjektionen-nutzen/": "2026-03-13T17:31:33+00:00",
+    "https://clarius.com/fr/blog/clarius-accueille-nishant-uniyal-pour-accelerer-le-developpement-de-lintelligence-artificielle-et-redefinir-limagerie-par-ultrasons/": "2026-03-13T17:37:03+00:00",
+    "https://clarius.com/de/blog/okklusion-von-dermalfuellern-dr-stella-zur-rettung-mit-clarius-ultraschall/": "2026-03-13T17:38:44+00:00",
+    "https://clarius.com/fr/blog/occlusion-des-produits-de-comblement-dermique-dr-stella-a-la-rescousse-avec-clarius-ultrasound/": "2026-03-13T17:39:05+00:00",
+    "https://clarius.com/es/blog/oclusion-del-relleno-dermico-la-dra-stella-al-rescate-con-los-ultrasonidos-clarius/": "2026-03-13T17:39:07+00:00"
   },
   "pageHashes": {
     "https://www.butterflynetwork.com/compassai": "8003a96c3ab12a8c81262b5d99ba6222cb3dbe282ca6c562c32ce3a68fef72ab",
@@ -1159,9 +1176,48 @@
     "OHIF/Viewers@v3.14.0-beta.122": "2026-11-30T23:56:01Z",
     "OHIF/Viewers@v3.14.0-beta.121": "2026-11-30T23:49:25Z",
     "cornerstonejs/cornerstone3D@v5.25.0": "2026-12-01T21:58:23Z",
-    "OHIF/Viewers@v3.14.0-beta.123": "2026-12-01T20:47:21Z"
+    "OHIF/Viewers@v3.14.0-beta.123": "2026-12-01T20:47:21Z",
+    "cornerstonejs/cornerstone3D@v5.27.2": "2026-12-03T05:08:57Z",
+    "cornerstonejs/cornerstone3D@v5.27.1": "2026-12-03T03:36:49Z",
+    "cornerstonejs/cornerstone3D@v5.27.0": "2026-12-03T02:38:57Z",
+    "cornerstonejs/cornerstone3D@v5.26.0": "2026-12-02T14:39:37Z",
+    "OHIF/Viewers@v3.14.0-beta.125": "2026-12-03T05:41:51Z",
+    "OHIF/Viewers@v3.14.0-beta.124": "2026-12-02T18:18:54Z",
+    "OHIF/Viewers@v3.13.17": "2026-12-02T18:28:13Z"
   },
   "pendingItems": [
+    {
+      "title": "OHIF Viewer v3.14.0-beta.125",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.125",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T05:41:51Z",
+      "summary": "## What's Changed * feat(deps): move from dcmjs 0.52.0 to dcmjs 1.0 through import 'dcmjs' by @wayfarer3130 in https://github.com/OHIF/Viewers/pull/6397 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.124...v3.14.0-beta.125",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "Cornerstone3D v5.27.0",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.27.0",
+      "source": "Cornerstone3D",
+      "date": "2026-12-03T02:38:57Z",
+      "summary": "## What's Changed * feat(deps): move from dcmjs 0.52 to dcmjs 1.0 (@dcmjs-org/* sub-packages) by @wayfarer3130 in https://github.com/cornerstonejs/cornerstone3D/pull/3019 **Full Changelog**: https://github.com/cornerstonejs/cornerstone3D/compare/v5.26.0...v5.27.0",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.124",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.124",
+      "source": "OHIF Viewer",
+      "date": "2026-12-02T18:18:54Z",
+      "summary": "## What's Changed * fix(security): upgrade react-router to 7.18.7 (GHSA-x8j4-g9rr-8j87) by @jbocce in https://github.com/OHIF/Viewers/pull/6503 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.123...v3.14.0-beta.124",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "Cornerstone3D v5.26.0",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.26.0",
+      "source": "Cornerstone3D",
+      "date": "2026-12-02T14:39:37Z",
+      "summary": "## What's Changed * feat(core): adaptive interactive LOD (Target FPS) for legacy VolumeViewport3D by @mbellehumeur in https://github.com/cornerstonejs/cornerstone3D/pull/2922 **Full Changelog**: https://github.com/cornerstonejs/cornerstone3D/compare/v5.25.0...v5.26.0",
+      "kind": "open-source-release"
+    },
     {
       "title": "Cornerstone3D v5.25.0",
       "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.25.0",
@@ -1177,6 +1233,102 @@
       "date": "2026-12-01T20:47:21Z",
       "summary": "## What's Changed * test(undo-redo): cover more measurement tools, spline and livewire contours, and the threshold brush by @diattamo in https://github.com/OHIF/Viewers/pull/6418 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.122...v3.14.0-beta.123",
       "kind": "open-source-release"
+    },
+    {
+      "title": "Oclusión del Relleno Dérmico: La Dra. Stella al rescate con los ultrasonidos Clarius",
+      "url": "https://clarius.com/es/blog/oclusion-del-relleno-dermico-la-dra-stella-al-rescate-con-los-ultrasonidos-clarius/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:39:07+00:00",
+      "summary": "Oclusión del Relleno Dérmico: La Dra. Stella al rescate con los ultrasonidos Clarius",
+      "kind": "official-update"
+    },
+    {
+      "title": "Occlusion des produits de comblement dermique : Dr. Stella à la rescousse avec Clarius Ultrasound",
+      "url": "https://clarius.com/fr/blog/occlusion-des-produits-de-comblement-dermique-dr-stella-a-la-rescousse-avec-clarius-ultrasound/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:39:05+00:00",
+      "summary": "Occlusion des produits de comblement dermique : Dr. Stella à la rescousse avec Clarius Ultrasound 22 mars 2021 L&rsquo;injection de 28 flacons d&rsquo;Hylenex n&rsquo;ayant pas permis d&rsquo;inverser une occlusion vasculaire survenue à la suite d&rsquo;une injection de produit de comblement dans les lèvres et le menton, il était temps d&rsquo;appeler le docteur Stella Desyatnikova. Chirurgien plasticien du visage doublement certifié, le docteur Stella est connue pour utiliser les ultrasons dans son cabinet afin de rechercher les vaisseaux avant les injections de produits de comblement, ce qui améliore la sécurité et la confiance des patients. J&rsquo;utilise les ultrasons depuis un certain temps, mais je n&rsquo;avais jamais inversé une occlusion vasculaire avant que l&rsquo;on ne me demande de l&rsquo;aide pour ce cas », explique le Dr Stella. « J&rsquo;ai envoyé un message au Dr Leonie Schelke à Amsterdam, qui est une autorité mondiale en la matière, pour lui demander des conseils. Elle est un être humain incroyable et est restée en ligne avec nous, regardant l&rsquo;écran pendant que nous cherchions l&rsquo;obstruction ». Le Dr Stella a partagé son expérience de l&rsquo;inversion d&rsquo;une occlusion vasculaire à l&rsquo;aide d&rsquo;un guidage par ultrasons &#8211; le premier cas rapporté aux États-Unis ! Avec l&rsquo;aimable autorisation de @thestellacenter sur Instagram Nous avons trouvé la zone où le flux sanguin était anormal au niveau du menton. Un petit morceau de",
+      "kind": "official-update"
+    },
+    {
+      "title": "Okklusion von Dermalfüllern: Dr. Stella zur Rettung mit Clarius-Ultraschall",
+      "url": "https://clarius.com/de/blog/okklusion-von-dermalfuellern-dr-stella-zur-rettung-mit-clarius-ultraschall/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:38:44+00:00",
+      "summary": "Okklusion von Dermalfüllern: Dr. Stella zur Rettung mit Clarius-Ultraschall 22. März 2021 Nachdem die Injektion von 28 Ampullen Hylenex einen Gefäßverschluss, der nach einer Filler-Injektion in die Lippen und das Kinn aufgetreten war, nicht rückgängig machen konnte, war es an der Zeit, Dr. Stella Desyatnikova, MD, anzurufen. Als doppelt zertifizierte plastische Gesichtschirurgin ist Dr. Stella dafür bekannt, dass sie in ihrer Praxis mit Ultraschall nach Gefäßen sucht, bevor sie Filler injiziert. Ich arbeite schon seit einiger Zeit mit Ultraschall, habe aber noch nie einen Gefäßverschluss rückgängig gemacht, bevor ich gebeten wurde, bei diesem Fall zu helfen&#8220;, sagt Dr. Stella. &#8222;Ich habe mich an Dr. Leonie Schelke in Amsterdam gewandt, die eine weltweite Autorität auf diesem Gebiet ist, um sie um Rat zu fragen. Sie ist ein unglaublicher Mensch und blieb mit uns online, um den Bildschirm zu beobachten, während wir nach der Verstopfung suchten.&#8220; Dr. Stella teilte ihre Erfahrungen mit der Umkehrung eines Gefäßverschlusses mit Hilfe von Ultraschall &#8211; der erste Fall, der in den Vereinigten Staaten gemeldet wurde! Mit freundlicher Genehmigung von @thestellacenter auf Instagram Wir haben den Bereich mit dem abnormalen Blutfluss am Kinn gefunden. Ein kleiner Klumpen Füllmaterial schien Druck auf die Arterien auszuüben.&#8220; Mit freundlicher Genehmigung von @thestellacenter auf Instagram Wir injizierten den Füllstoffklumpen mit nur einer halben Ampulle Hyaluron",
+      "kind": "official-update"
+    },
+    {
+      "title": "Clarius accueille Nishant Uniyal pour accélérer le développement de l&#039;intelligence artificielle et redéfinir l&#039;imagerie par ultrasons",
+      "url": "https://clarius.com/fr/blog/clarius-accueille-nishant-uniyal-pour-accelerer-le-developpement-de-lintelligence-artificielle-et-redefinir-limagerie-par-ultrasons/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:37:03+00:00",
+      "summary": "Clarius accueille Nishant Uniyal pour accélérer le développement de l&rsquo;intelligence artificielle et redéfinir l&rsquo;imagerie par ultrasons 4 mai 2021 L&rsquo;équipe de Clarius est heureuse d&rsquo;accueillir à nouveau Nishant Uniyal en tant que directeur de la science des données, chargé de faire progresser rapidement le programme d&rsquo;intelligence artificielle (IA) de l&rsquo;entreprise pour les échographes portatifs. Nishant a été l&rsquo;un des premiers scientifiques à rejoindre l&rsquo;entreprise en 2015 et a travaillé à l&rsquo;origine sur l&rsquo;innovation en matière d&rsquo;IA qui rend les échographes Clarius si rapides et faciles à utiliser sur les appareils mobiles, sans les boutons traditionnels complexes. Personne n&rsquo;est mieux qualifié pour diriger nos initiatives en matière d&rsquo;IA avancée. Nous sommes très heureux que Nishant ait rejoint notre équipe après plusieurs années passées à perfectionner son expertise chez Boeing en tant que data scientist et chez BrainStation en tant qu&rsquo;instructeur en data science et machine learning », déclare Laurent Pelissier, PDG de Clarius. « Nous avons parcouru un long chemin dans notre mission de rendre l&rsquo;échographie Clarius plus abordable et plus facile à utiliser. Notre prochain défi est d&rsquo;étendre les applications de l&rsquo;IA pour redéfinir le guidage et le diagnostic pour les utilisateurs novices de l&rsquo;échographie. Nishant possède les compétences et l&rsquo;expérience nécessaires pou",
+      "kind": "official-update"
+    },
+    {
+      "title": "Wie 3 Kliniker Clarius Hand-Ultraschall für sichere kosmetische Gesichtsinjektionen nutzen",
+      "url": "https://clarius.com/de/blog/wie-3-kliniker-clarius-hand-ultraschall-fuer-sichere-kosmetische-gesichtsinjektionen-nutzen/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:31:33+00:00",
+      "summary": "Wie 3 Kliniker Clarius Hand-Ultraschall für sichere kosmetische Gesichtsinjektionen nutzen 12. Mai 2021 Der im September 2020 eingeführte Clarius L20 HD ist das weltweit erste tragbare Ultrahochfrequenz-Ultraschallgerät, das für oberflächliche Scans entwickelt wurde. Wir haben drei ästhetische Kliniker gebeten, ihre Erfahrungen mit dem Clarius L20 zu teilen, um sichere kosmetische Eingriffe im Gesicht durchzuführen. Dr. Arthur Swift, MD, C.M., F.R.C.S. (C) Swift Beauty Der plastische Chirurg Dr. Arthur Swift aus Montreal, Quebec, Kanada, ist für seine Pionierarbeit und innovativen Techniken in der ästhetischen Medizin bekannt. Er ist ein weltweit anerkannter Experte für &#8222;Injektionsmittel&#8220; und sitzt im medizinischen Beirat vieler führender Pharmaunternehmen in Kanada, den Vereinigten Staaten und Europa. Er leitet häufig klinische Studien zu innovativen Produkten und hält Vorträge auf den wichtigsten Konferenzen für plastische Chirurgie und Dermatologie rund um den Globus. Dr. Swift war einer der ersten, der das Clarius L20 Hand-Ultraschallsystem für ästhetische Verfahren im September 2020 gekauft hat. Hier erfahren Sie, was er über den Einsatz des Clarius Ultraschalls in seiner Praxis und bei seinen Lehrsymposien zu sagen hat. Ultraschall ist nicht die Welle der Zukunft in der Gesichtsästhetik, sondern der Tsunami der Gegenwart. Ob es um die Kartierung von Gefäßen, die Diagnose früherer Gesichtsfüller oder die Behandlung unerwünschter Ereignisse geht, die Technolog",
+      "kind": "official-update"
+    },
+    {
+      "title": "Cómo 3 clínicos utilizan los ultrasonidos portátiles Clarius para inyecciones faciales cosméticas seguras",
+      "url": "https://clarius.com/es/blog/como-3-clinicos-utilizan-los-ultrasonidos-portatiles-clarius-para-inyecciones-faciales-cosmeticas-seguras/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:31:31+00:00",
+      "summary": "Cómo 3 clínicos utilizan los ultrasonidos portátiles Clarius para inyecciones faciales cosméticas seguras",
+      "kind": "official-update"
+    },
+    {
+      "title": "Comment 3 cliniciens utilisent les ultrasons portables Clarius pour des injections faciales esthétiques en toute sécurité",
+      "url": "https://clarius.com/fr/blog/comment-3-cliniciens-utilisent-les-ultrasons-portables-clarius-pour-des-injections-faciales-esthetiques-en-toute-securite/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:31:29+00:00",
+      "summary": "Comment 3 cliniciens utilisent les ultrasons portables Clarius pour des injections faciales esthétiques en toute sécurité 12 mai 2021 Lancé en septembre 2020, le Clarius L20 HD est le premier échographe portatif à ultra-haute fréquence au monde conçu pour le balayage superficiel. Nous avons demandé à trois cliniciens esthétiques de partager leur expérience de l&rsquo;utilisation du Clarius L20 pour guider des procédures esthétiques faciales sûres. Arthur Swift, MD, C.M., F.R.C.S. (C) Swift Beauty Chirurgien plasticien basé à Montréal, Québec, Canada, le Dr Arthur Swift est connu pour son travail de pionnier et ses techniques innovantes dans le domaine de la médecine esthétique. Il est un expert de renommée mondiale dans le domaine des « injectables » et siège au conseil consultatif médical de nombreuses sociétés pharmaceutiques de premier plan au Canada, aux États-Unis et en Europe. Il dirige souvent des essais cliniques sur des produits innovants et donne des conférences lors des principaux congrès de chirurgie plastique et de dermatologie dans le monde entier. Le Dr Swift a été l&rsquo;un des premiers à acheter le système d&rsquo;échographie portable Clarius L20 pour les procédures esthétiques en septembre 2020. Voici ce qu&rsquo;il dit de l&rsquo;utilisation de l&rsquo;échographe Clarius dans son cabinet et lors de ses symposiums d&rsquo;enseignement . Les ultrasons ne sont pas la vague de l&rsquo;avenir dans le domaine de l&rsquo;esthétique faciale, c&rsquo;est le tsunami",
+      "kind": "official-update"
+    },
+    {
+      "title": "Durchbruch bei der Ultraschall-KI: Clarius ist das erste Gerät, das die Anatomie erkennt und automatisch ein Preset für einen sofortigen Einblick in den Körper auswählt",
+      "url": "https://clarius.com/de/blog/durchbruch-bei-der-ultraschall-ki-clarius-ist-das-erste-geraet-das-die-anatomie-erkennt-und-automatisch-ein-preset-fuer-einen-sofortigen-einblick-in-den-koerper-auswaehlt/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:31:20+00:00",
+      "summary": "Durchbruch bei der Ultraschall-KI: Clarius ist das erste Gerät, das die Anatomie erkennt und automatisch ein Preset für einen sofortigen Einblick in den Körper auswählt 19. Mai 2021 Wir freuen uns, mit der Clarius Ultraschall-App V8.0 das erste Ultraschallsystem ankündigen zu können, das KI (künstliche Intelligenz) und maschinelles Lernen einsetzt, um die von Klinikern gescannte Körperanatomie automatisch zu erkennen. Wir haben Zehntausende von Ultraschallbildern in unserer riesigen Datenbank mit Etiketten versehen, um diesen aufregenden Durchbruch zu erzielen, der Klinikern helfen wird, schneller die benötigten Antworten zu erhalten&#8220;, sagt Kris Dickie, Vizepräsident für Forschung und Entwicklung bei Clarius. &#8222;Dies ist die erste kommerziell verfügbare Anwendung, die es einem Ultraschallsystem ermöglicht, die Anatomie auf einer Makroebene zu erkennen, so dass die KI verschiedene Strukturen im menschlichen Torso erkennen kann.&#8220; Clarius Auto Preset™ AI definiert das Erlebnis der tragbaren Ultraschallbildgebung neu Die neue Funktion Auto Preset™ AI ist jetzt mit den Clarius C3 HD Mehrzweck- und den Clarius PA HD Phased Array-Ultraschallsystemen verfügbar. Diese hochauflösenden Scanner eignen sich ideal für die Notfallmedizin, den Rettungsdienst, die Intensivpflege und die Primärversorgung. Sie ermöglichen es Klinikern jetzt, Bauch, Herz, Lunge, Blase und andere oberflächliche Strukturen ohne zusätzliche Interaktion über die Clarius App auf ihren iOS- oder Androi",
+      "kind": "official-update"
+    },
+    {
+      "title": "Avance de la Inteligencia Artificial en Ecografía: Clarius es el primero en detectar la anatomía y preseleccionar automáticamente una ventana instantánea al cuerpo",
+      "url": "https://clarius.com/es/blog/avance-de-la-inteligencia-artificial-en-ecografia-clarius-es-el-primero-en-detectar-la-anatomia-y-preseleccionar-automaticamente-una-ventana-instantanea-al-cuerpo/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:31:18+00:00",
+      "summary": "Avance de la Inteligencia Artificial en Ecografía: Clarius es el primero en detectar la anatomía y preseleccionar automáticamente una ventana instantánea al cuerpo",
+      "kind": "official-update"
+    },
+    {
+      "title": "Percée de l&#039;IA dans le domaine de l&#039;échographie : Clarius est le premier à détecter l&#039;anatomie et à sélectionner automatiquement un préréglage pour une fenêtre instantanée sur le corps.",
+      "url": "https://clarius.com/fr/blog/percee-de-lia-dans-le-domaine-de-lechographie-clarius-est-le-premier-a-detecter-lanatomie-et-a-selectionner-automatiquement-un-prereglage-pour-une-fenetre-instantanee-sur-le-corps/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:30:33+00:00",
+      "summary": "Percée de l&rsquo;IA dans le domaine de l&rsquo;échographie : Clarius est le premier à détecter l&rsquo;anatomie et à sélectionner automatiquement un préréglage pour une fenêtre instantanée sur le corps. 19 mai 2021 Avec Clarius Ultrasound App V8.0, nous sommes heureux d&rsquo;annoncer le premier système d&rsquo;échographie qui utilise l&rsquo;IA (intelligence artificielle) et l&rsquo;apprentissage automatique pour détecter automatiquement l&rsquo;anatomie du corps scanné par les cliniciens. Nous avons étiqueté des dizaines de milliers d&rsquo;images échographiques au sein de notre vaste base de données pour réaliser cette avancée passionnante, qui aidera les cliniciens à obtenir plus rapidement les réponses dont ils ont besoin », déclare Kris Dickie, vice-président de la recherche et du développement chez Clarius. « Il s&rsquo;agit de la première application commerciale permettant à un système d&rsquo;échographie de reconnaître l&rsquo;anatomie à un niveau macro, ce qui permet à l&rsquo;IA de reconnaître les différentes structures du torse humain. » Clarius Auto Preset™ AI redéfinit l&rsquo;expérience de l&rsquo;imagerie échographique portable. La nouvelle fonction Auto Preset™ AI est désormais disponible avec les systèmes d&rsquo;échographie polyvalents Clarius C3 HD et les systèmes d&rsquo;échographie à réseau phasé Clarius PA HD. Idéalement adaptés à la médecine d&rsquo;urgence, au SAMU, aux soins intensifs et aux soins primaires, ces scanners haute définition permettent ",
+      "kind": "official-update"
+    },
+    {
+      "title": "Sehen Sie, wie Ihre Nadel bei ultraschallgesteuerten Eingriffen mit Clarius Needle Enhance 8.0 aufleuchtet",
+      "url": "https://clarius.com/de/blog/sehen-sie-wie-ihre-nadel-bei-ultraschallgesteuerten-eingriffen-mit-clarius-needle-enhance-8-0-aufleuchtet/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:30:29+00:00",
+      "summary": "Sehen Sie, wie Ihre Nadel bei ultraschallgesteuerten Eingriffen mit Clarius Needle Enhance 8.0 aufleuchtet 20. Mai 2021 Clarius Needle Enhance ist ideal für Ärzte, die zum ersten Mal Ultraschall für die Behandlungsführung verwenden. Die Clarius HD-Scanner liefern hochauflösende Bilder der umliegenden Strukturen, so dass Sie Ihr Injektionsziel klar erkennen können. Needle Enhance ist eine optionale Upgrade-Funktion, die für alle Clarius Linearscanner erhältlich ist. Mit der Veröffentlichung von Clarius Ultrasound App 8.0 ist die Erfahrung für Kliniker besser denn je. Sie sehen jetzt höhere Bildraten von bis zu 30 Bildern pro Sekunde, was eine höhere Empfindlichkeit und eine schärfere Darstellung der Nadeln ermöglicht. Sehen Sie sich das folgende Clarius Classroom Video an, in dem Dr. Oron Frenkel die Funktionsweise von Clarius Needle Enhance demonstriert. Clarius Needle Enhance ist nützlich für jede Art von Prozedurführung, einschließlich Nervenblockaden, muskuloskelettale Behandlungen wie PRP und für ästhetische Verfahren wie kosmetische Filler. Es trägt zur Verbesserung der Patientensicherheit bei und erhöht die Genauigkeit Ihrer Injektionen, indem es benachbarte Strukturen identifiziert und sicherstellt, dass sich die Nadel während des Eingriffs an der richtigen Stelle befindet. Auch ohne echogene Nadel sehen Sie die Nadel entlang des Schafts aufleuchten und können die Fase auf dem Bildschirm deutlich erkennen. Clarius Needle Enhance wurde auf der Grundlage einer firmeneige",
+      "kind": "official-update"
+    },
+    {
+      "title": "Mira cómo se ilumina tu aguja durante los procedimientos guiados por ecografía con Clarius Needle Enhance 8.0",
+      "url": "https://clarius.com/es/blog/mira-como-se-ilumina-tu-aguja-durante-los-procedimientos-guiados-por-ecografia-con-clarius-needle-enhance-8-0/",
+      "source": "Clarius",
+      "date": "2026-03-13T17:30:27+00:00",
+      "summary": "Mira cómo se ilumina tu aguja durante los procedimientos guiados por ecografía con Clarius Needle Enhance 8.0",
+      "kind": "official-update"
     }
   ]
 }
