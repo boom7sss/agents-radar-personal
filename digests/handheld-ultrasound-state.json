@@ -1183,9 +1183,66 @@
     "cornerstonejs/cornerstone3D@v5.26.0": "2026-12-02T14:39:37Z",
     "OHIF/Viewers@v3.14.0-beta.125": "2026-12-03T05:41:51Z",
     "OHIF/Viewers@v3.14.0-beta.124": "2026-12-02T18:18:54Z",
-    "OHIF/Viewers@v3.13.17": "2026-12-02T18:28:13Z"
+    "OHIF/Viewers@v3.13.17": "2026-12-02T18:28:13Z",
+    "cornerstonejs/cornerstone3D@v5.28.0": "2026-12-04T18:12:44Z",
+    "cornerstonejs/cornerstone3D@v5.27.4": "2026-12-03T17:42:39Z",
+    "cornerstonejs/cornerstone3D@v5.27.3": "2026-12-03T16:08:53Z",
+    "OHIF/Viewers@v3.14.0-beta.130": "2026-12-03T21:36:56Z",
+    "OHIF/Viewers@v3.14.0-beta.129": "2026-12-03T18:31:09Z",
+    "OHIF/Viewers@v3.14.0-beta.128": "2026-12-03T18:06:02Z",
+    "OHIF/Viewers@v3.14.0-beta.127": "2026-12-03T15:27:19Z",
+    "OHIF/Viewers@v3.14.0-beta.126": "2026-12-03T15:17:10Z",
+    "OHIF/Viewers@v3.13.18": "2026-12-03T16:28:22Z"
   },
   "pendingItems": [
+    {
+      "title": "Cornerstone3D v5.28.0",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.28.0",
+      "source": "Cornerstone3D",
+      "date": "2026-12-04T18:12:44Z",
+      "summary": "## What's Changed * feat(core): add renderToImageDataCPU to render an image with no canvas by @wayfarer3130 in https://github.com/cornerstonejs/cornerstone3D/pull/3195 **Full Changelog**: https://github.com/cornerstonejs/cornerstone3D/compare/v5.27.4...v5.28.0",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.130",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.130",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T21:36:56Z",
+      "summary": "## What's Changed * fix(fidelity): open the indicator tooltip faster, and give the amount of the reduction by @wayfarer3130 in https://github.com/OHIF/Viewers/pull/6514 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.129...v3.14.0-beta.130",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.129",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.129",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T18:31:09Z",
+      "summary": "## What's Changed * fix(security): update dependencies to fix security vulnerabilities. by @jbocce in https://github.com/OHIF/Viewers/pull/6510 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.128...v3.14.0-beta.129",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.128",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.128",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T18:06:02Z",
+      "summary": "## What's Changed * fix(overlay): show the split rule description of the display set by @wayfarer3130 in https://github.com/OHIF/Viewers/pull/6429 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.127...v3.14.0-beta.128",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.127",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.127",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T15:27:19Z",
+      "summary": "## What's Changed * test(e2e): wait for final viewport data and real segment stats by @wayfarer3130 in https://github.com/OHIF/Viewers/pull/6505 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.126...v3.14.0-beta.127",
+      "kind": "open-source-release"
+    },
+    {
+      "title": "OHIF Viewer v3.14.0-beta.126",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.126",
+      "source": "OHIF Viewer",
+      "date": "2026-12-03T15:17:10Z",
+      "summary": "## What's Changed * fix(3d): disable the OrientationController cube in 3D viewports by default by @mbellehumeur in https://github.com/OHIF/Viewers/pull/6506 **Full Changelog**: https://github.com/OHIF/Viewers/compare/v3.14.0-beta.125...v3.14.0-beta.126",
+      "kind": "open-source-release"
+    },
     {
       "title": "OHIF Viewer v3.14.0-beta.125",
       "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.125",
@@ -1296,38 +1353,6 @@
       "source": "Clarius",
       "date": "2026-03-13T17:31:20+00:00",
       "summary": "Durchbruch bei der Ultraschall-KI: Clarius ist das erste Gerät, das die Anatomie erkennt und automatisch ein Preset für einen sofortigen Einblick in den Körper auswählt 19. Mai 2021 Wir freuen uns, mit der Clarius Ultraschall-App V8.0 das erste Ultraschallsystem ankündigen zu können, das KI (künstliche Intelligenz) und maschinelles Lernen einsetzt, um die von Klinikern gescannte Körperanatomie automatisch zu erkennen. Wir haben Zehntausende von Ultraschallbildern in unserer riesigen Datenbank mit Etiketten versehen, um diesen aufregenden Durchbruch zu erzielen, der Klinikern helfen wird, schneller die benötigten Antworten zu erhalten&#8220;, sagt Kris Dickie, Vizepräsident für Forschung und Entwicklung bei Clarius. &#8222;Dies ist die erste kommerziell verfügbare Anwendung, die es einem Ultraschallsystem ermöglicht, die Anatomie auf einer Makroebene zu erkennen, so dass die KI verschiedene Strukturen im menschlichen Torso erkennen kann.&#8220; Clarius Auto Preset™ AI definiert das Erlebnis der tragbaren Ultraschallbildgebung neu Die neue Funktion Auto Preset™ AI ist jetzt mit den Clarius C3 HD Mehrzweck- und den Clarius PA HD Phased Array-Ultraschallsystemen verfügbar. Diese hochauflösenden Scanner eignen sich ideal für die Notfallmedizin, den Rettungsdienst, die Intensivpflege und die Primärversorgung. Sie ermöglichen es Klinikern jetzt, Bauch, Herz, Lunge, Blase und andere oberflächliche Strukturen ohne zusätzliche Interaktion über die Clarius App auf ihren iOS- oder Androi",
-      "kind": "official-update"
-    },
-    {
-      "title": "Avance de la Inteligencia Artificial en Ecografía: Clarius es el primero en detectar la anatomía y preseleccionar automáticamente una ventana instantánea al cuerpo",
-      "url": "https://clarius.com/es/blog/avance-de-la-inteligencia-artificial-en-ecografia-clarius-es-el-primero-en-detectar-la-anatomia-y-preseleccionar-automaticamente-una-ventana-instantanea-al-cuerpo/",
-      "source": "Clarius",
-      "date": "2026-03-13T17:31:18+00:00",
-      "summary": "Avance de la Inteligencia Artificial en Ecografía: Clarius es el primero en detectar la anatomía y preseleccionar automáticamente una ventana instantánea al cuerpo",
-      "kind": "official-update"
-    },
-    {
-      "title": "Percée de l&#039;IA dans le domaine de l&#039;échographie : Clarius est le premier à détecter l&#039;anatomie et à sélectionner automatiquement un préréglage pour une fenêtre instantanée sur le corps.",
-      "url": "https://clarius.com/fr/blog/percee-de-lia-dans-le-domaine-de-lechographie-clarius-est-le-premier-a-detecter-lanatomie-et-a-selectionner-automatiquement-un-prereglage-pour-une-fenetre-instantanee-sur-le-corps/",
-      "source": "Clarius",
-      "date": "2026-03-13T17:30:33+00:00",
-      "summary": "Percée de l&rsquo;IA dans le domaine de l&rsquo;échographie : Clarius est le premier à détecter l&rsquo;anatomie et à sélectionner automatiquement un préréglage pour une fenêtre instantanée sur le corps. 19 mai 2021 Avec Clarius Ultrasound App V8.0, nous sommes heureux d&rsquo;annoncer le premier système d&rsquo;échographie qui utilise l&rsquo;IA (intelligence artificielle) et l&rsquo;apprentissage automatique pour détecter automatiquement l&rsquo;anatomie du corps scanné par les cliniciens. Nous avons étiqueté des dizaines de milliers d&rsquo;images échographiques au sein de notre vaste base de données pour réaliser cette avancée passionnante, qui aidera les cliniciens à obtenir plus rapidement les réponses dont ils ont besoin », déclare Kris Dickie, vice-président de la recherche et du développement chez Clarius. « Il s&rsquo;agit de la première application commerciale permettant à un système d&rsquo;échographie de reconnaître l&rsquo;anatomie à un niveau macro, ce qui permet à l&rsquo;IA de reconnaître les différentes structures du torse humain. » Clarius Auto Preset™ AI redéfinit l&rsquo;expérience de l&rsquo;imagerie échographique portable. La nouvelle fonction Auto Preset™ AI est désormais disponible avec les systèmes d&rsquo;échographie polyvalents Clarius C3 HD et les systèmes d&rsquo;échographie à réseau phasé Clarius PA HD. Idéalement adaptés à la médecine d&rsquo;urgence, au SAMU, aux soins intensifs et aux soins primaires, ces scanners haute définition permettent ",
-      "kind": "official-update"
-    },
-    {
-      "title": "Sehen Sie, wie Ihre Nadel bei ultraschallgesteuerten Eingriffen mit Clarius Needle Enhance 8.0 aufleuchtet",
-      "url": "https://clarius.com/de/blog/sehen-sie-wie-ihre-nadel-bei-ultraschallgesteuerten-eingriffen-mit-clarius-needle-enhance-8-0-aufleuchtet/",
-      "source": "Clarius",
-      "date": "2026-03-13T17:30:29+00:00",
-      "summary": "Sehen Sie, wie Ihre Nadel bei ultraschallgesteuerten Eingriffen mit Clarius Needle Enhance 8.0 aufleuchtet 20. Mai 2021 Clarius Needle Enhance ist ideal für Ärzte, die zum ersten Mal Ultraschall für die Behandlungsführung verwenden. Die Clarius HD-Scanner liefern hochauflösende Bilder der umliegenden Strukturen, so dass Sie Ihr Injektionsziel klar erkennen können. Needle Enhance ist eine optionale Upgrade-Funktion, die für alle Clarius Linearscanner erhältlich ist. Mit der Veröffentlichung von Clarius Ultrasound App 8.0 ist die Erfahrung für Kliniker besser denn je. Sie sehen jetzt höhere Bildraten von bis zu 30 Bildern pro Sekunde, was eine höhere Empfindlichkeit und eine schärfere Darstellung der Nadeln ermöglicht. Sehen Sie sich das folgende Clarius Classroom Video an, in dem Dr. Oron Frenkel die Funktionsweise von Clarius Needle Enhance demonstriert. Clarius Needle Enhance ist nützlich für jede Art von Prozedurführung, einschließlich Nervenblockaden, muskuloskelettale Behandlungen wie PRP und für ästhetische Verfahren wie kosmetische Filler. Es trägt zur Verbesserung der Patientensicherheit bei und erhöht die Genauigkeit Ihrer Injektionen, indem es benachbarte Strukturen identifiziert und sicherstellt, dass sich die Nadel während des Eingriffs an der richtigen Stelle befindet. Auch ohne echogene Nadel sehen Sie die Nadel entlang des Schafts aufleuchten und können die Fase auf dem Bildschirm deutlich erkennen. Clarius Needle Enhance wurde auf der Grundlage einer firmeneige",
-      "kind": "official-update"
-    },
-    {
-      "title": "Mira cómo se ilumina tu aguja durante los procedimientos guiados por ecografía con Clarius Needle Enhance 8.0",
-      "url": "https://clarius.com/es/blog/mira-como-se-ilumina-tu-aguja-durante-los-procedimientos-guiados-por-ecografia-con-clarius-needle-enhance-8-0/",
-      "source": "Clarius",
-      "date": "2026-03-13T17:30:27+00:00",
-      "summary": "Mira cómo se ilumina tu aguja durante los procedimientos guiados por ecografía con Clarius Needle Enhance 8.0",
       "kind": "official-update"
     }
   ]
