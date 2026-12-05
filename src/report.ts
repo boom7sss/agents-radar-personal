@@ -22,6 +22,11 @@ import { type LlmProvider, createProvider } from "./providers/index.ts";
 
 const provider: LlmProvider = createProvider();
 const responseCache = new LlmResponseCache();
+let fatalProviderError: unknown;
+
+export function assertProviderHealthy(): void {
+  if (fatalProviderError) throw fatalProviderError;
+}
 
 function deepSeekResponseCacheKey(prompt: string, maxTokens: number): string | undefined {
   if (provider.name !== "deepseek") return undefined;
@@ -101,6 +106,9 @@ export async function callLlm(prompt: string, maxTokens = LLM_TOKENS_DEFAULT): P
       if (responseCacheKey) responseCache.set(responseCacheKey, response);
       return response;
     } catch (err) {
+      if ([401, 402, 403].includes((err as { status?: number })?.status ?? 0)) {
+        fatalProviderError = err;
+      }
       if (attempt < MAX_RETRIES && isRetryableLlmError(err)) {
         releaseSlot();
         released = true;

@@ -42,7 +42,14 @@ import {
   type HandheldUltrasoundPicks,
   type ReportHighlights,
 } from "./prompts-data.ts";
-import { callLlm, parseLlmJson, saveFile, autoGenFooter, LLM_TOKENS_TRENDING } from "./report.ts";
+import {
+  assertProviderHealthy,
+  callLlm,
+  parseLlmJson,
+  saveFile,
+  autoGenFooter,
+  LLM_TOKENS_TRENDING,
+} from "./report.ts";
 import { buildCliReportContent, buildOpenclawReportContent } from "./report-builders.ts";
 import {
   saveWebReport,
@@ -554,6 +561,10 @@ async function main(): Promise<void> {
     }
   }
 
+  assertProviderHealthy();
+  if (needsPicksFallback) {
+    throw new Error("Daily news selection did not complete; refusing to publish an empty digest.");
+  }
   const highlightsPath = saveFile(JSON.stringify(highlights, null, 2), dateStr, "highlights.json");
   console.log(`  Saved ${highlightsPath}`);
 
@@ -683,6 +694,9 @@ async function main(): Promise<void> {
   } else if (fs.existsSync(handheldMarkdownPath)) {
     fs.unlinkSync(handheldMarkdownPath);
   }
+
+  assertProviderHealthy();
+  saveFile(JSON.stringify({ date: dateStr, status: "complete" }), dateStr, "generation-status.json");
 
   // 9. Create Chinese GitHub issues for CLI + OpenClaw.
   if (digestRepo) {

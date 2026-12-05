@@ -74,7 +74,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           DATE_CST: ${{ steps.schedule_window.outputs.date }}
         run: |
-          if [ "$EVENT_NAME" = "schedule" ] && [ -f "digests/${DATE_CST}/ai-picks.md" ]; then
+          if [ "$EVENT_NAME" = "schedule" ] && node -e 'const fs=require("fs");try{const d=process.env.DATE_CST;const s=JSON.parse(fs.readFileSync("digests/"+d+"/generation-status.json","utf8"));process.exit(s.status==="complete"&&s.date===d?0:1)}catch{process.exit(1)}'; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "Daily digest for ${DATE_CST} already exists; skipping duplicate scheduled run."
           else
