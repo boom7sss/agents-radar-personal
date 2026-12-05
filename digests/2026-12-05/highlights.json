@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Gemini #22323：子代理中断误报成功",
+      "Codex 发布6个0.176.0-alpha版本，无变更说明",
+      "OpenCode v2.4.5：MCP断连后仍保持可用",
+      "Qwen Code多云provider预设推进",
+      "Claude Code更新50条Issue，全部关闭",
+      "生态共识：失败必须可见、Windows受管环境痛点"
+    ],
+    "ai-agents": [
+      "OpenClaw v2026.12.3：插件安装安全加固",
+      "v2026.12.6-beta.1：按角色共享会话",
+      "#204775更新路径设计讨论达111条评论",
+      "24小时Issue更新493条，PR更新500条",
+      "P0/P1问题集中于升级路径与会话丢失"
+    ],
+    "ai-trending": [
+      "mattpocock/skills单日+1117星，居全榜第一",
+      "Strata单日+787星，主打消费级硬件推理",
+      "chrome-devtools-mcp单日+346星，通过MCP暴露DevTools",
+      "openui单日+969星，生成式UI项目独立登榜",
+      "Infisical单日+513星，覆盖AI Agents密钥治理",
+      "Agent记忆与上下文压缩自成品类"
+    ],
+    "ai-web": [
+      "Anthropic公开预训练loss曲线，回应OpenAI",
+      "Jared Kaplan提议以common limits控制前沿节奏",
+      "Claude Science定位为面向科学家的workbench",
+      "Economics页面汇总AI经济影响研究体系",
+      "OpenAI今日新增0篇"
+    ],
+    "ai-hn": [
+      "OpenAI四维光滑Poincaré猜想预印本221分",
+      "New Scientist：矩阵乘法论文顺带解决更难问题",
+      "Anthropic能力度量文章172分、90评论",
+      "LLM用汇编写C64 3D第一人称游戏124分",
+      "Claude旧越狱仍有效、用户自建推理引擎被封"
+    ],
+    "ai-arxiv": [
+      "本批50篇无超声去噪、重建直接研究",
+      "扩散/世界模型效率优化成当日最集中方向",
+      "Lung Ultrasound分层多实例学习用于患者级诊断",
+      "JEPA预训练缩放律、注意力稀疏化值得关注"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B周点赞21,000，居榜首",
+      "LTX-2.5视频生成14,251赞、下载超300万",
+      "Qwen4-35B-A3B以Apache-2.0发布",
+      "Inkling-2-Mini衍生GGUF与社区微调齐上榜",
+      "Haru-4B主打全双工语音到语音"
+    ],
+    "ai-community": [
+      "Dev.to：Agent重复跑绿色测试，日志抓到5次",
+      "规则全命中但结论错误，成Agent决策反例",
+      "148,502条MCP工具描述总结可路由写法",
+      "Gemma 4 E2B跑4GB GTX 1650 Ti长上下文实测"
+    ]
+  },
+  "en": {}
+}

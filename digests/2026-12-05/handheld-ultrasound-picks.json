@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {
+      "title": "Cornerstone3D 新增无画布 CPU 出图接口，便于离线截图与导出",
+      "context": "Cornerstone3D 是网页端医学影像渲染库，本次新增可在不使用 canvas 的情况下直接在 CPU 生成图像数据。",
+      "relevance": "影响掌超 App 或网页端在冻结回放后的图像导出、报告配图和离线出图流程，可绕开画布渲染环节。",
+      "action": "进入图像导出或报告模块开发时再评估",
+      "category": "工程集成",
+      "source": "Cornerstone3D",
+      "url": "https://github.com/cornerstonejs/cornerstone3D/releases/tag/v5.28.0",
+      "kind": "open-source-release"
+    }
+  ]
+}
