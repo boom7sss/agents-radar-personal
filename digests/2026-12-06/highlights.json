@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Codex连发6个alpha版（0.176.0-alpha.21至26），无变更日志",
+      "Qwen Code发布正式版v0.29.5，并推出Desktop、SDK与nightly",
+      "Claude Code安全策略争议最热单条182评论、149赞",
+      "Gemini CLI推进Agent与Subagent体系，10条PR均OPEN",
+      "跨工具共性痛点为静默失败与权限审批不透明",
+      "OpenCode聚焦插件机制与Windows签名，10条PR活跃"
+    ],
+    "ai-agents": [
+      "OpenClaw 24小时关闭369条Issue，约占74%",
+      "发布extended-stable版本v2026.10.35，含安全与可靠性修复",
+      "仍有229个PR待合并、131条活跃Issue",
+      "P0问题集中在SQLite WAL损坏、会话延续阻塞",
+      "修复Google Live Talk回复结束后会话误关闭问题",
+      "macOS Gateway不再隐式开启登录自启与自动重启"
+    ],
+    "ai-trending": [
+      "Strata单日+1171星，一键在消费级硬件跑大模型",
+      "icm-architect单日+2810星，以文件夹结构作Agent架构",
+      "Chrome DevTools官方MCP服务单日+405星",
+      "caveman帮编码Agent省token，总量125,228星",
+      "omlx面向Apple Silicon推理，支持continuous batching",
+      "上下文压缩与持久记忆类项目密集登榜"
+    ],
+    "ai-web": [
+      "Anthropic完成IPO交割：发行价83美元，实收约916亿美元",
+      "11月19日以代码ANT在纳斯达克开始交易",
+      "Anthropic与OpenAI联合披露密码学数学基础弱点",
+      "双方支持加快向后量子密码迁移，已上报美国政府",
+      "Jared Kaplan公开预训练loss曲线，提出前沿节奏框架",
+      "OpenAI当日官网新增0篇"
+    ],
+    "ai-hn": [
+      "腾讯称开放权重模型解出65道未解数学题，485分登顶",
+      "HN社区质疑该成果的可复现性与独立验证",
+      "批评Anthropic的文章获270条评论，为当日讨论最高",
+      "LLM UI反模式清单368分、173评论，工程共鸣强",
+      "Gemini API支持对话中途更新系统指令",
+      "OpenAI广告收入与增长停滞报道引发商业化质疑"
+    ],
+    "ai-arxiv": [
+      "肺超声层次多示例学习实现患者级诊断",
+      "CoG-Bio强调超声测量点几何一致性",
+      "SonoMeasure发布33,577样本定量超声基准",
+      "ICE用单一输入校正器服务多个冻结模型",
+      "可循环生成效率路线LoopDrive、DDMD-V、Sphere Encoders",
+      "今日无散斑抑制或RF/IQ波束成形主题论文"
+    ],
+    "ai-hf": [
+      "Qwen3.8-27B以21,067点赞领跑，下载430万",
+      "LTX-2.5视频模型14,448点赞，下载315万居生成类首位",
+      "Qwen4-35B-A3B衍生GGUF、FP8、去审查等大量变体",
+      "Amazon Ergo新基座2,466点赞，处发布早期",
+      "Inkling-2-Mini采用inkling2_loop循环架构",
+      "Ternary-Bonsai-2.5三值量化下载破116万"
+    ],
+    "ai-community": [
+      "Agent自称改动成功但分支零提交，评论数最高",
+      "Python set致工具顺序不稳，破坏提示缓存前缀",
+      "AI修数据管道静默丢38%行，CI却变绿",
+      "MCP服务按人权限接入Claude/ChatGPT/Codex",
+      "Claude Sonnet推理更多但幻觉数字未减",
+      "Lobste.rs聚焦推理加速与bfloat16差距"
+    ]
+  },
+  "en": {}
+}
