@@ -1,0 +1,59 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.339 接入 Haiku 5.5 多平台",
+      "Codex 连发10个 rust-v0.176 alpha 版本，无变更说明",
+      "Copilot CLI 发布 1.0.122 正式版与 1.0.123 预发布",
+      "Gemini CLI v0.72.1 补丁修复 MCP 信任与超时",
+      "OpenCode 免费层主贴 445 评论，10+ 核心 PR",
+      "生态共性：六工具出现静默失败，限额计费争议升温"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.4，加固共享会话恢复",
+      "OpenClaw 24小时 Issues/PR 各 500 条，P0/P1 未闭合",
+      "模型权限扩展至聊天之外（说明被截断）",
+      "多个机器人 PR 聚焦安全边界与回退重试"
+    ],
+    "ai-trending": [
+      "Strata 单日 +2847 星，主打消费级硬件推理",
+      "magnitude 分层推理（GPU/RAM/SSD）+1026 星",
+      "basalt 专攻 NVIDIA Blackwell，+622 星",
+      "Chrome 官方 chrome-devtools-mcp +432 星",
+      "openui 生成式 UI 开放标准首登热榜 +1306 星"
+    ],
+    "ai-web": [
+      "Anthropic 发布社会科学编码智能体 RCT 结果",
+      "RCT：处理组未产出更多论文，质量无显著差异",
+      "自愿采用率半年从20%升至40%",
+      "免费期后处理组31%转付费，对照组14%",
+      "发布机构工作论文 No. 2026-03"
+    ],
+    "ai-hn": [
+      "HN 前两名均为 AI 技能价值焦虑的 Ask HN",
+      "Nvidia/OpenAI/Microsoft 发起 open-context 互操作倡议",
+      "Anthropic 一日三负面议题成争议焦点",
+      "Ergo vs Claude 代码评审基准讨论冷淡",
+      "开发者反映 Codex 安全分类误伤调试"
+    ],
+    "ai-arxiv": [
+      "SonoMeasure 构建 33,577 条超声定量测量基准",
+      "CoG-Bio 强调结构测量几何一致性",
+      "ARUS 从 CT 实时渲染心脏 B 模式仿真",
+      "肺超声层次多示例学习处理变长视频片段"
+    ],
+    "ai-hf": [
+      "LTX-2.5 以 14,636 赞居双榜第一",
+      "Qwen4-35B-A3B 衍生变体占榜单三分之一",
+      "Inkling-2-Mini 获 4,590 赞、36.8万下载",
+      "Amazon 发布对话模型 Ergo，2,657 赞",
+      "百度 Unlimited-SVG 获 2,717 赞"
+    ],
+    "ai-community": [
+      "Dev.to 聚焦编码 Agent 沙箱与越权发布事故",
+      "真实案例：命令式措辞绕过 Agent 拒绝逻辑",
+      "240 次发票核验对比 Agent 与单次调用",
+      "RTX PRO 6000 Blackwell 报告 3.03 倍吞吐"
+    ]
+  },
+  "en": {}
+}

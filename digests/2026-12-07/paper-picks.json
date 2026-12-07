@@ -1,0 +1,18 @@
+{
+  "picks": [
+    {
+      "title": "A despeckling method for ultrasound images utilizing content-aware prior and attention-driven techniques.",
+      "venue": "Computers in biology and medicine · 2023",
+      "url": "https://doi.org/10.1016/j.compbiomed.2023.107515",
+      "takeaway": "内容感知先验+注意力去噪网络CAPAD，以保结构损失抑制纹理丢失；论文用超声图像数据评估去散斑与结构保真。",
+      "why": "可借鉴其保结构损失与先验引导嵌入优化模块的对照设计；但属早期工作，需核查是否仅合成噪声及有无无参考质评或医生评分。"
+    },
+    {
+      "title": "Denoising of Medical Ultrasound Images Using Variational Autoencoders Guided by Attention Mechanisms.",
+      "venue": "Critical reviews in biomedical engineering · 2026",
+      "url": "https://doi.org/10.1615/critrevbiomedeng.2026060806",
+      "takeaway": "大核注意力+CVAE生成式去散斑，在六个超声数据集上评估去噪与细节保留。",
+      "why": "可借鉴大核注意力扩大感受野以兼顾散斑抑制与结构；局限为未提供真实噪声建模、无参考指标或临床验证的具体证据。"
+    }
+  ]
+}
