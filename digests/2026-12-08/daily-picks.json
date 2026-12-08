@@ -1,0 +1,51 @@
+{
+  "picks": [
+    {
+      "title": "Lightricks 发布 LTX-2.5 视频生成模型",
+      "why": "单文件支持图生视频、文生视频、视频生视频，今日 HF 双料冠军",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "title": "Chrome DevTools 官方推出 MCP 服务",
+      "why": "编码 Agent 可直接调用浏览器调试能力，官方背书加速 MCP 生态",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "title": "OpenClaw 发布 v2026.12.5 及两个 beta",
+      "why": "围绕会话可靠性与崩溃恢复，正式版实现证书续期不断连",
+      "source": "OpenClaw 生态日报",
+      "url": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "Nvidia、OpenAI、微软等组建开放上下文联盟",
+      "why": "多家媒体同步报道，指向 Agent 互操作性的标准化推进",
+      "source": "Hacker News AI 社区动态日报"
+    },
+    {
+      "title": "强度校正预处理引入肿瘤图像隐性空间混杂",
+      "why": "为超声与 MRI 预处理管线设计提供可直接采纳的约束",
+      "source": "ArXiv AI 研究日报",
+      "url": "http://arxiv.org/abs/2612.10047v1"
+    },
+    {
+      "title": "headroom 压缩工具输出与 RAG 块",
+      "why": "JSON 场景减少 60–95% token，直击上下文成本痛点",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/headroomlabs-ai/headroom"
+    },
+    {
+      "title": "MCP 工具投毒下 prompt 不能充当防火墙",
+      "why": "Agent 安全的关键提醒，指向权限与工具校验的设计缺口",
+      "source": "技术社区 AI 动态日报",
+      "url": "https://dev.to/miguelbc7/tool-poisoning-y-rug-pulls-en-mcp-por-que-un-prompt-nunca-sera-un-firewall-e9p"
+    },
+    {
+      "title": "Ternary-Bonsai 2-bit 量化 GGUF 下载破百万",
+      "why": "超低比特量化正走向实用，降低本地部署门槛",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    }
+  ]
+}

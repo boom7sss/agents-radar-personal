@@ -1,0 +1,58 @@
+{
+  "zh": {
+    "ai-cli": [
+      "生态重心转向沙箱隔离、权限与会话一致性",
+      "Claude Code 发布 v2.1.339，支持 Haiku 5.5 与跨账号会话提示",
+      "OpenAI Codex 连发 7 个 Rust alpha 预发布",
+      "Gemini CLI 发布 v0.73.0-nightly，仅镜像标签变更",
+      "OpenCode 发布 v2.4.6，新增音视频读取",
+      "Qwen Code 多产物发布 v0.29.6 + SDK v0.1.47"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.5 正式版和两个 beta",
+      "Gateway 证书续期不断连，已过期仍用最后可用证书",
+      "beta 版重启后保持聊天连续，保留子代理结果",
+      "会话更可靠：云会话保留首个排队 turn",
+      "24 小时内 Issues 与 PR 各更新 500 条，迭代强度高",
+      "P0/P1 积压：SQLite WAL 损坏、内存占用与升级阻断仍待解决"
+    ],
+    "ai-trending": [
+      "Chrome 官方推出 chrome-devtools-mcp，编码 Agent 可直接调试浏览器",
+      "openui 新增 1306 star，生成式 UI 开放标准受关注",
+      "magnitude 新增 1026 star，用 GPU、RAM、SSD 分层运行模型",
+      "caveman 压缩 Agent 工具输出，减少 token 消耗",
+      "headroom 在到达 LLM 前压缩工具输出，JSON 场景省 60–95% token",
+      "icm-architect 新增 1293 star，居今日增星第一"
+    ],
+    "ai-hn": [
+      "Ergo 与 Claude 代码审查基准对比，是少数带实测的 AI 内容",
+      "Frostbyte 是今日 AI 类最高分条目，围绕 Claude Code 做项目管理",
+      "Nvidia、OpenAI、微软等组建开放上下文联盟",
+      "编码 Agent 自记录问题失败，harness 工程实践引讨论",
+      "Nature 报道 AI 攻克 Poincaré 猜想，HN 上零评论"
+    ],
+    "ai-arxiv": [
+      "本期缺少散斑抑制、波束形成与无参考超声质量评价论文",
+      "多视角模型用于颈动脉斑块风险的超声分层研究",
+      "ProstCam 用弱概念监督在微超声中检测前列腺癌",
+      "强度校正预处理会引入肿瘤图像的隐性空间混杂",
+      "PGR-CEUS 以相位锚定推理做造影超声视频诊断",
+      "研究揭示蒸馏会导入教师模型的错误，选择会固化学生错误"
+    ],
+    "ai-hf": [
+      "Lightricks LTX-2.5 获 14661 赞、316 万下载，登顶",
+      "Qwen4-35B-A3B 获 6657 赞，Apache-2.0 授权的 MoE 模型",
+      "Inkling-2-Mini 循环架构多模态模型获 4065 赞",
+      "Ternary-Bonsai 2-bit 量化 GGUF 下载量破百万",
+      "MiniCPM5-15B-A2.5B 采用 MoE，仅激活 2.5B"
+    ],
+    "ai-community": [
+      "Dev.to 热议 LLM 输出使解析器崩溃的 6 类失败模式",
+      "装饰器顺序会改变 LLM 计费，缓存命中可能被计费",
+      "如何对非确定性聊天机器人输出做回归测试",
+      "MCP 工具投毒与拉地毯式攻击，system prompt 不是防火墙",
+      "AGENTS.md 合规性与 Agent 技能可移植性等标准化话题浮现"
+    ]
+  },
+  "en": {}
+}
