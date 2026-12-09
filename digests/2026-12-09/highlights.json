@@ -1,0 +1,63 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.340，主打企业管控与安全治理",
+      "OpenAI Codex 发布 rust-v0.175.0 稳定版及 6 个预发布",
+      "Gemini CLI 发布 v0.73.0 与 v0.74.0-preview.0",
+      "Copilot CLI 迭代 5 个版本，涉及 MCP OAuth 与语音听写",
+      "OpenCode 发布 v2.5.0，扩充 Rust 客户端与 Provider",
+      "CLI 生态焦点转向稳定性、认证与企业治理"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.6，累计 3422 个 PR",
+      "OpenClaw 过去 24 小时有 500 条 Issue、500 条 PR 更新",
+      "3 个 P0 升级阻塞 Issue 仍未关闭，升级链路风险高",
+      "PR 修复 Linux 桌面 NVIDIA 崩溃与 WebKit 崩溃恢复",
+      "Doctor 接受 accessGroup 白名单并报告 DM 冲突"
+    ],
+    "ai-trending": [
+      "magnitude 今日增加 1585 个 star，登顶 Trending",
+      "hindsight 今日增加 1563 个 star，切入 Agent 记忆赛道",
+      "context-mode 宣称上下文字节数减少 99%",
+      "headroom 让编码 agent 减少 20% token",
+      "Chrome DevTools 官方推出 chrome-devtools-mcp",
+      "caveman 与 headroom 同属压缩 token 方向"
+    ],
+    "ai-web": [
+      "Anthropic 称 Claude 参与发现新矮行星候选体",
+      "该候选体由 MIT 团队与博士生并行独立发现",
+      "候选体出现在 2014 年档案影像中",
+      "OpenAI 新增两条内容仅有标题、无正文",
+      "Anthropic 科学类研究密度持续上升"
+    ],
+    "ai-hn": [
+      "限制 LLM 用于密码学研究的帖子获 363 分、145 条评论",
+      "Anthropic 支付 11 亿英镑和解案首笔款项，获 154 分",
+      "英国 AISI 称 Kimi K3.1 Pro 网络安全评测接近 Claude",
+      "Show HN Minimail 提供 AI agent 邮件客户端",
+      "今日 HN 讨论由治理与舆论争议主导"
+    ],
+    "ai-arxiv": [
+      "多模态大模型光声图像质量评分可媲美人评者",
+      "超声颈动脉斑块风险分层获多中心回顾与前瞻证据",
+      "任意波形复合用于 4D 经颅功能超声成像",
+      "可微极坐标直方图前端支持超轻量医学影像分类",
+      "今日热点偏评价与稳健性，而非新架构"
+    ],
+    "ai-hf": [
+      "LTX-2.5 周点赞 14843、下载 315 万，位居双料第一",
+      "Qwen4-35B-A3B 衍生变体占据榜单十余席",
+      "google 推出 cellgemma-e4b 与 medgemma-2",
+      "MiniCPM5-15B-A2.5B 为 15B 总量、2.5B 激活 MoE",
+      "无审查变体与 GGUF 量化形成分发链条"
+    ],
+    "ai-community": [
+      "Dev.to 热议 AI 编码不可触碰的边界（62 条评论）",
+      "有团队把 MCP 工具从 166 个精简到 34 个，降低错误率",
+      "警示：Agent 检查未执行却显示通过",
+      "用规则约束开发 Agent 不跑测试，并采用 BLOCKED 收尾",
+      "EmbeddingGemma 2 在 Intel Xe 核显上实测"
+    ]
+  },
+  "en": {}
+}

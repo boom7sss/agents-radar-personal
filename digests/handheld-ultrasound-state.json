@@ -1387,7 +1387,9 @@
     "OHIF/Viewers@v3.14.0-beta.128": "2026-12-03T18:06:02Z",
     "OHIF/Viewers@v3.14.0-beta.127": "2026-12-03T15:27:19Z",
     "OHIF/Viewers@v3.14.0-beta.126": "2026-12-03T15:17:10Z",
-    "OHIF/Viewers@v3.13.18": "2026-12-03T16:28:22Z"
+    "OHIF/Viewers@v3.13.18": "2026-12-03T16:28:22Z",
+    "cornerstonejs/cornerstone3D@v5.28.1": "2026-12-08T16:05:27Z",
+    "OHIF/Viewers@v3.14.0-beta.131": "2026-12-08T16:10:28Z"
   },
   "pendingItems": []
 }
