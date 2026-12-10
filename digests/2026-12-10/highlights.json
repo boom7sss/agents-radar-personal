@@ -1,0 +1,67 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.341 新增 customHeadersHelper 支持自定义网关头",
+      "OpenAI Codex 连发 6 个 0.177.0-alpha 预发布，均无变更说明",
+      "Gemini CLI v0.75.0-nightly 仅版本 bump，P1 可靠性问题长期未闭环",
+      "Copilot CLI 发 3 个版本，含语音听写与 sessions list，24h 零 PR",
+      "OpenCode 推 Rust 新终端客户端预览，新增 2 个 provider",
+      "Qwen Code daemon 性能治理，CI 僵尸 Issue 达 633 评论"
+    ],
+    "ai-agents": [
+      "OpenClaw 发 v2026.12.9-beta.2，支持启动失败自动回滚",
+      "OpenClaw v2026.12.7 含 209 commit、178 PR、50 位贡献者",
+      "待合并 PR 336 为已合并 164 的两倍，审查合并成瓶颈",
+      "多条 P0/P1 崩溃卡死 Issue 仍 OPEN，稳定性为最大拖累",
+      "修复合多条路径导致的 Telegram 重复消息（P1）",
+      "修复 2026.10.1 Windows 启动回归，ready 耗时改善"
+    ],
+    "ai-trending": [
+      "magnitude 单日 +1750 stars，分层放置模型让消费级硬件跑大模型",
+      "hindsight 单日 +2236 stars，聚焦 Agent 跨会话记忆",
+      "context-mode +438 stars，沙箱加 SQLite FTS5 宣称降上下文 99%",
+      "MiniMax 官方发布 minimax-code 编码工具",
+      "headroom 宣称编码 agent 省 20% token，支持 MCP server",
+      "ECC 以 32 万 stars 居今日 AI 项目总量第一"
+    ],
+    "ai-web": [
+      "Anthropic 发布工作论文 2026-02：AI 经济三档情景推演",
+      "极端情景：2030 年 AI 承担近半认知工作，GDP 增速达 15%",
+      "工作论文 2026-01 综述 56 项再培训 RCT，人均成本约 1.3 万美元",
+      "新论文研究多智能体治理的政治经济学与集体失灵",
+      "Claude 在望远镜归档数据中发现矮行星候选体",
+      "OpenAI 今日仅 2 条元数据，无正文，信号极弱"
+    ],
+    "ai-hn": [
+      "Anthropic 推出 Explore，Claude artifacts 应用商店，151 分",
+      "Anthropic 陷 LibGen 盗版诉讼，被指下载 500 万本书",
+      "Anthropic 试图阻止 Claude 被用于破解安全系统",
+      "xAI 数据中心氮氧化物排放被曝超限 19 倍",
+      "Elm 博客 Proofs for Free 获 232 分、73 评论",
+      "用 Claude 花 7 美元修好六台 Google WiFi，获 98 分"
+    ],
+    "ai-arxiv": [
+      "三维高灵敏超声微血管成像以 CE-MRI 为参考评估滑膜炎",
+      "研究指乳腺超声分割跨设备静默失败，精度与可靠性可分离",
+      "无造影剂相位分辨心肌微血管成像针对搏动心脏难点",
+      "LLM 投稿转向可信、可审计、可归因，而非能力提升",
+      "今日无散斑抑制或超声专用无参考质量指标论文"
+    ],
+    "ai-hf": [
+      "LTX-2.5 视频生成以 15,041 周点赞大幅领跑榜首",
+      "Qwen4-35B-A3B 衍生版本占榜近三分之一",
+      "unsloth GGUF 版本下载量达 2,200 万，本地部署旺盛",
+      "google 连发 medgemma-2 与 cellgemma 垂直模型",
+      "Amazon-FMR/Ergo 对话模型以 2,914 点赞进前六",
+      "MiniCPM5-15B-A2.5B 主打小体积高效 MoE"
+    ],
+    "ai-community": [
+      "NFC 与 NFD 差异致 3 倍 LLM token 账单，讨论热烈",
+      "前置校验加小决策模型，将不可逆操作错误降至零",
+      "Dev.to 提出从开关式权限转向带额度授权模型",
+      "后量子 JWT 实测：ES256 与 ML-DSA 在多环境崩溃点",
+      "AI 生成测试时代测试数量与可信度关系引热议"
+    ]
+  },
+  "en": {}
+}
