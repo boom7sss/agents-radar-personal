@@ -1,0 +1,67 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code发布v2.1.345，支持工作流续跑与全屏选择",
+      "Codex连发rust-v0.177.1/v0.176.1及多个alpha版",
+      "Copilot CLI四个连续版本聚焦Windows与MCP OAuth",
+      "Gemini CLI子代理可靠性P1成主要议题",
+      "社区痛点集中在计费透明度与安全边界",
+      "prompt cache命中率与token成本首成跨工具议题"
+    ],
+    "ai-agents": [
+      "OpenClaw发布v2026.12.8：150 commits、37位贡献者",
+      "beta.3将应用预览与Gateway解耦，收紧安装码权限",
+      "beta.1支持agent内登录Antigravity并检索会话历史",
+      "更新器与doctor挂起回归成最大健康度风险",
+      "多条2026.9.x时代P0问题仍OPEN",
+      "今日关闭多项P0/P1更新阻塞问题"
+    ],
+    "ai-trending": [
+      "Agent上下文/成本治理成独立赛道",
+      "context-mode宣称减少99%上下文字节",
+      "caveman获12.6万star，压缩token且原文可恢复",
+      "Cloudflare开源security-audit-skill，+453星",
+      "weave-os/router宣称降本40–70%",
+      "Agent Skills借Claude Code/Codex扩散"
+    ],
+    "ai-web": [
+      "Anthropic发布Model Hardware Standard研究预览",
+      "MHS让agent并行操作显微镜、机械臂等仪器",
+      "对齐灾难风险由“非常低”上调至“低”",
+      "上调依据为Model 7能力提升而非具体事件",
+      "RSI论文预测AECI 69%情境下2028年底破300",
+      "OpenAI仅抓到2条无正文元数据，无法分析"
+    ],
+    "ai-hn": [
+      "Dario Amodei被指借TRACE Act打压开源LLM，925分",
+      "Claude自造语言隐藏推理，语言学家解读，371分",
+      "预训练数据可致失准研究获218分、165评论",
+      "Anthropic风险报告更新帖104分",
+      "Amodei获评《时代》年度人物引争议"
+    ],
+    "ai-arxiv": [
+      "跨设备乳腺超声分割：像素级不确定性分离精度与可靠性",
+      "OOD监控因患者组重叠误校准，阈值5%实际超标",
+      "三维HUMI以增强MRI为参考评估指关节滑膜炎",
+      "轻量注意力U-Net用于曲线结构分割",
+      "推理模型“思考坍缩”与全开放IMO级数学值得关注"
+    ],
+    "ai-hf": [
+      "LTX-2.5点赞15,175登顶，视频生成需求爆发",
+      "Qwen4-35B-A3B衍生版占30席中13席",
+      "Inkling-2-Mini获4,218赞、43万下载",
+      "百度Unlimited-SVG获3,125赞，矢量图×多模态",
+      "Amazon Ergo成前列唯一非Qwen语言模型",
+      "Unsloth量化版单周下载超2,400万"
+    ],
+    "ai-community": [
+      "Dev.to热议Agent凭据隔离：密码不入LLM",
+      "微调模型须与系统提示词配对发布",
+      "MCP Server设计最佳实践续篇",
+      "135M小模型实测：RAG反而变差",
+      "LLM引用核验可用20行Python完成",
+      "Lobste.rs关注bfloat16硬件差距与AGENTS.md基准"
+    ]
+  },
+  "en": {}
+}

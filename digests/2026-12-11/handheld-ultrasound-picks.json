@@ -1,0 +1,14 @@
+{
+  "picks": [
+    {
+      "title": "OHIF 医学影像查看器修复叠加层 DICOM 读取",
+      "context": "OHIF 是开源的浏览器端 DICOM 影像查看器，本次修复其按关键字读取叠加层平面数据的问题。",
+      "relevance": "掌超若自建 PACS 网页查看或测量回放界面，叠加层（标注、图形）错位或丢失会直接影响核对，此修复值得跟进。",
+      "action": "进入 DICOM 查看模块开发时评估升级到含此修复的版本。",
+      "category": "工程集成",
+      "source": "OHIF Viewer",
+      "url": "https://github.com/OHIF/Viewers/releases/tag/v3.14.0-beta.135",
+      "kind": "open-source-release"
+    }
+  ]
+}

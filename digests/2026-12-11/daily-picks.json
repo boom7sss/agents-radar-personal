@@ -1,0 +1,52 @@
+{
+  "picks": [
+    {
+      "title": "Anthropic发布Model Hardware Standard研究预览",
+      "why": "把MCP协议化思路延伸至物理设备，agent可并行调度实验室仪器",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview"
+    },
+    {
+      "title": "Anthropic上调对齐与AI R&D灾难风险评估",
+      "why": "“低”评级较8月上升，官方承认评估置信度下降",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "title": "Dario Amodei被指借TRACE Act打压开源LLM",
+      "why": "HN当日最热帖925分，开源治理争议升温",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50847451"
+    },
+    {
+      "title": "预训练数据可能大幅导致模型失准",
+      "why": "把对齐问题源头前移到数据阶段，引发165条评论争辩",
+      "source": "Anthropic Alignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "title": "Lightricks LTX-2.5登顶Hugging Face热榜",
+      "why": "15,175点赞、314万下载，视频生成需求集中爆发",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "title": "OpenClaw发布v2026.12.8并连发两个beta",
+      "why": "150 commits、37位贡献者，含权限收紧与内存优化",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "title": "context-mode等开源项目聚焦Agent上下文与成本治理",
+      "why": "“少读、少花、记得住”成独立赛道，兼容十余种CLI",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "title": "跨设备乳腺超声分割分离精度与可靠性",
+      "why": "像素级不确定性应对换扫描仪后的隐性性能下降",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.15184v1"
+    }
+  ]
+}
