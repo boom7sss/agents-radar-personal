@@ -1,0 +1,52 @@
+{
+  "picks": [
+    {
+      "title": "OpenAI发布GPT-6.3 Astra",
+      "why": "当日社区焦点，HN 1576分；智能接近榜首而成本约1/4，将影响模型选型",
+      "source": "Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "GPT-6.3 Astra第三方基准：落后榜首1分、成本约1/4",
+      "why": "性价比叙事成为讨论核心，也引发对基准方法代表性的质疑",
+      "source": "Hacker News",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "title": "OpenClaw v2026.12.10支持ChatGPT订阅使用GPT-6.3 Astra",
+      "why": "修复订阅用户Codex版本过旧报错，Astra接入生态首个落地版本",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "title": "context-mode登顶GitHub Trending，单日+1,273",
+      "why": "上下文瘦身与token经济学成Agent工具链主战场，竞品密集",
+      "source": "GitHub Trending",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "title": "Qwen4-35B-A3B领跑Hugging Face热门榜",
+      "why": "衍生量化、FP8变体超12个，反映开源权重生态扩散格局",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "Lightricks发布LTX-2.5视频生成模型",
+      "why": "周点赞15,307居非Qwen模型首位，视频生成持续升温",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "title": "Claude自主中止疑似盗版DRM移除任务",
+      "why": "HN 476分，折射用户对模型安全边界与过度代理性的复杂观感",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "title": "进化策略规模化用于LLM微调",
+      "why": "在RL主导微调下提出替代路线，引发可扩展性与适用边界讨论",
+      "source": "ArXiv",
+      "url": "https://arxiv.org/abs/2509.24372"
+    }
+  ]
+}

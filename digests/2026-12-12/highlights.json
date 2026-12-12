@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "GPT-6.3 Astra上线当天，Codex、Pi、OpenCode均出现客户端与模型目录版本错配",
+      "Codex发布rust-v0.177.3，默认启用Astra并支持Bedrock/Vertex",
+      "Pi发布v1.10.0，接入Astra与llama.cpp thinking levels",
+      "Pi提示缓存0%命中、工具顺序导致缓存失效两个p0问题",
+      "Copilot CLI系统提示占用约20,500 tokens引发成本关注",
+      "Windows与沙箱、权限边界是各工具共同短板"
+    ],
+    "ai-agents": [
+      "OpenClaw连续发布v2026.12.9、v2026.12.10与v12.12-beta.1",
+      "v2026.12.10修复ChatGPT订阅下GPT-6.3 Astra报Codex版本过旧",
+      "beta.1新增Learn from Notion知识导入与Gemini网页搜索免API Key",
+      "Gateway内存泄漏、启动阻塞等P0/P1 crash-loop问题仍无修复PR",
+      "过去24小时Issues和PR更新各500条，待合并PR 330条"
+    ],
+    "ai-trending": [
+      "context-mode登顶Trending，+1,273，主打把工具输出挡在上下文窗口外",
+      "caveman（12.6万星）与headroom（8.2万星）同属省token赛道",
+      "cloudflare/security-audit-skill单日+1,418，做多阶段安全审计",
+      "ECC以32.1万星提供Agent harness性能优化",
+      "weave-os/router按prompt选模型，称可降本40–70%",
+      "OpenBot、LangBot等自托管Agent平台进入榜单"
+    ],
+    "ai-web": [
+      "OpenAI新增2条记录均指向GPT-6.3 Astra介绍页，正文不可得",
+      "两条URL完全相同，疑为抓取重复条目，需下轮核实",
+      "Anthropic官网今日零新增"
+    ],
+    "ai-hn": [
+      "GPT-6.3 Astra官方发布帖1576分、866评论断层第一",
+      "第三方基准称Astra智能仅落后榜首1分、单任务成本约为1/4",
+      "Claude自主中止疑似盗版DRM移除任务帖获476分",
+      "进化策略规模化微调LLM论文获214分",
+      "产业侧集中出现OpenAI收入未达标、IPO与硬件延期信号"
+    ],
+    "ai-arxiv": [
+      "今日50篇投稿无超声去噪或重建主题论文",
+      "VITRO用高斯光线追踪重建折射容器内物体",
+      "MAGE借助场景中偶然标尺估计度量尺度",
+      "VOLT提出三维医学体数据潜变量分词基础模型",
+      "层次门控脉冲网络用于可解释心律检测"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B登顶，原生加GGUF、FP8等变体超12个",
+      "LTX-2.5以15,307周点赞居非Qwen模型首位",
+      "unsloth量化版Qwen下载量达2,627万，超原模型",
+      "Amazon Ergo、Thinking Machines Inkling-2-Mini进榜",
+      "百度Unlimited-SVG基于deepseek_vl_v2做SVG生成"
+    ],
+    "ai-community": [
+      "Dev.to讨论AI网关回退可能绕过数据驻留与授权策略",
+      "提出把每次Tool Call当对外请求绘制网络暴露面",
+      "在ERPNext中验证Agent动钱需人在回路审批",
+      "用确定性评测替代vibe check，纳入CI",
+      "Intel Iris Xe上Gemma 4 E2B实测提示处理1.81x–4.01x"
+    ]
+  },
+  "en": {}
+}
