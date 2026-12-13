@@ -1,0 +1,61 @@
+{
+  "zh": {
+    "ai-cli": [
+      "仅 Codex、Gemini CLI、Copilot CLI 今日有新版本发布",
+      "Claude Code #69044 讨论达 217 评论，PR 静默",
+      "代理静默失败/卡死成五款工具共性痛点",
+      "Copilot CLI v1.0.126-3 引入 GPT-6.3 Astra",
+      "成本与配额透明度成跨工具核心议题",
+      "Pi 集中关闭 TUI 性能类 PR"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.12-beta.2，集成 GPT-6.3 Astra 与 Codex 运行时",
+      "过去24小时 PR 合并关闭 363 条，约为待合并 2.6 倍",
+      "Issues 更新 500 条，稳定性问题仍是讨论核心",
+      "vincentkoc 推进源码注释清理，UI 分片 9-12/13 已关闭",
+      "#221209 修复清理遗留空分支导致的 lint 失败",
+      "多个 P0/P1 老问题今日关闭，健康度持续收敛"
+    ],
+    "ai-trending": [
+      "context-mode 今日 +1067 星，宣称省 99% 上下文字节",
+      "context-mode、caveman、headroom 同攻上下文压缩赛道",
+      "cloudflare/security-audit-skill 今日 +835 星，安全审计技能化",
+      "ponytail 今日 +1323 星，约束 agent 少写代码",
+      "llmfit 今日 +193 星，按本机硬件筛可跑模型",
+      "ollama 190,058 星，持续跟进主流开源权重"
+    ],
+    "ai-hn": [
+      "OpenAI abc 猜想预印本 580 分 537 评论，居今日榜首",
+      "同批 Schanuel 猜想预印本 120 分 79 评论",
+      "odd zeta 值代数独立性预印本 66 分 23 评论",
+      "OpenAI 收入放缓报道与 Anthropic 降价纳指成另一主线",
+      "Fred Hutch 研究者指控 GPT Astra 混用合成数据，仅 6 分",
+      "Show HN Kennelbench 比较各语言 CRUD 的 token 效率"
+    ],
+    "ai-arxiv": [
+      "乳腺超声分割换机时自信给出错误边界，不确定性可暴露失败",
+      "强度校正遇肿瘤成隐藏空间混淆源，涉及 MRI 与超声",
+      "无造影剂相位分辨心肌微血管成像在跳动心脏实现",
+      "可微极坐标直方图前端实现超轻量医学图像分类",
+      "轻量耦合注意力 U-Net 针对噪声下细长曲线结构分割",
+      "综述指出今日缺散斑抑制/无参考质量评价直接论文"
+    ],
+    "ai-hf": [
+      "LTX-2.5 以 15,405 周点赞领跑，视频生成最热",
+      "Qwen4-35B-A3B 9,089 点赞居基座第一，衍生量化近三分之一",
+      "unsloth 版 Qwen4 GGUF 下载 2,846 万，全榜最高",
+      "Inkling-2-Mini 4,329 点赞居全榜第三",
+      "Ideogram-4.6 双版本、Cohere 转写双版本上榜",
+      "facebook 脑解码与 3D 重建模型显示科学专用模型活跃"
+    ],
+    "ai-community": [
+      "密码学研究者联署声明获 Lobste.rs 最高 47 分",
+      "Claude Code auto mode 越界读取与 .claudeignore 失效复盘",
+      "MCP 参考服务器修 32 个公告，扫描器仍报零",
+      "QA Agent 三态判定取代 Sonnet reviewer，评论居首",
+      "Agent 崩溃后状态是否正确恢复引 19 分钟长文讨论",
+      "NeurIPS 2026 十篇论文盘点 👍26"
+    ]
+  },
+  "en": {}
+}

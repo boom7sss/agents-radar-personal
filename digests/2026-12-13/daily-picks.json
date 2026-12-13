@@ -1,0 +1,57 @@
+{
+  "picks": [
+    {
+      "title": "OpenAI 发布 abc 猜想证明预印本",
+      "why": "当日 HN 最高分 580、537 评论，AI 攻克前沿数学引发围观与质疑",
+      "source": "Hacker News",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "title": "OpenClaw 发布 v2026.12.12-beta.2，集成 GPT-6.3 Astra",
+      "why": "内置 Codex 运行时与持久推理，是当日唯一实质功能版本发布",
+      "source": "OpenClaw 生态日报",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "title": "Lightricks 发布 LTX-2.5 视频生成模型",
+      "why": "周点赞 15,405 居 HF 榜首，视频生成成今日最热赛道",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "title": "Qwen4-35B-A3B 登顶基座模型并催生量化生态",
+      "why": "9,089 点赞，unsloth 版下载 2,846 万，衍生版本占榜近三分之一",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "context-mode 登榜：把工具输出移出上下文窗口",
+      "why": "单日 +1067 星，与 caveman、headroom 共推 agent 上下文经济",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "title": "Cloudflare 开源 security-audit-skill",
+      "why": "+835 星，把安全审计封装为可验证的 coding agent 技能",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "title": "无造影剂相位分辨心肌微血管成像",
+      "why": "在跳动心脏中直接可视化微血流，属采集/重建端突破",
+      "source": "ArXiv AI 研究日报",
+      "url": "http://arxiv.org/abs/2612.13973v1"
+    },
+    {
+      "title": "密码学研究者联署限制 LLM 使用的声明",
+      "why": "获 Lobste.rs 最高 47 分，学界对 AI 与密码学交叉高度关注",
+      "source": "技术社区 AI 动态日报"
+    },
+    {
+      "title": "MCP 参考服务器修 32 个公告但扫描器仍报零",
+      "why": "暴露依赖扫描数据库的供应链盲区，实操风险明确",
+      "source": "技术社区 AI 动态日报",
+      "url": "https://dev.to/dhrubojyoti/your-scanner-says-zero-the-release-notes-say-32-4pf3"
+    }
+  ]
+}
