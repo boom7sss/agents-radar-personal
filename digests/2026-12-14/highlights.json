@@ -1,0 +1,52 @@
+{
+  "zh": {
+    "ai-cli": [
+      "跨工具共性缺陷：规则/配置在旁路执行路径被静默忽略",
+      "配额与成本透明度成第二热点，Codex/OpenCode/Pi 热议",
+      "Gemini CLI 发布 v0.75.0-nightly，4 个 ACP 会话修复 PR 成组",
+      "Qwen Code 发布 v0.30.0、SDK v0.1.52 与 desktop，Web Shell 迭代最密",
+      "Copilot CLI 发布 v1.0.126-4，Browser Use 升级",
+      "Claude Code 与 Copilot CLI 今日 PR 完全静默"
+    ],
+    "ai-agents": [
+      "OpenClaw 24h Issues/PR 各 500 条更新，发布 3 个版本",
+      "正式版 2026.12.11：群组工具与媒体权限改为跟随本轮请求者",
+      "beta.3 增强 Persistent reasoning，GPT-6.3 Astra 会话保持响应",
+      "v2026.11.33 为 gateway-only extended-stable（等价 LTS）",
+      "新报缺陷集中于 Windows 安装/更新链路与 Gateway 主线程阻塞"
+    ],
+    "ai-trending": [
+      "HeyGen 开源 hyperframes 以 +2731 登顶今日现象级项目",
+      "context-mode、caveman、headroom 合计约 +2750 stars，聚焦上下文治理",
+      "OpenAI 官方 openai/skills 目录发布，Skills 成独立资产",
+      "shannon 将 AI 渗透测试做成可执行 exploit 流水线"
+    ],
+    "ai-hn": [
+      "DeepSeek-V4.1-Flash-1214 权重发布，54 分为今日 AI 最高分",
+      "Ask HN 复杂系统构建提问获 82 评论，AI 侧讨论最密集",
+      "Anthropic 论文“2029 年 AI 爆发”极端情景引发质疑情绪",
+      "Discovery：OpenAI 数学仓库中未公布的 Theorem G"
+    ],
+    "ai-arxiv": [
+      "今日无超声去噪/重建/质量评价专门论文",
+      "Decoding JEPAs in Ultrasound Imaging 为唯一直接超声论文",
+      "视觉-语言模型“视觉接地失效”成泛 AI 最强信号",
+      "CT 报告基准缺位置与尺寸评价，警示超声指标体系设计"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 衍生生态占 30 个热门模型近三分之一",
+      "LTX-2.5 以 15,536 周点赞居全榜点赞第一",
+      "image-text-to-text 任务覆盖近半数热门模型",
+      "GSQ+RCO 混合精度与 imatrix 等新量化方案进入榜单",
+      "DeepSeek-V4.1-Flash-1214 以 0 下载空降榜单"
+    ],
+    "ai-community": [
+      "LLM eval 小样本 bootstrap 区间可能半数失效",
+      "113 个变异体反测 AI 生成测试，测试通过不等于有效",
+      "多代理并行真正瓶颈在 worktree、工单与评审通道",
+      "加载 20 个 Skills 反令 Claude Desktop 变差，需渐进披露",
+      "Lobste.rs 密码学界禁用 LLM 声明与反驳引发高关注"
+    ]
+  },
+  "en": {}
+}

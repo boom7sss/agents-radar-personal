@@ -1,0 +1,11 @@
+{
+  "picks": [
+    {
+      "title": "An exploratory study on ultrasound image denoising using feature extraction and adversarial diffusion model.",
+      "venue": "Medical physics · 2025",
+      "url": "https://doi.org/10.1002/mp.70023",
+      "takeaway": "扩散模型结合对抗生成与结构特征提取网络做超声去噪，侧重抑制散斑同时保留细节，以图像质量指标验证。",
+      "why": "可看其结构特征网络构成损失约束以缓解细节丢失；但属探索性研究，真实采集与合成噪声的区分及下游验证证据不足。"
+    }
+  ]
+}

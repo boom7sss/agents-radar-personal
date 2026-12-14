@@ -1,0 +1,64 @@
+{
+  "picks": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 权重发布",
+      "why": "DeepSeek 新一代 Flash 权重开源，HF 与 HN 同步上榜",
+      "source": "Hacker News / Hugging Face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "title": "Qwen4-35B-A3B 发布，衍生生态占据 HF 热门榜近三分之一",
+      "why": "Apache-2.0 MoE 基座快速衍生，反映社区再加工节奏",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "Lightricks/LTX-2.5 登顶 HF 周点赞榜",
+      "why": "15,536 周点赞、324 万下载，视频生成成第二热点",
+      "source": "Hugging Face 热门模型日报",
+      "url": "https://huggingface.co/"
+    },
+    {
+      "title": "HeyGen 开源 AI 视频编辑器 hyperframes",
+      "why": "+2731 stars 今日唯一现象级项目，打通代码与视频生产",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/"
+    },
+    {
+      "title": "OpenAI 官方发布 Codex Skills 目录 openai/skills",
+      "why": "Skills 被当作独立资产管理，多家 harness 开始互相兼容",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "title": "Claude Code / Codex 上下文治理三项目单日合计约 +2750 stars",
+      "why": "context-mode、caveman、headroom 同解工具输出污染上下文窗口",
+      "source": "AI 开源趋势日报",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "title": "OpenClaw 正式版权限语义转向“本轮请求者维度”",
+      "why": "群组工具与媒体权限重构，多用户群组场景需回归验证",
+      "source": "OpenClaw 生态日报",
+      "url": "https://github.com/openclaw/openclaw"
+    },
+    {
+      "title": "Gemini CLI 发布 v0.75.0-nightly，单日成组修复 ACP 会话",
+      "why": "4 个 ACP 会话修复 PR 集中落地，代理会话可靠性受重视",
+      "source": "AI CLI 工具社区动态日报",
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
+    {
+      "title": "Anthropic 新论文称多数情景 2029 年前出现 AI 爆发",
+      "why": "极端情景叙事引发 HN 对 AI 末日论判断力的质疑",
+      "source": "Hacker News AI 社区动态日报",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+    },
+    {
+      "title": "LLM eval 改进可能是噪声：小样本 bootstrap 区间半数失效",
+      "why": "直击“看起来正确”的评估陷阱，改动 prompt 的收益需重估",
+      "source": "技术社区 AI 动态日报",
+      "url": "https://dev.to/lokesh_yarlagadda_014ce3d/your-llm-eval-improvement-might-be-noise-on-small-passfail-sets-a-95-bootstrap-interval-can-be-4ff4"
+    }
+  ]
+}
