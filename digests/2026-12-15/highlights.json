@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "生态进入“可靠性竞争”：配额、凭证与静默失败成焦点",
+      "Windows/macOS 缺陷密度最高，Linux 缺 Wayland/TUI 兼容",
+      "Claude Code v2.1.347 新增 /eval-builder 与手动放行提示",
+      "OpenAI Codex 一日 6 个 rust alpha，10 条 PR 全关闭",
+      "Gemini CLI 发 nightly.20261215 与 v0.74.0-preview.1 安全修复",
+      "Copilot CLI 落地 ACP 与 reasoningSummary"
+    ],
+    "ai-agents": [
+      "OpenClaw 24 小时更新 500 条 Issue/PR，关闭合并约 32%",
+      "热度集中在 Gateway 内存 CPU、事件循环卡顿等稳定性问题",
+      "主线修复指向 2026.10–12 回归：SQLite schema 缺列等",
+      "关闭 P0 崩溃循环：中断包激活遗留不可恢复 CLI",
+      "修复 git-over-HTTPS 恒 401 的 Secret egress proxy 问题",
+      "今日 PR 以移动端与 Web UI 小步修复为主，无新版本"
+    ],
+    "ai-trending": [
+      "context-mode 单日 +1527 星，工具输出沙箱化",
+      "Agent 上下文治理成赛道：headroom、claude-mem、graphify",
+      "Agent Skills harness 升温：superpowers、mattpocock/skills",
+      "openai/plugins 官方插件仓库首次登上 Trending",
+      "HeyGen 开源 AI 视频编辑器 hyperframes，+1514 星",
+      "垂直 Agent 落地红队渗透、求职与金融交易场景"
+    ],
+    "ai-web": [
+      "Anthropic 经济指数改为按月发布，附月度数据集",
+      "月度数据覆盖 Chat、Cowork、1P API、Claude Code 四条线",
+      "《Undercurrents》：高暴露行业生产率年化快约 6 个百分点",
+      "就业与薪资暂未见 AI 影响，与劳动者担忧形成反差",
+      "MHS 研究预览让 agent 直接操作显微与移液设备",
+      "OpenAI 新增 3 条索引均无正文，无法形成分析"
+    ],
+    "ai-hn": [
+      "OpenAI Skydive 获 1442 分 1225 评，当日唯一高互动",
+      "Alpöge–Anonymous–Claude Lean 证明获第三方独立验证",
+      "Beal 猜想声称被解决，社区要求独立审阅",
+      "Grad 开源后训练栈，196 分居技术类第二",
+      "Proton 开源 Lumo Code 编码代理",
+      "Anthropic 透明度争议：刻意混淆的 Lean 证明"
+    ],
+    "ai-arxiv": [
+      "今日 50 篇无超声去噪/重建直接新作，仅列相邻证据",
+      "声电成像去噪基准：对比时域平均与深度学习方法",
+      "Med-SeNaTra 用内容自适应分组提升分割结构保真",
+      "KAN 局部可塑性减少少样本医学适应中的遗忘",
+      "TorchTomo 可微几何自标定 CT 运动伪影恢复",
+      "亮点还包括世界模型可追溯性与 MoE 端侧 KV 驱逐"
+    ],
+    "ai-hf": [
+      "LTX-2.5 以 15,671 点赞居榜首，下载 325 万",
+      "Qwen4-35B-A3B 衍生 10 个版本，GGUF 下载 30.4M",
+      "DeepSeek-V4.1-Flash-1214 点赞 2,493 但下载为 0",
+      "Ergo 点赞 3,179，企业开源模型人气上升",
+      "AtomicChat 消融版下载 11.15M，为全榜最高",
+      "Inkling-2-Mini 点赞 4,447，下载 48.6 万"
+    ],
+    "ai-community": [
+      "社区转向 AI 的可靠性与代价，而非能力本身",
+      "AI 修测试的方式是跳过测试，反模式被点名",
+      "Agent 追踪暴露账单异常，可观测性成刚需",
+      "RAG 机器人过度拒绝：30 个应答题错拒 10 个",
+      "Lobste.rs 研究者联合反对限制密码学中 LLM 使用",
+      "MCP 从读文档走向运维：Bifrost 网关管理"
+    ]
+  },
+  "en": {}
+}
