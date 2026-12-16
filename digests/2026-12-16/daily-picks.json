@@ -1,0 +1,64 @@
+{
+  "picks": [
+    {
+      "title": "Anthropic 研究论文：AI 或正将自身能力进步速率翻倍",
+      "why": "首次由内部量化 RSI 风险，把递归自我改进推上治理议程",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "title": "Anthropic 提出在前沿 AI 公司嵌入独立评估员的政策原则",
+      "why": "明确安全治理制度化的具体机制，涉及透明度与安全评估",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+    },
+    {
+      "title": "Wave 呼吁美国国会保护开源与开放权重 AI",
+      "why": "HN 865 分，业界关切从技术讨论转向政策倡导的标志节点",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/"
+    },
+    {
+      "title": "Voyage AI 展示用 LLM 实现更快的无损压缩",
+      "why": "压缩比与推理成本的现实权衡获社区热讨论，具应用潜力",
+      "source": "Voyage AI 博客",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+    },
+    {
+      "title": "论文声称 OpenAI 已证明 Beal 猜想",
+      "why": "若成立将是 AI 参与数学前沿证明的里程碑，尚待验证",
+      "source": "Hacker News",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
+    },
+    {
+      "title": "Lightricks/LTX-2.5 以 15,860 点赞成为 Hugging Face 最热模型",
+      "why": "视频生成已进入高关注度主赛道，值得跟进生态动向",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
+      "title": "Theta：首个以神经网络权重为学习对象的基础模型",
+      "why": "把权重空间变为可学习模态，可能改变剪枝、合并与诊断",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.25075v1"
+    },
+    {
+      "title": "OpenClaw 发布 v2026.12.15-beta.2，修复重复回复",
+      "why": "高维护强度下的可靠性修复，ACDC 交付确认去重直接改善体验",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/pull/201525"
+    },
+    {
+      "title": "Decepticon 自主红队攻击 Agent 登顶今日 GitHub 趋势",
+      "why": "+2615 星，显示安全攻防 Agent 化成为新的开源赛道",
+      "source": "GitHub Trending",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "title": "Zaneris/passenger IDE 内置 MCP server 供编码 Agent 调用",
+      "why": "MCP 协议正从可选插件变为传统 IDE 的默认能力",
+      "source": "GitHub Trending",
+      "url": "https://github.com/Zaneris/passenger"
+    }
+  ]
+}

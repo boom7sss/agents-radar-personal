@@ -1,0 +1,11 @@
+{
+  "picks": [
+    {
+      "title": "Generalized Null Subtraction Factor: A Post-Filtering Framework for Contrast Enhancement in Ultrafast Ultrasound Imaging.",
+      "venue": "Ultrasonic imaging · 2026",
+      "url": "https://doi.org/10.1177/01617346261445936",
+      "takeaway": "提出 gNSF 后处理，多组变迹+镜像对称求和并按偏置与零均值序列能量比加权；体模上 gCNR 接近1，优于 DAS/NSI，改善散斑与对比度折中。",
+      "why": "值得看其用“相干回声增强、非相干噪声抑制”的思路后验分离散斑/杂波，替代直接平滑；为超声散斑保真提供对照。局限：仅有体模证据，缺真实采集与下游验证。"
+    }
+  ]
+}

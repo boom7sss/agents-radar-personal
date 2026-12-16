@@ -1,0 +1,68 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.348，配额计费成主战场",
+      "Codex 发布 0.178.0 及 3 个 Rust alpha",
+      "Gemini CLI 发布 v0.74.0 与 0.75 预览版，聚焦 subagent 可信性",
+      "Copilot CLI 发布 v1.0.128，推 Agent Plugins 1.1",
+      "社区痛点为配额不透明、权限误判与失败静默为成功",
+      "Kimi Code CLI 当日无活动，活跃度分层明显"
+    ],
+    "ai-agents": [
+      "OpenClaw 单日 500 Issue/PR，关闭率近半",
+      "发布 4 个版本：2 稳定 + 2 beta，节奏密集",
+      "稳定版 2026.12.12 含 2017 commits、1278 PR",
+      "beta.2 新增交付确认重试去重，防重复回复",
+      "beta.1 新增 iPhone Side Chat 与 ACP 运行中纠偏",
+      "焦点在会话持久化、消息丢失与 Gateway 稳定性"
+    ],
+    "ai-trending": [
+      "Decepticon 红队攻击 Agent 今日 +2615 星居首",
+      "hyperframes 开源 AI 视频编辑器 +2126 星",
+      "mattpocock/skills 工程师技能包 +1313 星",
+      "Zaneris/passenger IDE 内置 MCP server",
+      "token 压缩工具激增：caveman、headroom 上榜",
+      "关注点从模型能力转向 Agent 运行时周边"
+    ],
+    "ai-web": [
+      "Anthropic 论文称 AI 或使自身进度速率翻倍",
+      "错位风险由极低上调至低，承认判断不确定性上升",
+      "发布 8 条嵌入独立评估员政策原则",
+      "联合行业发布威胁情报，RSP 风险评估上调",
+      "物理世界接口 MHS 研究预览，走向标准化",
+      "OpenAI 侧仅 2 条无正文索引页，无内容判断"
+    ],
+    "ai-hn": [
+      "OpenPilot 1.0 以 914 分居首",
+      "呼吁国会保护开源/开放权重 AI 公开信 865 分",
+      "Go SDK 致二进制增肥 75MB，引发成本反思",
+      "Voyage AI 用 LLM 做无损压缩提速，145 分",
+      "声称 OpenAI 证明 Beal 猜想，社区尚未验证",
+      "Anthropic 披露俄相关滥用干预，安全叙事风险升温"
+    ],
+    "ai-arxiv": [
+      "今日 50 篇投稿无超声相关研究，专题缺席",
+      "Theta：首个以神经网络为学习对象的基础模型",
+      "KAAN 用 Kolmogorov-Arnold 注意力做医学分割",
+      "OSKA 开放骨架建模，OSKA/SELFPro 走结构化编辑",
+      "多项研究聚焦大模型隐藏单元与注意力头消融补偿",
+      "安全评估侧：judge 指标修正与隐藏副任务检测"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 衍生生态占据榜单多位",
+      "Lightricks/LTX-2.5 以 15,860 点赞登顶",
+      "DeepSeek V4.1-Flash-1214 发布即上榜，3053 赞",
+      "Inkling-2-Mini 4524 赞成对话模型新亮点",
+      "云厂商入场微调：Cloudflare/clef-2 基于 qwen4_moe",
+      "音频赛道升温：Cohere 转写、Magenta、ACE-Music"
+    ],
+    "ai-community": [
+      "40 次提示注入测试 12 次成功，修复后归零",
+      "安全分类器极高假阳性，85 条评论全场最高",
+      "多 Agent「软件工厂」队列消费 ticket 教程成热点",
+      "文档 Agent 以 diff 为输入自校验草稿",
+      "6 款 AI 可观测性平台横评，聚焦静默失效"
+    ]
+  },
+  "en": {}
+}
