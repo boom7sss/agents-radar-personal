@@ -1,0 +1,63 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 连发 v2.1.349–351，含 MCP 事件订阅 beta",
+      "Codex 发布 rust-v0.179.0-alpha.5.1，PR 全由机器人提交",
+      "Gemini CLI 十项修复含 P1 安全与卡死，工程侧活跃",
+      "Copilot CLI 三连补丁 v1.0.129，沙箱默认策略收紧",
+      "OpenCode v2.6.0 弃用 Electron 迁至 Rust Rune 重写",
+      "Qwen Code 首热帖 #14724 为 bot CI 帖，810 评论"
+    ],
+    "ai-agents": [
+      "OpenClaw 24 小时 500 Issue/500 PR，发布 2 个版本",
+      "v2026.12.15-beta.3 修复大 session Gateway 启动",
+      "v2026.12.14 会话删除改精确 key，运行时不再静默切换",
+      "四个 P1 crash-loop 仍开放且无修复 PR",
+      "进行中：Mistral 5 Flash/Nano 支持、MCP OAuth 预注册",
+      "健康度评估：活跃但 stale/P2 技术债堆积"
+    ],
+    "ai-trending": [
+      "Agent Skills 五仓库集体冲榜，合计新增超 4600 stars",
+      "openai/plugins 今日 +1238 stars，官方定义插件形态",
+      "google-gemini/gemini-skills +242，与 OpenAI 同日登榜",
+      "BitterSecurity/Decepticon 自主红队 agent +1432 居首",
+      "caveman、headroom 上榜，token 压缩成高频关键词",
+      "Claude Code 社区成熟度提升：开发者提交量化复现"
+    ],
+    "ai-web": [
+      "Anthropic 与 OpenAI、Meta 联合披露招募欺诈行动",
+      "Arm 成为 MHS 联合开发者，扩展至设备车队",
+      "Jared Kaplan 公开预训练 loss 曲线回应前沿节奏提议",
+      "Anthropic 新增 5 篇，OpenAI 今日零新增"
+    ],
+    "ai-hn": [
+      "“I don't want your goddamn Claude output” 1719 分登顶",
+      "两篇质疑 Anthropic 可信度文章居二三位",
+      "Mistral 5 Flash/Nano（1M 上下文）获 62 分讨论",
+      "OpenAI Jalapeño 每瓦性能报道热度极低",
+      "Show HN：Rust 开源 agent trace 路由 OpenSpans"
+    ],
+    "ai-arxiv": [
+      "今日无超声去噪/重建核心进展论文",
+      "三篇胎儿超声工作聚焦检测分割与机器人扫描",
+      "拒答式医学分割抑制“目标不存在”幻觉",
+      "DANN 标签偏移下 OOD 检测反转、校准泄漏受关注",
+      "LWIR 无人机快速目标跟踪嵌入式硬件评测"
+    ],
+    "ai-hf": [
+      "Lightricks/LTX-2.5 周点赞 16057 领跑全榜",
+      "Qwen4-35B-A3B 及 GGUF 变体占榜近三分之一",
+      "DeepSeek-V4.1-Flash-1214 点赞 3485，图文输入",
+      "Ideogram-4.6-dev 图像编辑、ACE-Music-V1-Flash 音乐生成",
+      "Nanbeige4.3-3B、LoyalAI/loyal-6gb 轻量量化关注"
+    ],
+    "ai-community": [
+      "Perplexity Hydra 1 Flash 以 MIT 开源 321B 研究模型",
+      "9 家 LLM 提供商 OpenAI 兼容 API 差异清单",
+      "896 次试验仅 7 条提示潜在健康风险，医疗安全警示",
+      "GPT-4o 等将于 1 月 14 日下线，87 万文件仍引用",
+      "Gemini Decision 2 对比居今日最高赞（29）"
+    ]
+  },
+  "en": {}
+}
