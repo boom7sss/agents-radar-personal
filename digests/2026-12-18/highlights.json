@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.352：/code-review --stack、MCP 单参数 deny/ask",
+      "Codex 容量与额度争议最热，96 评论、76 点赞",
+      "Gemini CLI 误报成功缺陷：失败须可机器判定",
+      "CLI 竞争焦点转向配额计量与错误语义可信度",
+      "各工具权限粒度从工具级下沉到参数级/路径级",
+      "AI CLI 发布 v2.1.352 后仍有多条稳定性回归"
+    ],
+    "ai-agents": [
+      "OpenClaw 单日 Issues 390、PR 500，活跃度极高",
+      "OpenClaw 发布 2026.12.18-beta.1，含记忆导入",
+      "OpenClaw 稳定版 2026.12.15 同期发布",
+      "Knowledge 切换导入报错，疑似残留缺陷",
+      "P0/P1 集中在更新、Doctor 与 Windows npm 安装",
+      "消息投递丢失/重复触及发布阻塞级问题"
+    ],
+    "ai-trending": [
+      "Agent Skills 四项目同时上榜，合计新增约 3847 star",
+      "mattpocock/skills 今日榜首，新增 1242 star",
+      "google-gemini/gemini-skills 上线官方 Skills，新增 711 star",
+      "openai/plugins 新增 1117 star，官方工具生态信号",
+      "Agent 中间层热度上升：headroom 82,267 star",
+      "claude-mem、Agent-Reach 等记忆与感知项目走热"
+    ],
+    "ai-web": [
+      "Anthropic 更新 FlashProve，可验证推理更接近部署",
+      "密码学证明不泄露权重，可检测服务器篡改与模型替换",
+      "官方称证明计算代价高，本次更新主打效率优化",
+      "证明对象扩展到安全防护措施、可信采用模型产出",
+      "OpenAI 今日 4 条更新均为元数据，无实质信息",
+      "今日无模型发布或定价调整，叙事转向信任与合规"
+    ],
+    "ai-hn": [
+      "Claude Conjectures 登顶：647 分、386 评论",
+      "OpenAI 融资受阻等产业负面信号集中出现",
+      "GPT-Live-1.2 全双工视频仅 28 分，社区反应冷淡",
+      "Recursive Self-Editing：LLM 自改权重以自我改进",
+      "ML 学生该学什么的教育议题讨论率达 1:1",
+      "Gemini Helium 仅在 AI Studio 文档页露出"
+    ],
+    "ai-arxiv": [
+      "今日无超声去噪、重建或质量评价直接论文，空缺显著",
+      "世界模型成显著热点：AMoMo、MEO-WM 等多篇投稿",
+      "VAST：胎儿心脏超声视角感知半监督多任务框架",
+      "CARDIO：解耦结构与运动的自监督超声基础模型",
+      "ROI-TransUNet 提出软 ROI 精化，针对小结构分割",
+      "多篇智能体失控、可解释性与基准研究登场"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 领榜：10,483 点赞、403,520 下载",
+      "Qwen4 GGUF 量化版本周下载累计超 5,000 万",
+      "LTX-2.5 以 16,158 点赞成最高赞视频模型",
+      "DeepSeek-V4.1-Flash-1214 稳居语言模型主线",
+      "Cloudflare 发布 clef-2，基础设施厂商入局开源模型",
+      "Inkling-2-Mini-Base 以 MoE 循环架构带来新意"
+    ],
+    "ai-community": [
+      "隐藏指令网页演示间接提示注入，评论最活跃",
+      "Agent 在证据不完整时仍作答的失败案例",
+      "Agent PR 全测通过但人类仍发现 bug，人审不可省",
+      "每篇文章分析 Perplexity 的 Agent Harness 架构",
+      "OpenCode 2.6 弃用 Electron 转 Rust",
+      "SynthID 文本水印原理：为何跳过代码"
+    ]
+  },
+  "en": {}
+}
