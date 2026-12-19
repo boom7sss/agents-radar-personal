@@ -1422,7 +1422,14 @@
     "cornerstonejs/cornerstone3D@v6.0.0-beta.3": "2026-12-17T19:07:32Z",
     "OHIF/Viewers@v3.15.0-beta.0": "2026-12-17T21:48:21Z",
     "OHIF/Viewers@v3.14.0": "2026-12-17T20:58:08Z",
-    "Project-MONAI/MONAILabel@0.8.9": "2026-12-18T01:28:43Z"
+    "Project-MONAI/MONAILabel@0.8.9": "2026-12-18T01:28:43Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.12": "2026-12-19T04:53:19Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.11": "2026-12-19T03:55:51Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.10": "2026-12-19T02:57:13Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.9": "2026-12-18T23:09:02Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.8": "2026-12-18T22:51:54Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.7": "2026-12-18T22:03:52Z",
+    "Project-MONAI/MONAILabel@0.8.10": "2026-12-18T20:48:09Z"
   },
   "pendingItems": []
 }

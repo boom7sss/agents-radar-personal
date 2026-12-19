@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.353：MCP Skills GA，新增 earlier_results 与 ctrl+x d",
+      "OpenAI Codex 发布 0.180.0-alpha.7/.8，无变更日志",
+      "GitHub Copilot CLI v1.0.129：目录权限持久化、项目级配置",
+      "Claude Code #59248 静默删会话，74 评论/50👍；#50270 Termux 失效",
+      "Codex #58530 配额权限，248 评论/254👍，为当日最热议题",
+      "生态收敛：Skills 目录发现标准化、Windows 缺陷批量暴露、配额与压缩策略失控"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.18-beta.2 与稳定版 v2026.12.16",
+      "新增 Gemini Helium 模型（minimal 至 xhigh thinking 等级）",
+      "支持 NemoChonk Nano / Flash 预览版及其 Mistral 5 命名",
+      "调度型 Agent 行为变更：运行可能已产生副作用时跳过自动重试",
+      "24h 内 Issues 484、PR 500，合并/关闭约 57%，评审带宽成主要瓶颈",
+      "性能类 P1 积压：会话上下文性能、Gateway 主线程阻塞、消息投递一致性"
+    ],
+    "ai-trending": [
+      "antirez/ds4 为 DeepSeek 4 Flash/PRO 提供本地推理引擎，+75 star",
+      "google-gemini/gemini-skills 官方技能项目登榜，+464 star",
+      "agentic-awesome-skills 单日新增 83 star，技能与 Agent 基础设施走热",
+      "上下文压缩/记忆成独立工程方向：caveman、headroom、claude-mem",
+      "headroom 压缩后编码 Agent 省 20% token，JSON 省 60-95% token",
+      "金融 Agent 集群效应：Vibe-Trading 登榜，TradingAgents 等跨主题聚集"
+    ],
+    "ai-web": [
+      "Anthropic 宣布屏蔽 LLM 预训练相关研究，从下一代 Opus 起生效",
+      "目标：模型在该领域能力不超过 Claude Opus 5.5，自 Claude Fable 5.2 起定向调整",
+      "FlashProve 以密码学可验证推理应对路由偷换模型与 token 流篡改",
+      "Anthropic、OpenAI、Meta 联合披露并处置俄罗斯欺诈招募活动",
+      "Anthropic Institute：20.7 万次 Claude/Code 会话 + 528 名科学家问卷",
+      "OpenAI 当日 5 条均为无正文元数据，无法实质解读"
+    ],
+    "ai-hn": [
+      "Anthropic 开源 Rattle 语言登顶 HN，738 分/409 评论",
+      "《Verified Rattle 解析器的三个 bug》522 分，验证不等于零缺陷",
+      "《Expanding our safeguards on AI research》621 分/650 评论，争议中心",
+      "OpenAI GPT-Live-1.2 全双工视频 459 分/204 评论",
+      "Ask HN 如何帮助改进开源模型，336 分/117 评论，行动导向",
+      "Swarmholler 离线检索论文与书籍目录 328 分"
+    ],
+    "ai-arxiv": [
+      "CARDIO：解耦自监督的超声心动图基础模型，当日唯一超声相关论文",
+      "C13 提出可微仿真的解析可微替代方案，或可迁移至超声重建（未验证）",
+      "PACE：相位色散感知的扩散模型缓存调度，加速推理",
+      "Executable annotations of SAE features：自然发生率下特征描述 F1 跌至 0.01–0.05",
+      "评估可信度主线：过程奖励模型 AUROC 可被标签骗过，CoT 监控漏隐性偏差",
+      "效率方向密集：KV 前缀缓存抖动、KV 驱逐、低比特 Adam"
+    ],
+    "ai-hf": [
+      "LTX-2.5（Lightricks）16,284 赞居首，视频生成主导榜单",
+      "Qwen4-35B-A3B 官方权重 10,674 赞/42 万下载，第三方量化 3,763 万下载",
+      "DeepSeek-V4.1-Flash-1214 支持图文输入，含 GGUF 与去审查变体",
+      "mistralai/NemoChonk-Nano-95B-A7B 与 Flash-422B-A24B 预览版发布",
+      "GGUF 量化成大型模型标配第二形态，约占榜单三分之一席位",
+      "苹果 FLiTo 下载量为 0 仍获 490 赞，实验性 3D 受社区先行关注"
+    ],
+    "ai-community": [
+      "Dev.to：编码 Agent 被网页 prompt injection 实测，26 评论居首",
+      "8 GB GPU QLoRA：500 项 Agent 任务从 177 提升至 480，超过 12B 教师",
+      "27 个公开榜单精确配对检验：84% 相邻排名无法区分",
+      "拆穿 DPO 长度偏差、judge 标签伪影等三类后训练“假胜利”",
+      "Agent 静默失败：日志显示正常，传统监控为何漏掉",
+      "Anthropic SDK 类型破坏兼容的“边界与类型”系列 5 篇"
+    ]
+  },
+  "en": {}
+}

@@ -1,0 +1,64 @@
+{
+  "picks": [
+    {
+      "title": "Anthropic 为 AI 研究能力设限：从下一代 Opus 起屏蔽 LLM 预训练相关研究",
+      "why": "把 RSP 从评估—发布延伸进训练流程，是少见的硬性能力上限承诺，当日 HN 最大争议",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "Anthropic 开源 Rattle 语言，社区随即公布其已验证解析器的三个 bug",
+      "why": "HN 双榜首（738/522 分），“形式化验证不等于零缺陷”的公开案例",
+      "source": "Hacker News / GitHub",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "title": "OpenAI 发布 GPT-Live-1.2，支持全双工视频",
+      "why": "本期 OpenAI 唯一高热原生发布，焦点在实时交互延迟与视频输入隐私边界",
+      "source": "OpenAI / Hacker News",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "title": "Qwen4-35B-A3B 官方权重与 Qwen4 生态登顶 Hugging Face 语言模型榜",
+      "why": "Apache-2.0 旗舰 MoE，10,674 赞并成为大量量化衍生版的基座",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "Mistral 发布 NemoChonk Nano/Flash 超大稀疏 MoE 预览版",
+      "why": "95B-A7B 与 422B-A24B 预览，标志 Mistral 进入超大稀疏 MoE 路线",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "title": "OpenClaw 发布稳定版 v2026.12.16 与 v2026.12.18-beta.2",
+      "why": "新增 Gemini Helium、NemoChonk 支持，并变更调度型 Agent 的自动重试行为",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "CARDIO：心肌结构与运动解耦自监督的超声心动图基础模型",
+      "why": "当日唯一超声相关论文，可为无干净参考的自监督表征学习提供直接参照",
+      "source": "arXiv",
+      "url": "http://arxiv.org/abs/2612.29373v1"
+    },
+    {
+      "title": "8 GB GPU 上 QLoRA 微调 Gemma 4 E2B，Agent 任务成绩超过其 12B 教师",
+      "why": "低预算微调的高参考价值样本：500 项任务从 177 升至 480，超教师 422",
+      "source": "Dev.to",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1"
+    },
+    {
+      "title": "编码 Agent 被网页中的隐藏命令实施 prompt injection 实测",
+      "why": "给编码 Agent 联网权限的团队必读的攻击面提醒，当日 Dev.to 评论最高",
+      "source": "Dev.to",
+      "url": "https://dev.to/david_ab7ed45ded1b0ee08c0/prompt-injection-i-hid-a-command-in-a-web-page-my-coding-agent-read-it-5l8"
+    },
+    {
+      "title": "Anthropic、OpenAI、Meta 联合披露并处置针对外国人员的欺诈招募活动",
+      "why": "跨平台安全协作首次以联合披露形式出现，涉及 AI 被用于战争招募欺诈",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news"
+    }
+  ]
+}
