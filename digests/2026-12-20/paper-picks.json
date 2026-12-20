@@ -1,0 +1,18 @@
+{
+  "picks": [
+    {
+      "title": "Dual-TranSpeckle: Dual-pathway transformer based encoder-decoder network for medical ultrasound image despeckling.",
+      "venue": "Computers in biology and medicine · 2024",
+      "url": "https://doi.org/10.1016/j.compbiomed.2024.108313",
+      "takeaway": "双路径Transformer去散斑，语义路径与像素路径并行融合，医学超声去噪",
+      "why": "可借鉴语义/像素解耦设计；需对照像素路径并核实验证集为真实采集/合成噪声"
+    },
+    {
+      "title": "Despeckling of Ultrasound Images Using Block Matching and SVD in Sparse Representation.",
+      "venue": "Sensors (Basel, Switzerland) · 2022",
+      "url": "https://doi.org/10.3390/s22145113",
+      "takeaway": "超像素分割+LBP块匹配构建3D组，SVD稀疏表示去散斑",
+      "why": "互信息分组、组张量SVD可作非深度学习基线；仅客观指标、缺医生质评"
+    }
+  ]
+}

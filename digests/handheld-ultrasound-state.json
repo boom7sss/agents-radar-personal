@@ -1429,7 +1429,12 @@
     "cornerstonejs/cornerstone3D@v6.0.0-beta.9": "2026-12-18T23:09:02Z",
     "cornerstonejs/cornerstone3D@v6.0.0-beta.8": "2026-12-18T22:51:54Z",
     "cornerstonejs/cornerstone3D@v6.0.0-beta.7": "2026-12-18T22:03:52Z",
-    "Project-MONAI/MONAILabel@0.8.10": "2026-12-18T20:48:09Z"
+    "Project-MONAI/MONAILabel@0.8.10": "2026-12-18T20:48:09Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.17": "2026-12-19T21:55:12Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.16": "2026-12-19T21:41:35Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.15": "2026-12-19T18:38:38Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.14": "2026-12-19T17:12:40Z",
+    "cornerstonejs/cornerstone3D@v6.0.0-beta.13": "2026-12-19T15:34:11Z"
   },
   "pendingItems": []
 }

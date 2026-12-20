@@ -1,0 +1,58 @@
+{
+  "picks": [
+    {
+      "title": "Anthropic 宣布自下一代 Opus 起阻断 LLM 预训练研究",
+      "why": "首次把“用自家模型加速模型训练”列为需封锁行为，属产品级访问控制。",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "antirez 发布 ds4：DeepSeek 4 本地多后端推理引擎",
+      "why": "覆盖 Metal/CUDA/ROCm，DeepSeek 4 首次有本地部署实现。",
+      "source": "GitHub Trending",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "title": "扩散复原模型输出方差可用于 SAR 与医学超声成像质量提升",
+      "why": "把扩散模型方差当作质量信号，不依赖干净参考。",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.24563v1"
+    },
+    {
+      "title": "OpenCode 发布 v2.6.5 / v2.6.6",
+      "why": "今日 CLI 生态少数正式版本发布之一，热帖讨论量最高。",
+      "source": "ai-cli 日报",
+      "url": "https://github.com/anomalyco/opencode"
+    },
+    {
+      "title": "“MIT + 禁止 Anthropic”许可证以 2020 分登顶 HN",
+      "why": "Claude 条款与价格争议已演化为社区层面的集体反制运动。",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Qwen4-35B-A3B 生态衍生 6 版，下载合计超 6500 万",
+      "why": "MoE Apache-2.0 基座成当下最活跃的本地模型生态。",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "title": "实测：25 倍价钱的 AI 评审者不如一条写清的区间规则",
+      "why": "给出智能体 QA 中规则优于高价模型的直接成本证据。",
+      "source": "Dev.to",
+      "url": "https://dev.to/shubham399/i-paid-25x-for-an-ai-reviewer-one-written-range-rule-did-better-7ci"
+    },
+    {
+      "title": "声电成像去噪：统计模型与深度学习方法系统对标",
+      "why": "少见的去噪横向对比，涉及时均测量代价的工程取舍。",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.21952v1"
+    },
+    {
+      "title": "1jehuang/jcode：Rust 高性能 coding agent harness",
+      "why": "性能导向 harness 成为新的竞争点，日增 180 star。",
+      "source": "GitHub Trending",
+      "url": "https://github.com/1jehuang/jcode"
+    }
+  ]
+}
