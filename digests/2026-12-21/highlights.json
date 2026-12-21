@@ -1,0 +1,69 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.354：Opus 5.6/Sonnet 5.6 设默认，1M 上下文",
+      "OpenAI Codex 单日 6 个 alpha（0.180.0-alpha.12~18）无变更日志",
+      "Copilot CLI v1.0.130 捆绑技能，新增 --service-tier flex",
+      "Gemini CLI 安全修复密集，含 P1 安全 #30991",
+      "OpenCode #59387 配额不透明，累计 497 条评论",
+      "Pi P0 #12483：压缩无限重试"
+    ],
+    "ai-agents": [
+      "OpenClaw 24 小时 500 Issue 更新，待处理队列持续膨胀",
+      "v2026.12.18-beta.3：配额耗尽后可降级续跑已记录工具结果",
+      "v2026.12.17 正式版含 241 commits、88 contributors",
+      "P1 #211588/#159858 等无修复 PR，均待维护者评审",
+      "安全 Issue #228546：Telegram 回合权限映射到单 owner Gateway",
+      "身份体系迁移落地：OpenClaw ID v2 相关 PR 合入中"
+    ],
+    "ai-trending": [
+      "主题转向 Agent Harness 与 Skills，Coding Agent 稳定性优先",
+      "VoiceStudio +1738、anarlog +791 印证本地优先与隐私",
+      "headroom 压缩输入、caveman 缩短输出，共同攻关 token 成本",
+      "NVIDIA/garak LLM 漏洞扫描今日 +647",
+      "browser-use 124,056 星，隐身浏览器自报过 90.5% 检测墙",
+      "firecrawl 222,681 星，提供网页抓取与内容库"
+    ],
+    "ai-web": [
+      "Anthropic 发布 Claude 宪法 v2，以 CC0 1.0 公开可自由复用",
+      "宪法 v2 主要精炼澄清，并新增处理其他 AI 智能体协作",
+      "发布两份对齐报告：训练方法 + 评估体系",
+      "训练方法：预训练、SFT、RL 三阶段均施加对齐干预",
+      "SFT 用提升对齐的数据增强，RL 以奖励激励安全行为",
+      "发布动因直指能力与自主性增强、难以预判的场景"
+    ],
+    "ai-hn": [
+      "“Goodbye, Anthropic”以 1659 分/879 评登顶，情绪转负",
+      "争议集中于限制 Claude 预训练、Rattle 与强制护栏设想",
+      "Opus/Sonnet 5.6 发布帖仅 110 分，能力新闻被治理淹没",
+      "系统卡讨论 47 评高于发布公告，关注点在安全边界",
+      "GPT-Ada 助力物理学难题，263 分/100 评",
+      "剑桥“第三根拇指”脑适应研究 267 分/92 评"
+    ],
+    "ai-arxiv": [
+      "Besson：用 Bregman 最优性与目标无偏性导出自监督重建条件",
+      "Zhang 等以扩散模型方差指导 SAR 与超声联合去斑",
+      "ULM 三维定位：多假设跟踪应对低体积率关联歧义",
+      "SonoArena 将超声检查建模为序贯智能体决策并建基准",
+      "无参考噪声感知质量度量仍明显缺位",
+      "DANN 在标签偏移下会静默反转 OOD 检测，波及跨站点部署"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 占榜单首位：11,050 赞，Apache-2.0 MoE",
+      "Qwen4 GGUF 衍生版合计下载超 6,300 万次",
+      "Lightricks/LTX-2.5 以 16,631 赞领跑视频生成",
+      "DeepSeek-V4.1-Flash 等三大实验室旗舰集中于 image-text-to-text",
+      "loyal-6gb 三元量化模型下载 302,373 次，用于 6GB 显存",
+      "Apple FLiTo（image-to-3d）上榜但下载量为零"
+    ],
+    "ai-community": [
+      "Dev.to 高赞转向 AI agent 运行体验：漏总结、语义缓存错发",
+      "AGENTS.md 助力无障碍，为 agent 定义可复用约束",
+      "llama.cpp 一次提交让 Gemma 4 读提示快 2.59x",
+      "一篇复盘 PR 删掉 59,151 个文件，引发生成代码维护性讨论",
+      "Lobste.rs 聚焦 AI 与密码学、数学、训练数据哲学",
+      "关注点从“能否运行”转向“结果能否信任与度量”"
+    ]
+  },
+  "en": {}
+}
