@@ -1,0 +1,66 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.354/355，新默认模型上线",
+      "OpenAI Codex 单日 10 个 rust-v0.180.0-alpha 版本",
+      "OpenCode 发布 v2.6.7 及 cli-rs 预览，Rust 客户端",
+      "Copilot CLI v1.0.130 预发布接入 Opus/Sonnet 5.6",
+      "Gemini CLI 子代理误报、沙箱状态机修复为主",
+      "上限异常耗尽与静默挂起成各仓库共性问题"
+    ],
+    "ai-agents": [
+      "OpenClaw 单日 Issues/PR 各更新 500 条",
+      "发布 v2026.12.21-beta.1：OpenClaw ID v2、Side Chat",
+      "发布 v2026.11.34 LTS 等价版，含关键安全更新",
+      "关闭 P0：Docker macOS 下 SQLite 损坏 #229992",
+      "未解故障集中在 Gateway 降级、Telegram 阻塞",
+      "待合并 PR 289 条，review 吞吐成瓶颈"
+    ],
+    "ai-trending": [
+      "NVIDIA NOCA 桌面操作 Agent 单日 +2494 star",
+      "NVIDIA/garak LLM 漏洞扫描器 +1024 star",
+      "jcode：Rust 高性能多智能体编码 Harness +336",
+      "Agent Skills 类仓库集体上榜，成热榜主线",
+      "caveman 与 headroom 压缩 token 降推理成本",
+      "reverse-api-engineer 把网站转成 Agent 可调 API"
+    ],
+    "ai-web": [
+      "Anthropic 研究员 Agent 支出中位数增长约 100 倍",
+      "Anthropic 公布「14 天等待期」自我改进试点结果",
+      "CAL 案例：Claude 参与轴子暗物质实验设计与证明",
+      "Anthropic 无模型或产品发布，治理信号强于产品",
+      "OpenAI 新增 4 条：GPT-6.2 Cyber、加拿大办公室等",
+      "OpenAI 条目均无正文，无法做内容层面分析"
+    ],
+    "ai-hn": [
+      "Claude 5.6 发布讨论 672 分 / 101 评论",
+      "退订 Anthropic Max 帖 1171 分，迁移帖 907 分",
+      "Anthropic 5.6 版本限制讨论 765 分，情绪转向定价",
+      "Claude 模型静默路由漂移监测项目上 HN",
+      "GPT-6.2 Cyber 仅 27 分、0 评论，热度悬殊",
+      "Anthropic 治理类研究博客 HN 几乎无人关注"
+    ],
+    "ai-arxiv": [
+      "世界模型与持久场景生成最密集，强调跨视角一致性",
+      "超声方向仅剩两篇分割与一篇空间变化 PSF 反卷积",
+      "BiSF-Net 考察跨诊所甲状腺超声分割稳健性",
+      "层级矩阵算子空间变化反卷积，无超声实验验证",
+      "无散斑抑制、RF/IQ、无参考质量评价专门论文",
+      "AI 影像阅读者漏检一致性高于其与人类的一致性"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 获 11,223 赞，衍生版合计超 1.2 万",
+      "Lightricks/LTX-2.5 以 16,773 赞居榜首",
+      "DeepSeek-V4.1-Flash-1214 原版与 GGUF 同步上榜",
+      "Muse-Glimmer-1.5-30B 官方版与量化版齐现",
+      "约半数热门模型为 GGUF 或量化派生版本"
+    ],
+    "ai-community": [
+      "AWS 清理 Agent 授予删除权限后 6 次指向生产",
+      "自由文本回答成密钥外泄通道，测试用运行时密钥",
+      "人机混合团队的 Scrum 与冲刺规划改造讨论",
+      "Dev.to 共识：Agent 出错时怎么兜底与验证"
+    ]
+  },
+  "en": {}
+}
