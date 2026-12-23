@@ -1,0 +1,51 @@
+{
+  "picks": [
+    {
+      "title": "Anthropic 发布 OSS Scanner 早期成果",
+      "why": "594 项目接入、修补 21,337 问题，最具体的漏洞修复闭环数据",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "title": "NVIDIA 开源计算机使用 Agent NOCA 登顶 Trend",
+      "why": "大厂正面押注桌面/浏览器操作 Agent，今日 +2,976 star",
+      "source": "GitHub Trending",
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "title": "GLM-5.4 开放权重发布",
+      "why": "在平台争议主导的一天里唯一硬性开放权重发布",
+      "source": "Hacker News",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "title": "Paper：LLM 编码智能体实现机器人超声自主扫描",
+      "why": "换器官即换提示，免去逐任务重训数据采集",
+      "source": "ArXiv",
+      "url": "http://arxiv.org/abs/2612.37225v1"
+    },
+    {
+      "title": "METR 独立评估 Anthropic agent 控制与监控系统",
+      "why": "今日技术含量最高的安全类第三方评估",
+      "source": "Hacker News",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "title": "ICO 判定橡皮图章式人工审核不合规",
+      "why": "为涉人物评分/审批产品划出监管红线",
+      "source": "Dev.to",
+      "url": "https://dev.to/ndcodes/the-ico-says-a-rubber-stamp-is-not-a-human-in-the-loop-1caa"
+    },
+    {
+      "title": "agentscope 开源 OpenHack 渗透测试 Harness",
+      "why": "把 Agent 用于攻击性安全，今日 +821 star",
+      "source": "GitHub Trending",
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "title": "Anthropic FlashProve 更新推动可验证推理实用化",
+      "why": "可验证模型推理的密码学证明走向工程落地",
+      "source": "Anthropic"
+    }
+  ]
+}

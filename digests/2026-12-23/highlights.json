@@ -1,0 +1,56 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code 发布 v2.1.356/357 补丁版",
+      "OpenAI Codex 正式版 rust-v0.180.0 发布",
+      "Copilot CLI 三个预发布版 v1.0.130-4/5/6",
+      "MCP 治理议题升温：权限粒度与超时机制",
+      "桌面端与 SDK 集成成为两大增长线"
+    ],
+    "ai-agents": [
+      "OpenClaw 发布 v2026.12.18 正式版",
+      "12.18 版本含 3,088 commit、210 位贡献者",
+      "beta.2 发布说明截断，cleanup 变更待补全",
+      "PR 待合并 324 条，维护吞吐压力明显",
+      "Gateway 内存、提示缓存、上下文读取成焦点"
+    ],
+    "ai-trending": [
+      "NVIDIA NOCA 冲榜，今日 +2,976",
+      "openhackai/OpenHack 渗透测试 Harness +821",
+      "Google 官方 Agent Skills 集合 +430",
+      "阿里开-code-review 混合架构代码审查 +419",
+      "RAG 转向上下文基础设施，强调压缩上下文"
+    ],
+    "ai-web": [
+      "OSS Scanner：594 项目接入，修补 21,337 问题",
+      "FlashProve 推进可验证推理的密码学证明",
+      "粒子物理学家用 Claude 加速轴子暗物质实验",
+      "OpenAI 仅 3 条页面元数据，无正文可核验"
+    ],
+    "ai-hn": [
+      "GLM-5.4 开放权重发布，235 分讨论",
+      "Claude 5.6 取消 JSON 保证且失败仍计费",
+      "METR 独立评估 Anthropic 的 agent 控制与监控",
+      "信任争议霸榜：Tell HN 1313 分、558 评论"
+    ],
+    "ai-arxiv": [
+      "LLM 编码智能体驱动机器人超声自主扫描",
+      "开源 twsim：可穿戴脑超声 BCI 仿真框架",
+      "随机微结构介质定量超声重建有效声速与界面",
+      "本批次无散斑抑制与无参考超声质量评价"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 11,403 赞居语言模型榜首",
+      "LTX-2.5 以 16,926 赞为全榜最高",
+      "unsloth Qwen4 GGUF 下载达 4,229 万",
+      "DeepSeek-V4.1-Flash-1214 新检查点上榜"
+    ],
+    "ai-community": [
+      "ICO 警告：橡皮图章式人工审核不合规",
+      "Agent 信任边界被指为提示注入入口",
+      "四角色 Agent 编排配置完整公开",
+      "16 GB Mac 上 DPO 显存问题定位与修复"
+    ]
+  },
+  "en": {}
+}
