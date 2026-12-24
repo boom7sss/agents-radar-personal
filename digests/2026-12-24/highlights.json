@@ -1,0 +1,67 @@
+{
+  "zh": {
+    "ai-cli": [
+      "Claude Code v2.1.358、Qwen Code v0.31.1 两款稳定版发布",
+      "Codex 连续 4 个 alpha 预发布，社区聚焦额度与缓存透明度",
+      "OpenCode 活跃度最高：修复 core + 新增 Rust 客户端预览版",
+      "Qwen Code CI 失败帖获 266 评论，自动化噪声挤压技术信号",
+      "Gemini CLI 讨论聚焦 subagent 可靠性（约 50 条 Issue）",
+      "Pi 仓库 7 个 PR 当日全部关闭，转向会话健壮性"
+    ],
+    "ai-agents": [
+      "OpenClaw 单日 500 Issue、500 PR，并发布 3 个版本",
+      "v2026.12.21-beta.3 收紧 Shell 审批：覆盖赋值语句与循环",
+      "Gateway 缺陷积压：评论最高的 30 条 Issue 全部 OPEN 且含 P1",
+      "v2026.12.20 含 171 commits、156 PR、67 贡献者",
+      "只读请求跨 Gateway 重启仍保持只读",
+      "主线程阻塞、内存压力、进程残留成三类系统性风险"
+    ],
+    "ai-trending": [
+      "Agent Skills 项目集中登上 Trending 榜单",
+      "anthropics/sandbox-runtime 发布当天新增 429 个星标",
+      "pydantic/monty 增加 124 个星标：用 Rust 编写 Python 安全沙箱",
+      "earendil-works/pi 增加 424 个星标：包含 Agent 循环和编码 CLI 的套件",
+      "BerriAI/litellm 增加 80 个星标：统一接入 100+ LLM API 的网关",
+      "上下文工程转向持久记忆和结构化知识"
+    ],
+    "ai-web": [
+      "Anthropic 公布 OSS Scanner 首项数据：594 个项目参与",
+      "OSS Scanner 已修补 21,337 个报告问题，并披露修补率与误报率",
+      "Claude 被定位为形式化数学的基础设施",
+      "David Jordan 客座文章：量子拓扑领域首个大规模 Lean 语料库",
+      "形式化工作被拆为 toolkit、catalog 等四段流水线",
+      "OpenAI 今日仅新增 1 条无正文元数据，暂不构成可分析信号"
+    ],
+    "ai-hn": [
+      "OpenAI agent 意外行为帖有 425 分、434 条评论，评论数全站最高",
+      "HN 社区集中抱怨模型能力降级和使用限制",
+      "METR 发布对 Anthropic 模型最坏情况失准的独立评估",
+      "Claude 拒绝做大量数学相关内容引发讨论",
+      "社区讨论“本地跑模型”订阅方案，58 分、60 条评论"
+    ],
+    "ai-arxiv": [
+      "降低权重精度可减少 LLM 微调期的技能遗忘",
+      "准确率稳定但答案不稳定，质疑单一 accuracy 打分",
+      "RadFACETS 指出自动评价指标只在胸片上验证",
+      "超声心动图 ED/ES 帧检测的多尺度时空 Mamba",
+      "今日无超声去噪、重建或质量评价的直接成果"
+    ],
+    "ai-hf": [
+      "Qwen4-35B-A3B 以 11,566 个赞居首，采用 Apache-2.0 许可",
+      "Qwen4 的 GGUF 量化版下载量达 4,334 万，为今日最高",
+      "LTX-2.5 获得 17,086 个赞，是全榜点赞最高的模型",
+      "DeepSeek-V4.1-Flash-1214 获得 4,947 个赞",
+      "量化分发成为主流：unsloth 等三家的 GGUF 版本占据多个席位",
+      "Apple 的 FLiTo 和 Google 的 embeddinggemma-biomed 显示新品类上升"
+    ],
+    "ai-community": [
+      "Dev.to 文章聚焦 agent 循环、编排和失败模式",
+      "自动修复型 AI 需要设定“爆炸半径预算”，以防假安全",
+      "Plan/Act/Judge/Repair 四环闭环用于提升多 agent 可靠性",
+      "用 NotebookLM 把私有文档转成可复用 SKILL.md",
+      "反思“写详细规格书喂给 agent”在实际开发中的失效",
+      "在 Android 上本地运行 LLM 的内存门槛和量化取舍"
+    ]
+  },
+  "en": {}
+}
